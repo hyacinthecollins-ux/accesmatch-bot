@@ -3360,6 +3360,19 @@
       "created": "2026-11-28T21:42:30Z",
       "fails": 1,
       "design": "crests-v1"
+    },
+    "f559617": {
+      "kind": "xr",
+      "match_id": 559617,
+      "label": "LE MANS-LILLE",
+      "kickoff": "2026-11-28T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr559617-20261128.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-11-28T21:52:29Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
