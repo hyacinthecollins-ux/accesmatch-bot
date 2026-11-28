@@ -3333,6 +3333,32 @@
       "created": "2026-11-28T19:42:31Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r559614": {
+      "kind": "result",
+      "match_id": 559614,
+      "label": "PSG-LORIENT",
+      "kickoff": "2026-11-28T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r559614-20261128.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-11-28T21:42:30Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f559614": {
+      "kind": "xr",
+      "match_id": 559614,
+      "label": "PSG-LORIENT",
+      "kickoff": "2026-11-28T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr559614-20261128.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-11-28T21:42:30Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
