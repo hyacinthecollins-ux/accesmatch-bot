@@ -3345,7 +3345,8 @@
       "due": null,
       "created": "2026-11-28T21:42:30Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f559614": {
       "kind": "xr",
@@ -3357,7 +3358,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-28T21:42:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3642,10 +3643,9 @@
       ]
     }
   },
-  "llm_calls": 853,
-  "llm_posts": 221,
+  "llm_calls": 857,
+  "llm_posts": 222,
   "x_texts": [
-    "🔥 Lyon × Monaco demain à 20h45 !",
     "🔥 Everton-Liverpool, demain à 13h (heure de Paris) en Premier League : Thierno Barry (6 buts, 1 passe décisive) et Alexander Isak (7 buts) sont attendus, Florian Wirtz à surveiller. Qui fera la différence ?",
     "🚨 Auxerre × OM : rendez-vous demain à 15h !",
     "🔥 Arsenal × Man City demain à 17h30 !",
@@ -3674,6 +3674,7 @@
     "⏱️ Brentford passe quatre buts à Man United : 0-4 au coup de sifflet final. Le score résonne fort. Quel joueur t’a le plus marqué ?",
     "⏱️ Elche 2-3 Atlético. Atlético s’impose au bout d’un match sous haute tension. Quel joueur a fait basculer la soirée ?",
     "⏱️ Elche 2-3 Atlético. Atlético repart avec la victoire, au terme d’un score serré qui ne laisse aucune marge. Qui t’a le plus convaincu ?",
-    "⏱️ Elche 2-3 Atlético ! Ton joueur du match ? 👇"
+    "⏱️ Elche 2-3 Atlético ! Ton joueur du match ? 👇",
+    "⏱️ PSG 2-0 Lorient. Le PSG s’impose, et le score coupe court au suspense. Qui a donné le ton dans ce match ?"
   ]
 }
