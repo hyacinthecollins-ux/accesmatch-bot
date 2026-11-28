@@ -3366,12 +3366,12 @@
       "match_id": 559617,
       "label": "LE MANS-LILLE",
       "kickoff": "2026-11-28T19:45:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr559617-20261128.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-11-28T21:52:29Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r564762": {
@@ -3670,10 +3670,9 @@
       ]
     }
   },
-  "llm_calls": 868,
-  "llm_posts": 225,
+  "llm_calls": 871,
+  "llm_posts": 226,
   "x_texts": [
-    "🔥 Lyon × Monaco demain à 20h45 !",
     "⏰ Coup d'envoi dans 1 heure : Everton × Liverpool !",
     "⏰ Everton-Liverpool, choc de Premier League : coup d’envoi dans 1 heure, à 13h ! Thierno Barry (6 buts) et Alexander Isak (7) seront à surveiller. Qui gagne ?",
     "⏰ Everton-Liverpool, le grand rendez-vous de Premier League approche : coup d’envoi dans 1 heure, à 13h ! Thierno Barry (6 buts) et Alexander Isak (7) sont attendus, Florian Wirtz aussi. Qui gagne ?",
@@ -3702,6 +3701,7 @@
     "⏱️ PSG 2-0 Lorient ! Ton joueur du match ? 👇",
     "⏱️ Le Mans 2-1 Lille. Le Mans fait tomber un gros morceau en Ligue 1 : la soirée avait le goût des grands rendez-vous. Qui mérite les honneurs ?",
     "⏱️ PSG 2-0 Lorient. Le PSG garde Lorient à distance jusqu’au bout : la tension est retombée, le score est là. Qui a fait la différence ?",
-    "⏱️ Le Mans 2-1 Lille. Le Mans s’offre une soirée de gala face à un gros morceau : le public va savourer ce succès. Qui vous a le plus marqué ?"
+    "⏱️ Le Mans 2-1 Lille. Le Mans s’offre une soirée de gala face à un gros morceau : le public va savourer ce succès. Qui vous a le plus marqué ?",
+    "⏱️ Le Mans et Lille se quittent sur un match nul. Une affiche de gala sans vainqueur : quel joueur a marqué la soirée ?"
   ]
 }
