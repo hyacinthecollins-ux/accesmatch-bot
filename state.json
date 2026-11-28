@@ -3358,7 +3358,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-28T21:42:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "f559617": {
@@ -3371,7 +3371,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-28T21:52:29Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3656,11 +3656,9 @@
       ]
     }
   },
-  "llm_calls": 857,
-  "llm_posts": 222,
+  "llm_calls": 864,
+  "llm_posts": 223,
   "x_texts": [
-    "🔥 Everton-Liverpool, demain à 13h (heure de Paris) en Premier League : Thierno Barry (6 buts, 1 passe décisive) et Alexander Isak (7 buts) sont attendus, Florian Wirtz à surveiller. Qui fera la différence ?",
-    "🚨 Auxerre × OM : rendez-vous demain à 15h !",
     "🔥 Arsenal × Man City demain à 17h30 !",
     "🔥 Dortmund × Leverkusen demain à 19h30 !",
     "🔥 Lyon × Monaco demain à 20h45 !",
@@ -3688,6 +3686,8 @@
     "⏱️ Elche 2-3 Atlético. Atlético s’impose au bout d’un match sous haute tension. Quel joueur a fait basculer la soirée ?",
     "⏱️ Elche 2-3 Atlético. Atlético repart avec la victoire, au terme d’un score serré qui ne laisse aucune marge. Qui t’a le plus convaincu ?",
     "⏱️ Elche 2-3 Atlético ! Ton joueur du match ? 👇",
-    "⏱️ PSG 2-0 Lorient. Le PSG s’impose, et le score coupe court au suspense. Qui a donné le ton dans ce match ?"
+    "⏱️ PSG 2-0 Lorient. Le PSG s’impose, et le score coupe court au suspense. Qui a donné le ton dans ce match ?",
+    "⏱️ PSG 2-0 Lorient ! Ton joueur du match ? 👇",
+    "⏱️ Le Mans 2-1 Lille. Le Mans fait tomber un gros morceau en Ligue 1 : la soirée avait le goût des grands rendez-vous. Qui mérite les honneurs ?"
   ]
 }
