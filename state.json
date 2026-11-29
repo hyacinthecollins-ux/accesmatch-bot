@@ -3486,12 +3486,12 @@
       "match_id": 559615,
       "label": "LYON-MONACO",
       "kickoff": "2026-11-29T19:45:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr559615-20261129.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-11-29T21:52:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3780,10 +3780,9 @@
       "stars": []
     }
   },
-  "llm_calls": 936,
-  "llm_posts": 236,
+  "llm_calls": 940,
+  "llm_posts": 237,
   "x_texts": [
-    "⏱️ Brentford passe quatre buts à Man United : 0-4 au coup de sifflet final. Le score résonne fort. Quel joueur t’a le plus marqué ?",
     "⏱️ Elche 2-3 Atlético. Atlético s’impose au bout d’un match sous haute tension. Quel joueur a fait basculer la soirée ?",
     "⏱️ Elche 2-3 Atlético. Atlético repart avec la victoire, au terme d’un score serré qui ne laisse aucune marge. Qui t’a le plus convaincu ?",
     "⏱️ Elche 2-3 Atlético ! Ton joueur du match ? 👇",
@@ -3812,6 +3811,7 @@
     "⏱️ Dortmund 1-2 Leverkusen ! Leverkusen sort vainqueur de cette affiche de gala : le gros morceau a tenu ses promesses. Quel est ton verdict ?",
     "⏱️ Dortmund 1-2 Leverkusen ! Leverkusen s’impose dans un rendez-vous de prestige : le gros morceau a été au rendez-vous. Qui a marqué les esprits ?",
     "⏱️ Lyon 1-3 Monaco ! Ton joueur du match ? 👇",
-    "⏱️ Lyon 1-3 Monaco ! Monaco s’impose et impose son rythme au tableau d’affichage. Lyon n’a pas trouvé la réponse. Qui t’a le plus convaincu ?"
+    "⏱️ Lyon 1-3 Monaco ! Monaco s’impose et impose son rythme au tableau d’affichage. Lyon n’a pas trouvé la réponse. Qui t’a le plus convaincu ?",
+    "⏱️ Lyon et Monaco se quittent sur un match nul en Ligue 1. Pas de vainqueur au bout : les deux équipes se neutralisent. Qui a le mieux maîtrisé son match ?"
   ]
 }
