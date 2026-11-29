@@ -3454,6 +3454,19 @@
       "created": "2026-11-29T16:12:28Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h558510": {
+      "kind": "x1",
+      "match_id": 558510,
+      "label": "CAGLIARI-AC MILAN",
+      "kickoff": "2026-11-30T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x558510-20261130.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-11-29T16:52:31Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
