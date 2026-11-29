@@ -3467,6 +3467,19 @@
       "created": "2026-11-29T16:52:31Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r564766": {
+      "kind": "result",
+      "match_id": 564766,
+      "label": "DEPORTIVO-BARÇA",
+      "kickoff": "2026-11-29T15:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r564766-20261129.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-11-29T17:22:30Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
