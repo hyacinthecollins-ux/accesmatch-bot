@@ -3467,6 +3467,19 @@
       "created": "2026-11-29T18:42:39Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "f565872": {
+      "kind": "xr",
+      "match_id": 565872,
+      "label": "DORTMUND-LEVERKUSEN",
+      "kickoff": "2026-11-29T18:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr565872-20261129.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-11-29T20:32:34Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
