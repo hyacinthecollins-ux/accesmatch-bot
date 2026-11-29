@@ -3452,7 +3452,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-29T16:12:28Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3741,10 +3741,9 @@
       "stars": []
     }
   },
-  "llm_calls": 895,
-  "llm_posts": 229,
+  "llm_calls": 899,
+  "llm_posts": 230,
   "x_texts": [
-    "⏰ Arsenal-Man City, l’affiche est lancée : coup d’envoi dans 1 heure, à 17h30 ! Kai Havertz (3 buts, 1 passe décisive), Bukayo Saka (3 buts) et Erling Haaland (9 buts) sont à surveiller. Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Arsenal × Man City !",
     "⏰ Dortmund-Leverkusen en Bundesliga : encore 1h24 avant le coup d’envoi à 19h30 ! Guirassy (3 buts, 2 passes décisives) et Schick (9 buts, 2 passes décisives) ont de quoi gâcher le dîner adverse. Qui va l’emporter ?",
     "⏰ Dortmund-Leverkusen, choc de Bundesliga : coup d’envoi dans 1h24, à 19h30 ! Guirassy (3 buts, 2 passes décisives) et Schick (9 buts, 2 passes décisives) sont attendus. Qui fera trembler les filets ?",
@@ -3773,6 +3772,7 @@
     "⏱️ Everton 1-1 Liverpool ! Ton joueur du match ? 👇",
     "⏱️ Everton 1-1 Liverpool ! Ton joueur du match ? 👇",
     "⏱️ Everton et Liverpool se quittent sur un 1-1. Le derby n’a pas choisi son camp ! Qui t’a le plus convaincu ?",
-    "⏱️ En Ligue 1, Auxerre 0-2 OM : Auxerre reste muet, OM repart avec la victoire. Quel joueur t’a le plus marqué ?"
+    "⏱️ En Ligue 1, Auxerre 0-2 OM : Auxerre reste muet, OM repart avec la victoire. Quel joueur t’a le plus marqué ?",
+    "⏱️ Auxerre 0-2 OM : le coup de sifflet final confirme la victoire de l’OM. Quel joueur a le plus pesé dans ce match ?"
   ]
 }
