@@ -3400,6 +3400,32 @@
       "created": "2026-11-29T00:02:11Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r560656": {
+      "kind": "result",
+      "match_id": 560656,
+      "label": "EVERTON-LIVERPOOL",
+      "kickoff": "2026-11-29T12:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560656-20261129.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-11-29T14:02:31Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f560656": {
+      "kind": "xr",
+      "match_id": 560656,
+      "label": "EVERTON-LIVERPOOL",
+      "kickoff": "2026-11-29T12:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr560656-20261129.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-11-29T14:02:31Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
