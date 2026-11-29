@@ -3427,6 +3427,32 @@
       "created": "2026-11-29T14:02:31Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r559619": {
+      "kind": "result",
+      "match_id": 559619,
+      "label": "AUXERRE-OM",
+      "kickoff": "2026-11-29T14:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r559619-20261129.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-11-29T16:12:28Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f559619": {
+      "kind": "xr",
+      "match_id": 559619,
+      "label": "AUXERRE-OM",
+      "kickoff": "2026-11-29T14:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr559619-20261129.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-11-29T16:12:28Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
