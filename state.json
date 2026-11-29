@@ -3398,7 +3398,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-29T00:02:11Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3681,12 +3681,15 @@
       "stars": [
         "Lamine Camara"
       ]
+    },
+    "104": {
+      "t": "2026-11-29T00:02:16Z",
+      "stars": []
     }
   },
-  "llm_calls": 871,
-  "llm_posts": 226,
+  "llm_calls": 873,
+  "llm_posts": 227,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Everton × Liverpool !",
     "⏰ Everton-Liverpool, choc de Premier League : coup d’envoi dans 1 heure, à 13h ! Thierno Barry (6 buts) et Alexander Isak (7) seront à surveiller. Qui gagne ?",
     "⏰ Everton-Liverpool, le grand rendez-vous de Premier League approche : coup d’envoi dans 1 heure, à 13h ! Thierno Barry (6 buts) et Alexander Isak (7) sont attendus, Florian Wirtz aussi. Qui gagne ?",
     "⏰ Auxerre-OM, le duel de Ligue 1 approche : coup d’envoi dans 1 heure, à 15h ! Cameron Archer (6 buts) et Amine Gouiri (8 buts, 4 passes décisives) seront attendus. Qui fera la différence ?",
@@ -3715,6 +3718,7 @@
     "⏱️ Le Mans 2-1 Lille. Le Mans fait tomber un gros morceau en Ligue 1 : la soirée avait le goût des grands rendez-vous. Qui mérite les honneurs ?",
     "⏱️ PSG 2-0 Lorient. Le PSG garde Lorient à distance jusqu’au bout : la tension est retombée, le score est là. Qui a fait la différence ?",
     "⏱️ Le Mans 2-1 Lille. Le Mans s’offre une soirée de gala face à un gros morceau : le public va savourer ce succès. Qui vous a le plus marqué ?",
-    "⏱️ Le Mans et Lille se quittent sur un match nul. Une affiche de gala sans vainqueur : quel joueur a marqué la soirée ?"
+    "⏱️ Le Mans et Lille se quittent sur un match nul. Une affiche de gala sans vainqueur : quel joueur a marqué la soirée ?",
+    "🔥 Demain à 20h45, Cagliari reçoit AC Milan en Serie A. Daniel Maldini (5 buts), Alphadjo Cisse (6) et Adrien Rabiot (5 buts, 6 passes décisives) sont à surveiller. Qui fera parler la poudre ?"
   ]
 }
