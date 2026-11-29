@@ -3478,7 +3478,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-29T20:32:34Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3767,10 +3767,9 @@
       "stars": []
     }
   },
-  "llm_calls": 921,
-  "llm_posts": 232,
+  "llm_calls": 923,
+  "llm_posts": 233,
   "x_texts": [
-    "⏰ Lyon-Monaco, choc de Ligue 1 : rendez-vous dans 1h, coup d’envoi à 20h45 ! Nuamah (4 buts, 1 passe), Athekame (2 buts, 3 passes) et Brunner (4 buts) sont attendus. Qui gagne ?",
     "⏱️ Man United 0-4 Brentford. Brentford frappe fort, Man United n’a pas trouvé la réponse. La victoire est nette : quel moment a tout changé selon toi ?",
     "⏰ Plus qu’une heure avant Lyon-Monaco : coup d’envoi à 20h45 en Ligue 1. Nuamah (4 buts, 1 passe), Athekame (2 buts, 3 passes) et Brunner (4 buts) sont à surveiller. Votre buteur ?",
     "⏱️ Man United 0-4 Brentford. Brentford repart avec une victoire nette, Man United reste sans réponse. Le score parle fort. Qui a marqué les esprits ?",
@@ -3799,6 +3798,7 @@
     "🔥 C'est bientôt : Cagliari × AC Milan dans 1 heure !",
     "⏱️ Arsenal 2-2 Man City ! Un nul qui laisse la tension intacte : personne ne prend le dessus. Ce partage, tu le vois comme un bon point ?",
     "⏱️ Arsenal None-None Man City ! Ton joueur du match ? 👇",
-    "⏱️ Arsenal 2-2 Man City ! Ton joueur du match ? 👇"
+    "⏱️ Arsenal 2-2 Man City ! Ton joueur du match ? 👇",
+    "⏱️ Dortmund 1-2 Leverkusen ! Leverkusen repart avec la victoire, Dortmund reste à quai : la soirée avait des airs de gala. Qui a fait basculer ce match ?"
   ]
 }
