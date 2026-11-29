@@ -3465,7 +3465,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-29T16:52:31Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3754,10 +3754,9 @@
       "stars": []
     }
   },
-  "llm_calls": 902,
+  "llm_calls": 905,
   "llm_posts": 230,
   "x_texts": [
-    "⏰ Dortmund-Leverkusen en Bundesliga : encore 1h24 avant le coup d’envoi à 19h30 ! Guirassy (3 buts, 2 passes décisives) et Schick (9 buts, 2 passes décisives) ont de quoi gâcher le dîner adverse. Qui va l’emporter ?",
     "⏰ Dortmund-Leverkusen, choc de Bundesliga : coup d’envoi dans 1h24, à 19h30 ! Guirassy (3 buts, 2 passes décisives) et Schick (9 buts, 2 passes décisives) sont attendus. Qui fera trembler les filets ?",
     "⏰ Dortmund-Leverkusen, choc de Bundesliga : coup d’envoi dans 1h24, à 19h30 ! Nmecha (5 buts), Guirassy (3 buts, 2 passes) et Schick (9 buts, 2 passes) sont à surveiller. Qui l’emporte, sans faire durer le suspense ?",
     "⏱️ HSV et Bayern se quittent sur un 0-0. Les filets sont restés muets : la tension, elle, n’a pas trouvé de sortie. Qui a le mieux maîtrisé ce bras de fer ?",
@@ -3786,6 +3785,7 @@
     "⏱️ Everton et Liverpool se quittent sur un 1-1. Le derby n’a pas choisi son camp ! Qui t’a le plus convaincu ?",
     "⏱️ En Ligue 1, Auxerre 0-2 OM : Auxerre reste muet, OM repart avec la victoire. Quel joueur t’a le plus marqué ?",
     "⏱️ Auxerre 0-2 OM : le coup de sifflet final confirme la victoire de l’OM. Quel joueur a le plus pesé dans ce match ?",
-    "⏱️ Auxerre 0-2 OM ! Ton joueur du match ? 👇"
+    "⏱️ Auxerre 0-2 OM ! Ton joueur du match ? 👇",
+    "🔥 C'est bientôt : Cagliari × AC Milan dans 1 heure !"
   ]
 }
