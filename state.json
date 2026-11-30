@@ -3332,7 +3332,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-30T21:52:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3621,10 +3621,9 @@
       "stars": []
     }
   },
-  "llm_calls": 944,
-  "llm_posts": 238,
+  "llm_calls": 948,
+  "llm_posts": 239,
   "x_texts": [
-    "⏱️ Elche 2-3 Atlético. Atlético repart avec la victoire, au terme d’un score serré qui ne laisse aucune marge. Qui t’a le plus convaincu ?",
     "⏱️ Elche 2-3 Atlético ! Ton joueur du match ? 👇",
     "⏱️ PSG 2-0 Lorient. Le PSG s’impose, et le score coupe court au suspense. Qui a donné le ton dans ce match ?",
     "⏱️ PSG 2-0 Lorient ! Ton joueur du match ? 👇",
@@ -3653,6 +3652,7 @@
     "⏱️ Lyon 1-3 Monaco ! Ton joueur du match ? 👇",
     "⏱️ Lyon 1-3 Monaco ! Monaco s’impose et impose son rythme au tableau d’affichage. Lyon n’a pas trouvé la réponse. Qui t’a le plus convaincu ?",
     "⏱️ Lyon et Monaco se quittent sur un match nul en Ligue 1. Pas de vainqueur au bout : les deux équipes se neutralisent. Qui a le mieux maîtrisé son match ?",
-    "⏱️ Cagliari 0-1 AC Milan ! AC Milan repart avec la victoire, Cagliari reste muet au tableau. Un but suffit, et le verdict est là. Qui t’a convaincu ?"
+    "⏱️ Cagliari 0-1 AC Milan ! AC Milan repart avec la victoire, Cagliari reste muet au tableau. Un but suffit, et le verdict est là. Qui t’a convaincu ?",
+    "⏱️ Cagliari et AC Milan se neutralisent en Serie A ! Aucun vainqueur au terme du match. Quel moment t’a le plus marqué ?"
   ]
 }
