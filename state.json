@@ -1,19 +1,5 @@
 {
   "items": {
-    "p565845": {
-      "kind": "preview",
-      "match_id": 565845,
-      "label": "BAYERN-DORTMUND",
-      "kickoff": "2026-10-31T17:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p565845-20261031.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-10-30T00:10:51Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
     "p564732": {
       "kind": "preview",
       "match_id": 564732,
@@ -69,21 +55,6 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
-    },
-    "h565845": {
-      "kind": "x1",
-      "match_id": 565845,
-      "label": "BAYERN-DORTMUND",
-      "kickoff": "2026-10-31T17:30:00Z",
-      "status": "scheduled",
-      "poster": "posters/x565845-20261031.jpg",
-      "post_id": "6ae55961ceb491e585d3acca",
-      "due": "2026-10-31T16:30:00Z",
-      "created": "2026-10-31T02:58:08Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "⏰ Dans 1 heure, Bayern-Dortmund en Bundesliga : coup d’envoi à 18h30 ! Michael Olise (6 buts, 3 passes décisives) et Sehrou Guirassy (2 buts, 2 passes décisives) à surveiller. Ton score ?\n\n#FCBayern #Dortmund #Bundesliga #Olise",
-      "text_src": "IA"
     },
     "h564732": {
       "kind": "x1",
@@ -189,20 +160,6 @@
       "design": "crests-v1",
       "text": "⏰ OM-Toulouse en Ligue 1 : coup d’envoi dans 1 heure, à 20h45 ! Amine Gouiri (5 buts, 2 passes décisives) et Casper Tengstedt (5 buts, 1 passe décisive) à surveiller. Ton buteur ?\n\n#OM #Toulouse #Ligue1 #Gouiri",
       "text_src": "IA"
-    },
-    "r565845": {
-      "kind": "result",
-      "match_id": 565845,
-      "label": "BAYERN-DORTMUND",
-      "kickoff": "2026-10-31T17:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r565845-20261031.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-10-31T20:00:44Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
     },
     "r564732": {
       "kind": "result",
