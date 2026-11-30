@@ -1,19 +1,5 @@
 {
   "items": {
-    "p560626": {
-      "kind": "preview",
-      "match_id": 560626,
-      "label": "CHELSEA-MAN UNITED",
-      "kickoff": "2026-10-31T12:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p560626-20261031.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-10-30T00:10:51Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
     "p560623": {
       "kind": "preview",
       "match_id": 560623,
@@ -97,21 +83,6 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
-    },
-    "h560626": {
-      "kind": "x1",
-      "match_id": 560626,
-      "label": "CHELSEA-MAN UNITED",
-      "kickoff": "2026-10-31T12:30:00Z",
-      "status": "scheduled",
-      "poster": "posters/x560626-20261031.jpg",
-      "post_id": "6ae55950406ab8a01896447a",
-      "due": "2026-10-31T11:06:00Z",
-      "created": "2026-10-31T02:58:08Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "⏰ Chelsea-Man United, choc de Premier League : coup d’envoi dans 1h24, à 13h30 ! João Pedro (5 buts, 3 passes décisives) et Bryan Mbeumo (4 buts) sont attendus. Qui gagne ?\n\n#CFC #MUFC #PremierLeague #JoãoPedro",
-      "text_src": "IA"
     },
     "h560623": {
       "kind": "x1",
@@ -232,20 +203,6 @@
       "design": "crests-v1",
       "text": "⏰ Dans 1 heure, Liverpool-Arsenal : coup d’envoi à 17h30, heure de Paris. Un choc de Premier League, avec Alexander Isak (6 buts) et Bukayo Saka (3) à surveiller. Soirée de gala : qui gagne ?\n\n#LFC #Arsenal #PremierLeague #Isak",
       "text_src": "IA"
-    },
-    "r560626": {
-      "kind": "result",
-      "match_id": 560626,
-      "label": "CHELSEA-MAN UNITED",
-      "kickoff": "2026-10-31T12:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r560626-20261031.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-10-31T15:00:58Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
     },
     "r560623": {
       "kind": "result",
