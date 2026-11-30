@@ -1,19 +1,5 @@
 {
   "items": {
-    "p560623": {
-      "kind": "preview",
-      "match_id": 560623,
-      "label": "MAN CITY-BRIGHTON HOVE",
-      "kickoff": "2026-10-31T15:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p560623-20261031.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-10-30T00:10:51Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
     "p565845": {
       "kind": "preview",
       "match_id": 565845,
@@ -83,21 +69,6 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
-    },
-    "h560623": {
-      "kind": "x1",
-      "match_id": 560623,
-      "label": "MAN CITY-BRIGHTON HOVE",
-      "kickoff": "2026-10-31T15:00:00Z",
-      "status": "scheduled",
-      "poster": "posters/x560623-20261031.jpg",
-      "post_id": "6ae559571891472093ae76a8",
-      "due": "2026-10-31T14:00:00Z",
-      "created": "2026-10-31T02:58:08Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "⏰ Dans 1 heure, Man City reçoit Brighton Hove en Premier League : coup d’envoi à 16h (heure de Paris). Haaland (9 buts), Cherki (4 buts, 2 passes décisives) et Groß (3 buts, 4 passes décisives) à surveiller. Qui gagne ?\n\n#MCFC #BrightonHove #PremierLeague #Haaland",
-      "text_src": "IA"
     },
     "h565845": {
       "kind": "x1",
@@ -203,20 +174,6 @@
       "design": "crests-v1",
       "text": "⏰ Dans 1 heure, Liverpool-Arsenal : coup d’envoi à 17h30, heure de Paris. Un choc de Premier League, avec Alexander Isak (6 buts) et Bukayo Saka (3) à surveiller. Soirée de gala : qui gagne ?\n\n#LFC #Arsenal #PremierLeague #Isak",
       "text_src": "IA"
-    },
-    "r560623": {
-      "kind": "result",
-      "match_id": 560623,
-      "label": "MAN CITY-BRIGHTON HOVE",
-      "kickoff": "2026-10-31T15:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r560623-20261031.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-10-31T17:00:55Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
     },
     "h559645": {
       "kind": "x1",
