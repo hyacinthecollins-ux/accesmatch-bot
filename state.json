@@ -3452,6 +3452,45 @@
       "created": "2026-12-01T15:02:34Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h560669": {
+      "kind": "x1",
+      "match_id": 560669,
+      "label": "MAN CITY-LEEDS UNITED",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560669-20261202.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-01T16:32:34Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h560665": {
+      "kind": "x1",
+      "match_id": 560665,
+      "label": "CHELSEA-CRYSTAL PALACE",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560665-20261202.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-01T16:32:34Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h560663": {
+      "kind": "x1",
+      "match_id": 560663,
+      "label": "LIVERPOOL-SUNDERLAND",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560663-20261202.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-01T16:32:34Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
