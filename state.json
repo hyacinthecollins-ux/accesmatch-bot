@@ -3346,7 +3346,8 @@
       "due": null,
       "created": "2026-12-01T00:02:28Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a564855": {
       "kind": "x24",
@@ -3358,7 +3359,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-01T00:02:28Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560669": {
@@ -3372,7 +3373,8 @@
       "due": null,
       "created": "2026-12-01T00:02:28Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560669": {
       "kind": "x24",
@@ -3384,7 +3386,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-01T00:02:28Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560665": {
@@ -3398,7 +3400,8 @@
       "due": null,
       "created": "2026-12-01T00:02:28Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560665": {
       "kind": "x24",
@@ -3410,7 +3413,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-01T00:02:28Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560663": {
@@ -3424,7 +3427,8 @@
       "due": null,
       "created": "2026-12-01T00:02:28Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560663": {
       "kind": "x24",
@@ -3436,7 +3440,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-01T00:02:28Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560670": {
@@ -3450,7 +3454,8 @@
       "due": null,
       "created": "2026-12-01T00:02:28Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "p560667": {
       "kind": "preview",
@@ -3463,7 +3468,8 @@
       "due": null,
       "created": "2026-12-01T00:02:28Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "p564857": {
       "kind": "preview",
@@ -3476,7 +3482,8 @@
       "due": null,
       "created": "2026-12-01T00:02:28Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a564857": {
       "kind": "x24",
@@ -3488,7 +3495,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-01T00:02:28Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3502,7 +3509,7 @@
       "stars": []
     },
     "65": {
-      "t": "2026-11-20T00:00:50Z",
+      "t": "2026-12-01T00:02:38Z",
       "stars": [
         "Phil Foden",
         "Rayan Cherki",
@@ -3528,7 +3535,7 @@
       ]
     },
     "81": {
-      "t": "2026-11-21T00:00:44Z",
+      "t": "2026-12-01T00:02:38Z",
       "stars": [
         "Rodri",
         "Pedri",
@@ -3554,7 +3561,7 @@
       ]
     },
     "64": {
-      "t": "2026-11-21T00:00:44Z",
+      "t": "2026-12-01T00:02:38Z",
       "stars": [
         "Florian Wirtz",
         "Bradley Barcola"
@@ -3617,7 +3624,7 @@
       "stars": []
     },
     "341": {
-      "t": "2026-11-06T00:01:01Z",
+      "t": "2026-12-01T00:02:38Z",
       "stars": []
     },
     "73": {
@@ -3649,7 +3656,7 @@
       "stars": []
     },
     "354": {
-      "t": "2026-11-07T00:00:58Z",
+      "t": "2026-12-01T00:02:38Z",
       "stars": []
     },
     "107": {
@@ -3775,16 +3782,19 @@
     "104": {
       "t": "2026-11-29T00:02:16Z",
       "stars": []
+    },
+    "92": {
+      "t": "2026-12-01T00:02:38Z",
+      "stars": []
+    },
+    "71": {
+      "t": "2026-12-01T00:02:38Z",
+      "stars": []
     }
   },
-  "llm_calls": 950,
-  "llm_posts": 240,
+  "llm_calls": 963,
+  "llm_posts": 245,
   "x_texts": [
-    "⏱️ PSG 2-0 Lorient. Le PSG s’impose, et le score coupe court au suspense. Qui a donné le ton dans ce match ?",
-    "⏱️ PSG 2-0 Lorient ! Ton joueur du match ? 👇",
-    "⏱️ Le Mans 2-1 Lille. Le Mans fait tomber un gros morceau en Ligue 1 : la soirée avait le goût des grands rendez-vous. Qui mérite les honneurs ?",
-    "⏱️ PSG 2-0 Lorient. Le PSG garde Lorient à distance jusqu’au bout : la tension est retombée, le score est là. Qui a fait la différence ?",
-    "⏱️ Le Mans 2-1 Lille. Le Mans s’offre une soirée de gala face à un gros morceau : le public va savourer ce succès. Qui vous a le plus marqué ?",
     "⏱️ Le Mans et Lille se quittent sur un match nul. Une affiche de gala sans vainqueur : quel joueur a marqué la soirée ?",
     "🔥 Demain à 20h45, Cagliari reçoit AC Milan en Serie A. Daniel Maldini (5 buts), Alphadjo Cisse (6) et Adrien Rabiot (5 buts, 6 passes décisives) sont à surveiller. Qui fera parler la poudre ?",
     "⚽ Serie A : Cagliari × AC Milan demain à 20h45 !",
@@ -3809,6 +3819,11 @@
     "⏱️ Lyon et Monaco se quittent sur un match nul en Ligue 1. Pas de vainqueur au bout : les deux équipes se neutralisent. Qui a le mieux maîtrisé son match ?",
     "⏱️ Cagliari 0-1 AC Milan ! AC Milan repart avec la victoire, Cagliari reste muet au tableau. Un but suffit, et le verdict est là. Qui t’a convaincu ?",
     "⏱️ Cagliari et AC Milan se neutralisent en Serie A ! Aucun vainqueur au terme du match. Quel moment t’a le plus marqué ?",
-    "⏱️ Cagliari 0-1 AC Milan ! AC Milan repart vainqueur, Cagliari reste à zéro. Un seul but sépare les deux équipes : qui a fait la différence selon toi ?"
+    "⏱️ Cagliari 0-1 AC Milan ! AC Milan repart vainqueur, Cagliari reste à zéro. Un seul but sépare les deux équipes : qui a fait la différence selon toi ?",
+    "🔥 Demain à 19h (heure de Paris), Real Sociedad reçoit le Real Madrid en Liga. Luka Sučić (5 buts) face à Kylian Mbappé (14 buts) : qui frappe le premier ?",
+    "🔥 Demain à 20h30 (heure de Paris), Man City reçoit Leeds United en Premier League. Haaland (10 buts), Cherki (5) et Calvert-Lewin (5) sont à surveiller. Qui prendra le dessus ?",
+    "🔥 Demain à 20h30 (heure de Paris), Chelsea reçoit Crystal Palace en Premier League. João Pedro (5 buts, 3 passes décisives) et Jørgen Strand Larsen (3 buts, 1 passe décisive) sont à surveiller. Qui fera trembler les filets ?",
+    "🔥 Liverpool reçoit Sunderland demain à 20h30 (heure de Paris) en Premier League : Alexander Isak (7 buts) et Enzo Le Fée (3 buts, 1 passe décisive) sont attendus, Florian Wirtz aussi. Qui fera mouche ?",
+    "🔥 Place au grand rendez-vous : demain à 21h30 (heure de Paris), le Barça reçoit l’Atlético en Liga. Raphinha (18 buts, 2 passes décisives) et Lamine Yamal (11 buts, 11 passes décisives) sont attendus. Qui gagne ?"
   ]
 }
