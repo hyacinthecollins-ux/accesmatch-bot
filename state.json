@@ -3405,7 +3405,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-01T16:32:34Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h560665": {
@@ -3418,7 +3418,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-01T16:32:34Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h560663": {
@@ -3431,7 +3431,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-01T16:32:34Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3728,12 +3728,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1008,
-  "llm_posts": 253,
+  "llm_calls": 1018,
+  "llm_posts": 254,
   "x_texts": [
-    "⏱️ Dortmund 1-2 Leverkusen ! Leverkusen repart avec la victoire, Dortmund reste à quai : la soirée avait des airs de gala. Qui a fait basculer ce match ?",
-    "⏱️ Dortmund 1-2 Leverkusen ! Leverkusen sort vainqueur de cette affiche de gala : le gros morceau a tenu ses promesses. Quel est ton verdict ?",
-    "⏱️ Dortmund 1-2 Leverkusen ! Leverkusen s’impose dans un rendez-vous de prestige : le gros morceau a été au rendez-vous. Qui a marqué les esprits ?",
     "⏱️ Lyon 1-3 Monaco ! Ton joueur du match ? 👇",
     "⏱️ Lyon 1-3 Monaco ! Monaco s’impose et impose son rythme au tableau d’affichage. Lyon n’a pas trouvé la réponse. Qui t’a le plus convaincu ?",
     "⏱️ Lyon et Monaco se quittent sur un match nul en Ligue 1. Pas de vainqueur au bout : les deux équipes se neutralisent. Qui a le mieux maîtrisé son match ?",
@@ -3760,6 +3757,9 @@
     "🔥 C'est bientôt : Real Sociedad × Real Madrid dans 1 heure !",
     "⏰ Man City-Leeds United, c’est dans 1 heure : coup d’envoi à 20h30 en Premier League. Haaland (10 buts), Cherki (5 buts, 2 passes) et Calvert-Lewin (5 buts, 2 passes) à surveiller. Qui gagne ?",
     "⏰ Chelsea reçoit Crystal Palace en Premier League : rendez-vous dans 1 heure, à 20h30. João Pedro (5 buts, 3 passes) et Jørgen Strand Larsen (3 buts, 1 passe) auront de quoi faire parler d’eux. Votre buteur ?",
-    "⏰ Liverpool-Sunderland, c’est dans 1 heure : coup d’envoi à 20h30 en Premier League. Isak (7 buts), Szoboszlai (3 buts, 1 passe) et Enzo Le Fée (3 buts, 1 passe) à surveiller. Qui gagne ?"
+    "⏰ Liverpool-Sunderland, c’est dans 1 heure : coup d’envoi à 20h30 en Premier League. Isak (7 buts), Szoboszlai (3 buts, 1 passe) et Enzo Le Fée (3 buts, 1 passe) à surveiller. Qui gagne ?",
+    "⏰ Coup d'envoi dans 1 heure : Man City × Leeds United !",
+    "⏰ À 20h30, Chelsea reçoit Crystal Palace en Premier League : coup d’envoi dans une heure. João Pedro (5 buts, 3 passes décisives) et Jørgen Strand Larsen (3 buts, 1 passe décisive) sont attendus. Qui gagne ?",
+    "🚨 Liverpool × Sunderland dans 1 heure (Premier League) !"
   ]
 }
