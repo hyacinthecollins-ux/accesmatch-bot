@@ -3508,7 +3508,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-01T15:02:34Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3805,10 +3805,9 @@
       "stars": []
     }
   },
-  "llm_calls": 994,
+  "llm_calls": 997,
   "llm_posts": 250,
   "x_texts": [
-    "⏰ Cagliari reçoit AC Milan en Serie A : coup d’envoi dans 1 heure, à 20h45 ! Daniel Maldini (5 buts) et Adrien Rabiot (5 buts, 6 passes décisives) seront à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Cagliari × AC Milan dans 1 heure !",
     "⏱️ Arsenal 2-2 Man City ! Un nul qui laisse la tension intacte : personne ne prend le dessus. Ce partage, tu le vois comme un bon point ?",
     "⏱️ Arsenal None-None Man City ! Ton joueur du match ? 👇",
@@ -3837,6 +3836,7 @@
     "🔥 Chelsea reçoit Crystal Palace en Premier League demain à 20h30 (heure de Paris) : João Pedro et Morgan Rogers, 5 buts chacun, sont attendus. Qui fait trembler les filets ?",
     "🔥 Liverpool reçoit Sunderland en Premier League demain à 20h30 (heure de Paris) : Isak, 7 buts, et Szoboszlai, 3 buts et 1 passe, sont à surveiller. Le match ne se gagnera pas à pile ou face… qui l’emporte ?",
     "🔥 Le Barça et l’Atlético se retrouvent pour une affiche de gala en Liga demain à 21h30 (heure de Paris). Raphinha (18 buts, 2 passes décisives) et Lamine Yamal (11 buts, 11 passes) sont à suivre. Qui fera la différence ?",
-    "⏰ Real Sociedad reçoit le Real Madrid en Liga : coup d’envoi dans 1 heure, à 19h (heure de Paris). Luka Sučić (5 buts) et Kylian Mbappé (14 buts, 3 passes) sont à surveiller. Qui gagne ?"
+    "⏰ Real Sociedad reçoit le Real Madrid en Liga : coup d’envoi dans 1 heure, à 19h (heure de Paris). Luka Sučić (5 buts) et Kylian Mbappé (14 buts, 3 passes) sont à surveiller. Qui gagne ?",
+    "🔥 C'est bientôt : Real Sociedad × Real Madrid dans 1 heure !"
   ]
 }
