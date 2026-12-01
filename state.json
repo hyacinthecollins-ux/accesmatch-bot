@@ -3439,12 +3439,12 @@
       "match_id": 564857,
       "label": "BARÇA-ATLÉTICO",
       "kickoff": "2026-12-02T20:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x564857-20261202.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-01T17:32:32Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3741,10 +3741,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1034,
-  "llm_posts": 257,
+  "llm_calls": 1037,
+  "llm_posts": 258,
   "x_texts": [
-    "⏱️ Cagliari 0-1 AC Milan ! AC Milan repart vainqueur, Cagliari reste à zéro. Un seul but sépare les deux équipes : qui a fait la différence selon toi ?",
     "🔥 Demain à 19h (heure de Paris), Real Sociedad reçoit le Real Madrid en Liga. Luka Sučić (5 buts) face à Kylian Mbappé (14 buts) : qui frappe le premier ?",
     "🔥 Demain à 20h30 (heure de Paris), Man City reçoit Leeds United en Premier League. Haaland (10 buts), Cherki (5) et Calvert-Lewin (5) sont à surveiller. Qui prendra le dessus ?",
     "🔥 Demain à 20h30 (heure de Paris), Chelsea reçoit Crystal Palace en Premier League. João Pedro (5 buts, 3 passes décisives) et Jørgen Strand Larsen (3 buts, 1 passe décisive) sont à surveiller. Qui fera trembler les filets ?",
@@ -3773,6 +3772,7 @@
     "⏰ À 20h30, Chelsea accueille Crystal Palace en Premier League. João Pedro (5 buts, 3 passes) et Jørgen Strand Larsen (3 buts, 1 passe) seront à surveiller. Le match approche : qui trouve le chemin des filets ?",
     "🚨 Liverpool × Sunderland dans 1 heure (Premier League) !",
     "⏰ Barça-Atlético, coup d’envoi dans 1 heure, à 21h30 en Liga ! Raphinha (18 buts, 2 passes) et Lamine Yamal (11 buts, 11 passes) sont attendus, Baena aussi. Qui gagne ?",
-    "⏰ Barça-Atlético, c’est dans 1 heure : rendez-vous à 21h30 en Liga. Raphinha (18 buts, 2 passes) et Lamine Yamal (11 buts, 11 passes) sont à surveiller. Les filets vont-ils tenir ?"
+    "⏰ Barça-Atlético, c’est dans 1 heure : rendez-vous à 21h30 en Liga. Raphinha (18 buts, 2 passes) et Lamine Yamal (11 buts, 11 passes) sont à surveiller. Les filets vont-ils tenir ?",
+    "⏰ Barça-Atlético, le choc de Liga démarre dans 1 heure, à 21h30. Raphinha (18 buts, 2 passes) et Lamine Yamal (11 buts, 11 passes) sont à surveiller, comme Álex Baena. Qui aura le dernier mot ?"
   ]
 }
