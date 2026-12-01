@@ -3444,7 +3444,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-01T17:32:32Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3741,10 +3741,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1030,
-  "llm_posts": 256,
+  "llm_calls": 1034,
+  "llm_posts": 257,
   "x_texts": [
-    "⏱️ Cagliari et AC Milan se neutralisent en Serie A ! Aucun vainqueur au terme du match. Quel moment t’a le plus marqué ?",
     "⏱️ Cagliari 0-1 AC Milan ! AC Milan repart vainqueur, Cagliari reste à zéro. Un seul but sépare les deux équipes : qui a fait la différence selon toi ?",
     "🔥 Demain à 19h (heure de Paris), Real Sociedad reçoit le Real Madrid en Liga. Luka Sučić (5 buts) face à Kylian Mbappé (14 buts) : qui frappe le premier ?",
     "🔥 Demain à 20h30 (heure de Paris), Man City reçoit Leeds United en Premier League. Haaland (10 buts), Cherki (5) et Calvert-Lewin (5) sont à surveiller. Qui prendra le dessus ?",
@@ -3773,6 +3772,7 @@
     "⏰ Coup d'envoi dans 1 heure : Man City × Leeds United !",
     "⏰ À 20h30, Chelsea accueille Crystal Palace en Premier League. João Pedro (5 buts, 3 passes) et Jørgen Strand Larsen (3 buts, 1 passe) seront à surveiller. Le match approche : qui trouve le chemin des filets ?",
     "🚨 Liverpool × Sunderland dans 1 heure (Premier League) !",
-    "⏰ Barça-Atlético, coup d’envoi dans 1 heure, à 21h30 en Liga ! Raphinha (18 buts, 2 passes) et Lamine Yamal (11 buts, 11 passes) sont attendus, Baena aussi. Qui gagne ?"
+    "⏰ Barça-Atlético, coup d’envoi dans 1 heure, à 21h30 en Liga ! Raphinha (18 buts, 2 passes) et Lamine Yamal (11 buts, 11 passes) sont attendus, Baena aussi. Qui gagne ?",
+    "⏰ Barça-Atlético, c’est dans 1 heure : rendez-vous à 21h30 en Liga. Raphinha (18 buts, 2 passes) et Lamine Yamal (11 buts, 11 passes) sont à surveiller. Les filets vont-ils tenir ?"
   ]
 }
