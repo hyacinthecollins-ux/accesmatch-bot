@@ -3497,6 +3497,19 @@
       "created": "2026-12-01T00:02:28Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h564855": {
+      "kind": "x1",
+      "match_id": 564855,
+      "label": "REAL SOCIEDAD-REAL MADRID",
+      "kickoff": "2026-12-02T18:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x564855-20261202.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-01T15:02:34Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
