@@ -3354,12 +3354,12 @@
       "match_id": 564855,
       "label": "REAL SOCIEDAD-REAL MADRID",
       "kickoff": "2026-12-02T18:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x564855-20261202.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-01T00:02:28Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560669": {
@@ -3381,12 +3381,12 @@
       "match_id": 560669,
       "label": "MAN CITY-LEEDS UNITED",
       "kickoff": "2026-12-02T19:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560669-20261202.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-01T00:02:28Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560665": {
@@ -3408,12 +3408,12 @@
       "match_id": 560665,
       "label": "CHELSEA-CRYSTAL PALACE",
       "kickoff": "2026-12-02T19:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560665-20261202.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-01T00:02:28Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560663": {
@@ -3435,12 +3435,12 @@
       "match_id": 560663,
       "label": "LIVERPOOL-SUNDERLAND",
       "kickoff": "2026-12-02T19:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560663-20261202.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-01T00:02:28Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560670": {
@@ -3490,12 +3490,12 @@
       "match_id": 564857,
       "label": "BARÇA-ATLÉTICO",
       "kickoff": "2026-12-02T20:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x564857-20261202.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-01T00:02:28Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3792,14 +3792,9 @@
       "stars": []
     }
   },
-  "llm_calls": 977,
-  "llm_posts": 246,
+  "llm_calls": 992,
+  "llm_posts": 249,
   "x_texts": [
-    "⏱️ Everton 1-1 Liverpool ! Ton joueur du match ? 👇",
-    "⏱️ Everton et Liverpool se quittent sur un 1-1. Le derby n’a pas choisi son camp ! Qui t’a le plus convaincu ?",
-    "⏱️ En Ligue 1, Auxerre 0-2 OM : Auxerre reste muet, OM repart avec la victoire. Quel joueur t’a le plus marqué ?",
-    "⏱️ Auxerre 0-2 OM : le coup de sifflet final confirme la victoire de l’OM. Quel joueur a le plus pesé dans ce match ?",
-    "⏱️ Auxerre 0-2 OM ! Ton joueur du match ? 👇",
     "🔥 C'est bientôt : Cagliari × AC Milan dans 1 heure !",
     "⏰ Cagliari reçoit AC Milan en Serie A : coup d’envoi dans 1 heure, à 20h45 ! Daniel Maldini (5 buts) et Adrien Rabiot (5 buts, 6 passes décisives) seront à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Cagliari × AC Milan dans 1 heure !",
@@ -3824,6 +3819,11 @@
     "🚨 Man City × Leeds United : rendez-vous demain à 20h30 !",
     "⚽ Premier League : Chelsea × Crystal Palace demain à 20h30 !",
     "🔥 Liverpool × Sunderland demain à 20h30 !",
-    "🔥 Deux poids lourds de la Liga face à face : Barça–Atlético, demain à 21h30 (heure de Paris) ! Raphinha, 18 buts, et Lamine Yamal, 11 buts et 11 passes décisives, à surveiller. Qui repart avec la victoire ?"
+    "🔥 Deux poids lourds de la Liga face à face : Barça–Atlético, demain à 21h30 (heure de Paris) ! Raphinha, 18 buts, et Lamine Yamal, 11 buts et 11 passes décisives, à surveiller. Qui repart avec la victoire ?",
+    "⚽ Liga : Real Sociedad × Real Madrid demain à 19h !",
+    "🚨 Man City × Leeds United : rendez-vous demain à 20h30 !",
+    "🔥 Chelsea reçoit Crystal Palace en Premier League demain à 20h30 (heure de Paris) : João Pedro et Morgan Rogers, 5 buts chacun, sont attendus. Qui fait trembler les filets ?",
+    "🔥 Liverpool reçoit Sunderland en Premier League demain à 20h30 (heure de Paris) : Isak, 7 buts, et Szoboszlai, 3 buts et 1 passe, sont à surveiller. Le match ne se gagnera pas à pile ou face… qui l’emporte ?",
+    "🔥 Le Barça et l’Atlético se retrouvent pour une affiche de gala en Liga demain à 21h30 (heure de Paris). Raphinha (18 buts, 2 passes décisives) et Lamine Yamal (11 buts, 11 passes) sont à suivre. Qui fera la différence ?"
   ]
 }
