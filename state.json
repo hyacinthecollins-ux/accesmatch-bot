@@ -3562,7 +3562,8 @@
       "due": null,
       "created": "2026-12-02T22:42:29Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f564857": {
       "kind": "xr",
@@ -3574,7 +3575,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-02T22:42:29Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3871,10 +3872,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1095,
-  "llm_posts": 274,
+  "llm_calls": 1097,
+  "llm_posts": 275,
   "x_texts": [
-    "⏰ Man City-Leeds United, c’est dans 1 heure : coup d’envoi à 20h30 en Premier League. Haaland (10 buts), Cherki (5 buts, 2 passes) et Calvert-Lewin (5 buts, 2 passes) à surveiller. Qui gagne ?",
     "⏰ Chelsea reçoit Crystal Palace en Premier League : rendez-vous dans 1 heure, à 20h30. João Pedro (5 buts, 3 passes) et Jørgen Strand Larsen (3 buts, 1 passe) auront de quoi faire parler d’eux. Votre buteur ?",
     "⏰ Liverpool-Sunderland, c’est dans 1 heure : coup d’envoi à 20h30 en Premier League. Isak (7 buts), Szoboszlai (3 buts, 1 passe) et Enzo Le Fée (3 buts, 1 passe) à surveiller. Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Man City × Leeds United !",
@@ -3903,6 +3903,7 @@
     "⏱️ Chelsea 2-1 Crystal Palace : Chelsea repart avec la victoire. Le score est serré, le verdict est là. Ton joueur du match ?",
     "⏱️ Man City 2-0 Leeds United ! Ton joueur du match ? 👇",
     "⏱️ Liverpool 2-1 Sunderland ! Liverpool prend le dessus, Sunderland repart avec un but pour le trajet. Le dernier mot est rouge… ton joueur du match ?",
-    "⏱️ Liverpool et Sunderland se quittent sur un nul. Pas de vainqueur, pas de quoi chambrer les voisins : qui a le mieux tiré son épingle du jeu ?"
+    "⏱️ Liverpool et Sunderland se quittent sur un nul. Pas de vainqueur, pas de quoi chambrer les voisins : qui a le mieux tiré son épingle du jeu ?",
+    "⏱️ Barça 2-1 Atlético : le Barça remporte l’affiche et s’offre une soirée de gala. Le dernier mot est blaugrana ! Qui a marqué les esprits ?"
   ]
 }
