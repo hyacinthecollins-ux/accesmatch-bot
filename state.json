@@ -3412,7 +3412,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-02T17:02:31Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3709,10 +3709,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1047,
-  "llm_posts": 262,
+  "llm_calls": 1050,
+  "llm_posts": 263,
   "x_texts": [
-    "🔥 Place au grand rendez-vous : demain à 21h30 (heure de Paris), le Barça reçoit l’Atlético en Liga. Raphinha (18 buts, 2 passes décisives) et Lamine Yamal (11 buts, 11 passes décisives) sont attendus. Qui gagne ?",
     "⚽ Liga : Real Sociedad × Real Madrid demain à 19h !",
     "🚨 Man City × Leeds United : rendez-vous demain à 20h30 !",
     "⚽ Premier League : Chelsea × Crystal Palace demain à 20h30 !",
@@ -3741,6 +3740,7 @@
     "🔥 Tottenham-Fulham, demain à 21h (heure de Paris) en Premier League : Maddison (3 buts) et Muniz (3 buts) sont à surveiller, comme King (2 buts, 1 passe décisive). Qui trouvera la faille ?",
     "🔥 Deux voisins de Premier League, une affiche qui mérite la grande scène : Tottenham-Fulham, demain à 21h (heure de Paris). Maddison (3 buts) et Muniz (3 buts) seront à surveiller. Qui fera la différence ?",
     "🔥 Place aux grandes affiches : Tottenham-Fulham, demain à 21h (heure de Paris) en Premier League. James Maddison (3 buts) et Rodrigo Muniz (3 buts) sont à surveiller. Qui fera trembler les filets ?",
-    "⏰ Tottenham-Fulham démarre dans 1 heure, à 21h (heure de Paris). James Maddison et Rodrigo Muniz comptent chacun 3 buts en Premier League cette saison ; Joshua King en affiche 2 et 1 passe décisive. Qui gagne ?"
+    "⏰ Tottenham-Fulham démarre dans 1 heure, à 21h (heure de Paris). James Maddison et Rodrigo Muniz comptent chacun 3 buts en Premier League cette saison ; Joshua King en affiche 2 et 1 passe décisive. Qui gagne ?",
+    "⏰ Tottenham-Fulham, rendez-vous à 21h (heure de Paris) : le coup d’envoi est dans 1 heure. Maddison (3 buts), van Hecke (2) et Muniz (3) sont à surveiller. Qui gagne ?"
   ]
 }
