@@ -3401,6 +3401,19 @@
       "created": "2026-12-02T00:02:43Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h560662": {
+      "kind": "x1",
+      "match_id": 560662,
+      "label": "TOTTENHAM-FULHAM",
+      "kickoff": "2026-12-03T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560662-20261203.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-02T17:02:31Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
