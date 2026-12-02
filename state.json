@@ -3453,7 +3453,8 @@
       "due": null,
       "created": "2026-12-02T21:32:43Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f560665": {
       "kind": "xr",
@@ -3465,7 +3466,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-02T21:32:43Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "r560669": {
@@ -3479,7 +3480,8 @@
       "due": null,
       "created": "2026-12-02T21:32:43Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f560669": {
       "kind": "xr",
@@ -3491,7 +3493,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-02T21:32:43Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3788,11 +3790,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1060,
-  "llm_posts": 267,
+  "llm_calls": 1067,
+  "llm_posts": 269,
   "x_texts": [
-    "🔥 Deux poids lourds de la Liga face à face : Barça–Atlético, demain à 21h30 (heure de Paris) ! Raphinha, 18 buts, et Lamine Yamal, 11 buts et 11 passes décisives, à surveiller. Qui repart avec la victoire ?",
-    "⚽ Liga : Real Sociedad × Real Madrid demain à 19h !",
     "🚨 Man City × Leeds United : rendez-vous demain à 20h30 !",
     "🔥 Chelsea reçoit Crystal Palace en Premier League demain à 20h30 (heure de Paris) : João Pedro et Morgan Rogers, 5 buts chacun, sont attendus. Qui fait trembler les filets ?",
     "🔥 Liverpool reçoit Sunderland en Premier League demain à 20h30 (heure de Paris) : Isak, 7 buts, et Szoboszlai, 3 buts et 1 passe, sont à surveiller. Le match ne se gagnera pas à pile ou face… qui l’emporte ?",
@@ -3820,6 +3820,8 @@
     "⏰ Dans 1 heure, Tottenham reçoit Fulham en Premier League : coup d’envoi à 21h (heure de Paris). Maddison (3 buts), van Hecke (2) et Muniz (3) ont de quoi animer la soirée. Qui gagne ?",
     "⏱️ Real Sociedad 0-4 Real Madrid ! Le Real Madrid frappe fort et repart avec une victoire nette. Quel joueur a le plus pesé sur ce match ?",
     "⏱️ Real Sociedad 0-4 Real Madrid. Les Madrilènes repartent avec les quatre buts, mais aucun buteur n’est indiqué dans les faits. Qui t’a le plus marqué ?",
-    "⏱️ Real Sociedad 0-4 Real Madrid ! Le Real Madrid s’impose et repart avec quatre buts dans les valises. Qui mérite le titre de joueur du match ?"
+    "⏱️ Real Sociedad 0-4 Real Madrid ! Le Real Madrid s’impose et repart avec quatre buts dans les valises. Qui mérite le titre de joueur du match ?",
+    "⏱️ Chelsea 2-1 Crystal Palace ! Chelsea termine devant, avec un seul but d’écart. Le score a gardé le suspense jusqu’au bout. Qui sort du lot ?",
+    "⏱️ Man City boucle la soirée sur un 2-0 contre Leeds United. Le tableau est clair, le débat reste ouvert : quel joueur t’a le plus convaincu ?"
   ]
 }
