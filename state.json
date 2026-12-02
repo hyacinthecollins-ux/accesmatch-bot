@@ -3461,12 +3461,12 @@
       "match_id": 560665,
       "label": "CHELSEA-CRYSTAL PALACE",
       "kickoff": "2026-12-02T19:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560665-20261202.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-02T21:32:43Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r560669": {
@@ -3488,12 +3488,12 @@
       "match_id": 560669,
       "label": "MAN CITY-LEEDS UNITED",
       "kickoff": "2026-12-02T19:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560669-20261202.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-02T21:32:43Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r560663": {
@@ -3520,7 +3520,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-02T21:42:49Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3817,12 +3817,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1077,
-  "llm_posts": 271,
+  "llm_calls": 1090,
+  "llm_posts": 273,
   "x_texts": [
-    "🔥 Le Barça et l’Atlético se retrouvent pour une affiche de gala en Liga demain à 21h30 (heure de Paris). Raphinha (18 buts, 2 passes décisives) et Lamine Yamal (11 buts, 11 passes) sont à suivre. Qui fera la différence ?",
-    "⏰ Real Sociedad reçoit le Real Madrid en Liga : coup d’envoi dans 1 heure, à 19h (heure de Paris). Luka Sučić (5 buts) et Kylian Mbappé (14 buts, 3 passes) sont à surveiller. Qui gagne ?",
-    "🔥 C'est bientôt : Real Sociedad × Real Madrid dans 1 heure !",
     "🔥 C'est bientôt : Real Sociedad × Real Madrid dans 1 heure !",
     "⏰ Man City-Leeds United, c’est dans 1 heure : coup d’envoi à 20h30 en Premier League. Haaland (10 buts), Cherki (5 buts, 2 passes) et Calvert-Lewin (5 buts, 2 passes) à surveiller. Qui gagne ?",
     "⏰ Chelsea reçoit Crystal Palace en Premier League : rendez-vous dans 1 heure, à 20h30. João Pedro (5 buts, 3 passes) et Jørgen Strand Larsen (3 buts, 1 passe) auront de quoi faire parler d’eux. Votre buteur ?",
@@ -3849,6 +3846,9 @@
     "⏱️ Man City boucle la soirée sur un 2-0 contre Leeds United. Le tableau est clair, le débat reste ouvert : quel joueur t’a le plus convaincu ?",
     "⏱️ Chelsea 2-1 Crystal Palace ! Chelsea s’impose sur le fil du score, sans laisser filer la victoire. Qui a pesé le plus dans ce succès ?",
     "⏱️ Man City 2-0 Leeds United ! Man City fait le travail, Leeds United reste muet. Le tableau est plié, les débats s’ouvrent : ton joueur du match ?",
-    "⏱️ Liverpool 2-1 Sunderland ! Ton joueur du match ? 👇"
+    "⏱️ Liverpool 2-1 Sunderland ! Ton joueur du match ? 👇",
+    "⏱️ Chelsea 2-1 Crystal Palace : Chelsea repart avec la victoire. Le score est serré, le verdict est là. Ton joueur du match ?",
+    "⏱️ Man City 2-0 Leeds United ! Ton joueur du match ? 👇",
+    "⏱️ Liverpool 2-1 Sunderland ! Liverpool prend le dessus, Sunderland repart avec un but pour le trajet. Le dernier mot est rouge… ton joueur du match ?"
   ]
 }
