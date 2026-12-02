@@ -3399,7 +3399,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-02T00:02:43Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3696,10 +3696,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1039,
-  "llm_posts": 259,
+  "llm_calls": 1041,
+  "llm_posts": 260,
   "x_texts": [
-    "🔥 Demain à 20h30 (heure de Paris), Man City reçoit Leeds United en Premier League. Haaland (10 buts), Cherki (5) et Calvert-Lewin (5) sont à surveiller. Qui prendra le dessus ?",
     "🔥 Demain à 20h30 (heure de Paris), Chelsea reçoit Crystal Palace en Premier League. João Pedro (5 buts, 3 passes décisives) et Jørgen Strand Larsen (3 buts, 1 passe décisive) sont à surveiller. Qui fera trembler les filets ?",
     "🔥 Liverpool reçoit Sunderland demain à 20h30 (heure de Paris) en Premier League : Alexander Isak (7 buts) et Enzo Le Fée (3 buts, 1 passe décisive) sont attendus, Florian Wirtz aussi. Qui fera mouche ?",
     "🔥 Place au grand rendez-vous : demain à 21h30 (heure de Paris), le Barça reçoit l’Atlético en Liga. Raphinha (18 buts, 2 passes décisives) et Lamine Yamal (11 buts, 11 passes décisives) sont attendus. Qui gagne ?",
@@ -3728,6 +3727,7 @@
     "⏰ Barça-Atlético, coup d’envoi dans 1 heure, à 21h30 en Liga ! Raphinha (18 buts, 2 passes) et Lamine Yamal (11 buts, 11 passes) sont attendus, Baena aussi. Qui gagne ?",
     "⏰ Barça-Atlético, c’est dans 1 heure : rendez-vous à 21h30 en Liga. Raphinha (18 buts, 2 passes) et Lamine Yamal (11 buts, 11 passes) sont à surveiller. Les filets vont-ils tenir ?",
     "⏰ Barça-Atlético, le choc de Liga démarre dans 1 heure, à 21h30. Raphinha (18 buts, 2 passes) et Lamine Yamal (11 buts, 11 passes) sont à surveiller, comme Álex Baena. Qui aura le dernier mot ?",
-    "🔥 Tottenham-Fulham, demain à 21h (heure de Paris) en Premier League : Maddison (3 buts) et Muniz (3 buts) sont à surveiller, comme King (2 buts, 1 passe décisive). Qui trouvera la faille ?"
+    "🔥 Tottenham-Fulham, demain à 21h (heure de Paris) en Premier League : Maddison (3 buts) et Muniz (3 buts) sont à surveiller, comme King (2 buts, 1 passe décisive). Qui trouvera la faille ?",
+    "🔥 Deux voisins de Premier League, une affiche qui mérite la grande scène : Tottenham-Fulham, demain à 21h (heure de Paris). Maddison (3 buts) et Muniz (3 buts) seront à surveiller. Qui fera la différence ?"
   ]
 }
