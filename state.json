@@ -3522,6 +3522,32 @@
       "created": "2026-12-02T21:42:49Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r560670": {
+      "kind": "result",
+      "match_id": 560670,
+      "label": "NEWCASTLE-MAN UNITED",
+      "kickoff": "2026-12-02T20:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560670-20261202.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-02T22:22:29Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "r560667": {
+      "kind": "result",
+      "match_id": 560667,
+      "label": "BRENTFORD-ARSENAL",
+      "kickoff": "2026-12-02T20:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560667-20261202.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-02T22:22:29Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
