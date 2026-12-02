@@ -3534,7 +3534,8 @@
       "due": null,
       "created": "2026-12-02T22:22:29Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "r560667": {
       "kind": "result",
@@ -3547,7 +3548,8 @@
       "due": null,
       "created": "2026-12-02T22:22:29Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     }
   },
   "squads": {
