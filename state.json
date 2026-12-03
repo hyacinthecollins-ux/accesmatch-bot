@@ -3577,6 +3577,71 @@
       "created": "2026-12-02T22:42:29Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "p565882": {
+      "kind": "preview",
+      "match_id": 565882,
+      "label": "BAYERN-SC PADERBORN",
+      "kickoff": "2026-12-04T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/p565882-20261204.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-03T00:02:34Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "a565882": {
+      "kind": "x24",
+      "match_id": 565882,
+      "label": "BAYERN-SC PADERBORN",
+      "kickoff": "2026-12-04T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x565882-20261204.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-03T00:02:34Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "p559609": {
+      "kind": "preview",
+      "match_id": 559609,
+      "label": "TOULOUSE-PSG",
+      "kickoff": "2026-12-04T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/p559609-20261204.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-03T00:02:34Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "a559609": {
+      "kind": "x24",
+      "match_id": 559609,
+      "label": "TOULOUSE-PSG",
+      "kickoff": "2026-12-04T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x559609-20261204.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-03T00:02:34Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "a558502": {
+      "kind": "x24",
+      "match_id": 558502,
+      "label": "BOLOGNA-ROMA",
+      "kickoff": "2026-12-04T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x558502-20261204.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-03T00:02:34Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
