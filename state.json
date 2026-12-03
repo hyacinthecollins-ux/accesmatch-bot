@@ -3644,6 +3644,19 @@
       "created": "2026-12-03T00:02:34Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h565882": {
+      "kind": "x1",
+      "match_id": 565882,
+      "label": "BAYERN-SC PADERBORN",
+      "kickoff": "2026-12-04T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x565882-20261204.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-03T16:32:40Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
