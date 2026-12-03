@@ -3589,7 +3589,8 @@
       "due": null,
       "created": "2026-12-03T00:02:34Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a565882": {
       "kind": "x24",
@@ -3601,7 +3602,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-03T00:02:34Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p559609": {
@@ -3615,7 +3616,8 @@
       "due": null,
       "created": "2026-12-03T00:02:34Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a559609": {
       "kind": "x24",
@@ -3627,7 +3629,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-03T00:02:34Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a558502": {
@@ -3640,7 +3642,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-03T00:02:34Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3666,7 +3668,7 @@
       "stars": []
     },
     "5": {
-      "t": "2026-11-19T00:00:40Z",
+      "t": "2026-12-03T00:02:43Z",
       "stars": [
         "Jamal Musiala",
         "Harry Kane",
@@ -3723,7 +3725,7 @@
       "stars": []
     },
     "511": {
-      "t": "2026-10-31T02:58:16Z",
+      "t": "2026-12-03T00:02:43Z",
       "stars": []
     },
     "58": {
@@ -3735,7 +3737,7 @@
       "stars": []
     },
     "524": {
-      "t": "2026-11-20T00:00:50Z",
+      "t": "2026-12-03T00:02:43Z",
       "stars": [
         "Ousmane Dembélé",
         "Khvicha Kvaratskhelia",
@@ -3833,7 +3835,7 @@
       "stars": []
     },
     "29": {
-      "t": "2026-11-20T00:00:50Z",
+      "t": "2026-12-03T00:02:43Z",
       "stars": []
     },
     "522": {
@@ -3935,14 +3937,15 @@
     "71": {
       "t": "2026-12-01T00:02:38Z",
       "stars": []
+    },
+    "103": {
+      "t": "2026-12-03T00:02:43Z",
+      "stars": []
     }
   },
-  "llm_calls": 1102,
-  "llm_posts": 277,
+  "llm_calls": 1108,
+  "llm_posts": 280,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Man City × Leeds United !",
-    "⏰ À 20h30, Chelsea reçoit Crystal Palace en Premier League : coup d’envoi dans une heure. João Pedro (5 buts, 3 passes décisives) et Jørgen Strand Larsen (3 buts, 1 passe décisive) sont attendus. Qui gagne ?",
-    "🚨 Liverpool × Sunderland dans 1 heure (Premier League) !",
     "⏰ Coup d'envoi dans 1 heure : Man City × Leeds United !",
     "⏰ À 20h30, Chelsea accueille Crystal Palace en Premier League. João Pedro (5 buts, 3 passes) et Jørgen Strand Larsen (3 buts, 1 passe) seront à surveiller. Le match approche : qui trouve le chemin des filets ?",
     "🚨 Liverpool × Sunderland dans 1 heure (Premier League) !",
@@ -3969,6 +3972,9 @@
     "⏱️ Liverpool et Sunderland se quittent sur un nul. Pas de vainqueur, pas de quoi chambrer les voisins : qui a le mieux tiré son épingle du jeu ?",
     "⏱️ Barça 2-1 Atlético : le Barça remporte l’affiche et s’offre une soirée de gala. Le dernier mot est blaugrana ! Qui a marqué les esprits ?",
     "⏱️ Barça 2-1 Atlético ! Le Barça fait tomber un gros morceau et transforme l’affiche en soirée de gala. Qui a le plus pesé sur le match ?",
-    "⏱️ Barça 2-1 Atlético ! Le Barça repart avec la victoire au terme d’une affiche qui avait tout d’un grand rendez-vous. Qui vous a le plus convaincus ?"
+    "⏱️ Barça 2-1 Atlético ! Le Barça repart avec la victoire au terme d’une affiche qui avait tout d’un grand rendez-vous. Qui vous a le plus convaincus ?",
+    "🔥 Le Bayern et le SC Paderborn se retrouvent demain à 20h30 (heure de Paris) en Bundesliga. Michael Olise (6 buts, 3 passes décisives) et Stefano Marino (5 buts) sont à surveiller. Qui fera la différence ?",
+    "🔥 Toulouse reçoit le PSG demain à 20h45 (heure de Paris) en Ligue 1 : Casper Tengstedt (6 buts, 2 passes décisives) et Ferrán Torres (5 buts, 1 passe décisive) sont attendus. Qui fera trembler les filets ?",
+    "🔥 Bologna reçoit la Roma demain à 20h45 (heure de Paris) en Serie A : un grand rendez-vous où chaque détail peut faire basculer la soirée. Bernardeschi (3 buts) et Malen (13 buts, 3 passes) sont à surveiller. Qui l’emporte ?"
   ]
 }
