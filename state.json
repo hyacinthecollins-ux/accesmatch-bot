@@ -3655,7 +3655,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-03T16:32:40Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3956,10 +3956,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1132,
+  "llm_calls": 1135,
   "llm_posts": 284,
   "x_texts": [
-    "🔥 Deux voisins de Premier League, une affiche qui mérite la grande scène : Tottenham-Fulham, demain à 21h (heure de Paris). Maddison (3 buts) et Muniz (3 buts) seront à surveiller. Qui fera la différence ?",
     "🔥 Place aux grandes affiches : Tottenham-Fulham, demain à 21h (heure de Paris) en Premier League. James Maddison (3 buts) et Rodrigo Muniz (3 buts) sont à surveiller. Qui fera trembler les filets ?",
     "⏰ Tottenham-Fulham démarre dans 1 heure, à 21h (heure de Paris). James Maddison et Rodrigo Muniz comptent chacun 3 buts en Premier League cette saison ; Joshua King en affiche 2 et 1 passe décisive. Qui gagne ?",
     "⏰ Tottenham-Fulham, rendez-vous à 21h (heure de Paris) : le coup d’envoi est dans 1 heure. Maddison (3 buts), van Hecke (2) et Muniz (3) sont à surveiller. Qui gagne ?",
@@ -3988,6 +3987,7 @@
     "🚨 Bayern × SC Paderborn : rendez-vous demain à 20h30 !",
     "🔥 Toulouse-PSG, la Ligue 1 s’invite dans une soirée sous haute tension. Demain à 20h45 (heure de Paris), Tengstedt (6 buts), Mayulu (4 buts) et Dembélé seront à surveiller. Qui repartira avec la victoire ?",
     "🔥 Bologna reçoit Roma en Serie A : demain à 20h45 (heure de Paris), une affiche de gala au programme. Bernardeschi (3 buts) et Malen (13 buts, 3 passes décisives) sont attendus. Qui prendra le dessus ?",
-    "⏰ Bayern-SC Paderborn, coup d’envoi dans 1 heure, à 20h30 ! En Bundesliga, Olise (6 buts, 3 passes décisives) et Musiala sont à surveiller. Le Bayern a rendez-vous avec le sérieux… et Paderborn avec les clés. Qui gagne ?"
+    "⏰ Bayern-SC Paderborn, coup d’envoi dans 1 heure, à 20h30 ! En Bundesliga, Olise (6 buts, 3 passes décisives) et Musiala sont à surveiller. Le Bayern a rendez-vous avec le sérieux… et Paderborn avec les clés. Qui gagne ?",
+    "🔥 C'est bientôt : Bayern × SC Paderborn dans 1 heure !"
   ]
 }
