@@ -3457,12 +3457,12 @@
       "match_id": 560662,
       "label": "TOTTENHAM-FULHAM",
       "kickoff": "2026-12-03T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560662-20261203.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-03T22:12:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3763,10 +3763,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1160,
-  "llm_posts": 290,
+  "llm_calls": 1163,
+  "llm_posts": 291,
   "x_texts": [
-    "⏱️ Chelsea 2-1 Crystal Palace ! Chelsea s’impose sur le fil du score, sans laisser filer la victoire. Qui a pesé le plus dans ce succès ?",
     "⏱️ Man City 2-0 Leeds United ! Man City fait le travail, Leeds United reste muet. Le tableau est plié, les débats s’ouvrent : ton joueur du match ?",
     "⏱️ Liverpool 2-1 Sunderland ! Ton joueur du match ? 👇",
     "⏱️ Chelsea 2-1 Crystal Palace : Chelsea repart avec la victoire. Le score est serré, le verdict est là. Ton joueur du match ?",
@@ -3795,6 +3794,7 @@
     "⏰ Coup d'envoi dans 1 heure : Toulouse × PSG !",
     "⏰ Bologna-Roma en Serie A, coup d’envoi dans 1 heure à 20h45 ! Bernardeschi compte 3 buts, Malen en affiche 13 et 3 passes décisives. Les filets vont-ils rester tranquilles ? Ton buteur ?",
     "⏱️ Tottenham et Fulham se quittent sur un 1-1 en Premier League. Un point chacun après un duel qui ne désigne pas de vainqueur. Qui a le mieux tenu son rang ?",
-    "⏱️ Tottenham et Fulham font match nul 1-1 en Premier League. Aucun n’a réussi à faire pencher la balance : le suspense est resté entier. Ton joueur du match ?"
+    "⏱️ Tottenham et Fulham font match nul 1-1 en Premier League. Aucun n’a réussi à faire pencher la balance : le suspense est resté entier. Ton joueur du match ?",
+    "⏱️ Tottenham et Fulham se neutralisent en Premier League. Une affiche de gala, sans vainqueur au bout : qui t’a le plus convaincu ?"
   ]
 }
