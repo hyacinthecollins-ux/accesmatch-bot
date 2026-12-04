@@ -3598,6 +3598,19 @@
       "created": "2026-12-04T09:32:27Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h565877": {
+      "kind": "x1",
+      "match_id": 565877,
+      "label": "LEVERKUSEN-M'GLADBACH",
+      "kickoff": "2026-12-05T14:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x565877-20261205.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-04T11:32:45Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
