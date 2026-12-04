@@ -3630,12 +3630,12 @@
       "match_id": 559606,
       "label": "LILLE-AUXERRE",
       "kickoff": "2026-12-05T16:15:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x559606-20261205.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-04T13:22:32Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3940,10 +3940,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1238,
-  "llm_posts": 305,
+  "llm_calls": 1240,
+  "llm_posts": 306,
   "x_texts": [
-    "⏰ Bologna-Roma en Serie A, coup d’envoi dans 1 heure à 20h45 ! Bernardeschi compte 3 buts, Malen en affiche 13 et 3 passes décisives. Les filets vont-ils rester tranquilles ? Ton buteur ?",
     "⏱️ Tottenham et Fulham se quittent sur un 1-1 en Premier League. Un point chacun après un duel qui ne désigne pas de vainqueur. Qui a le mieux tenu son rang ?",
     "⏱️ Tottenham et Fulham font match nul 1-1 en Premier League. Aucun n’a réussi à faire pencher la balance : le suspense est resté entier. Ton joueur du match ?",
     "⏱️ Tottenham et Fulham se neutralisent en Premier League. Une affiche de gala, sans vainqueur au bout : qui t’a le plus convaincu ?",
@@ -3972,6 +3971,7 @@
     "⏰ À une heure du coup d’envoi, Man United accueille Coventry City en Premier League, à 16h. Bruno Fernandes (4 buts, 2 passes) et Jack Rudoni (3 buts, 3 passes) sont à surveiller. Qui l’emporte ?",
     "🔥 C'est bientôt : Man United × Coventry City dans 1 heure !",
     "⏰ Gros rendez-vous de Ligue 1 : Lille reçoit Auxerre dans 1 heure, à 17h15. Olivier Giroud (3 buts, 2 passes décisives) et Cameron Archer (6 buts) sont à suivre. Qui l’emporte ?",
-    "⏰ Lille-Auxerre, affiche de Ligue 1, c’est dans 1 heure : coup d’envoi à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) peuvent animer la soirée. Votre buteur ?"
+    "⏰ Lille-Auxerre, affiche de Ligue 1, c’est dans 1 heure : coup d’envoi à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) peuvent animer la soirée. Votre buteur ?",
+    "⏰ Lille-Auxerre, un gros morceau de Ligue 1 : coup d’envoi dans 1 heure, à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) sont attendus, Ethan Mbappé à surveiller. Qui gagne ?"
   ]
 }
