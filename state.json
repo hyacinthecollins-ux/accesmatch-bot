@@ -3430,7 +3430,8 @@
       "due": null,
       "created": "2026-12-04T21:32:47Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f565882": {
       "kind": "xr",
@@ -3442,7 +3443,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T21:32:47Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3747,10 +3748,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1248,
-  "llm_posts": 308,
+  "llm_calls": 1250,
+  "llm_posts": 309,
   "x_texts": [
-    "🔥 Chelsea-Liverpool, demain à 13h30, heure de Paris, en Premier League : les grandes affiches se jouent aussi dans les détails. João Pedro compte 5 buts et 3 passes décisives, Alexander Isak 7 buts. Qui fera la différence ?",
     "🔥 Leverkusen-M'gladbach, demain à 15h30 (heure de Paris) en Bundesliga : une affiche de gala où chaque détail comptera. Patrik Schick, 10 buts et 2 passes décisives, est à surveiller. Qui fera la différence ?",
     "🔥 Man United-Coventry City, demain à 16h (heure de Paris), en Premier League : Bruno Fernandes (4 buts, 2 passes décisives) et Jack Rudoni (3 buts, 3 passes décisives) sont à surveiller. Qui repart avec le sourire ?",
     "🔥 Lille-Auxerre, demain à 17h15 (heure de Paris) en Ligue 1 : les supporters ont déjà l’affiche en tête. Olivier Giroud (3 buts, 2 passes décisives) et Cameron Archer (6 buts) sont à suivre. Qui repart avec les points ?",
@@ -3779,6 +3779,7 @@
     "⏰ Lille-Auxerre, un gros morceau de Ligue 1 : coup d’envoi dans 1 heure, à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) sont attendus, Ethan Mbappé à surveiller. Qui gagne ?",
     "⏰ Frosinone reçoit l’Inter en Serie A : le coup d’envoi est dans 1 heure, à 18h. Antonio Raimondo (8 buts) et Marcus Thuram-Ulien (8 buts, 3 passes décisives) sont attendus. Qui gagne ?",
     "🚨 Frosinone × Inter dans 1 heure (Serie A) !",
-    "⏰ Frosinone-Inter, le grand rendez-vous de Serie A approche : coup d’envoi dans 1 heure, à 18h. Raimondo (8 buts) et Thuram-Ulien (8 buts, 3 passes décisives) sont à surveiller. Qui fait la différence ?"
+    "⏰ Frosinone-Inter, le grand rendez-vous de Serie A approche : coup d’envoi dans 1 heure, à 18h. Raimondo (8 buts) et Thuram-Ulien (8 buts, 3 passes décisives) sont à surveiller. Qui fait la différence ?",
+    "⏱️ Bayern s’impose 1-0 face à SC Paderborn. Une soirée maîtrisée, le Bayern repart avec le gros morceau. Qui mérite le titre d’homme du match ?"
   ]
 }
