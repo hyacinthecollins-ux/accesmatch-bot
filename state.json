@@ -3470,7 +3470,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T21:52:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "f558502": {
@@ -3483,7 +3483,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T21:52:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3788,11 +3788,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1261,
-  "llm_posts": 313,
+  "llm_calls": 1267,
+  "llm_posts": 315,
   "x_texts": [
-    "🔥 Chelsea-Liverpool, demain à 13h30 (heure de Paris) en Premier League : deux poids lourds face à face. João Pedro (5 buts, 3 passes décisives) et Alexander Isak (7 buts) sont à surveiller. Qui trouvera la faille ?",
-    "🔥 Leverkusen × M'gladbach demain à 15h30 !",
     "⚽ Premier League : Man United × Coventry City demain à 16h !",
     "⚽ Ligue 1 : Lille × Auxerre demain à 17h15 !",
     "🔥 Frosinone reçoit l’Inter demain à 18h (heure de Paris) en Serie A : Antonio Raimondo et Marcus Thuram-Ulien, chacun à 8 buts en Serie A cette saison, sont à surveiller. Qui fera pencher la balance ?",
@@ -3820,6 +3818,8 @@
     "⏱️ Bayern s’impose 1-0 contre SC Paderborn. Le tableau affiche un écart minime, mais la soirée est pour Bayern. Quel joueur vous a le plus convaincu ?",
     "⏱️ Bayern s’impose 1-0 face à SC Paderborn. Un succès serré, mais une soirée de gala pour Bayern. Qui mérite les projecteurs ?",
     "⏱️ Toulouse 0-2 PSG. Le PSG repart avec la victoire et Toulouse reste muet : qui vous a le plus marqué ?",
-    "⏱️ Bologna 1-0 Roma : Bologna s’offre le gros morceau et signe une victoire qui a le goût des grandes soirées. Quel joueur a marqué le match à vos yeux ?"
+    "⏱️ Bologna 1-0 Roma : Bologna s’offre le gros morceau et signe une victoire qui a le goût des grandes soirées. Quel joueur a marqué le match à vos yeux ?",
+    "⏱️ Toulouse 0-2 PSG. Le PSG termine vainqueur, Toulouse sans but : le score tranche net. Qui retenez-vous de ce match ?",
+    "⏱️ Bologna 1-0 Roma : Bologna boucle une soirée de gala face à Roma. Un score minimal pour un gros morceau. Qui ressort du lot ?"
   ]
 }
