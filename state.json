@@ -3611,6 +3611,19 @@
       "created": "2026-12-04T11:32:45Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h560673": {
+      "kind": "x1",
+      "match_id": 560673,
+      "label": "MAN UNITED-COVENTRY CITY",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560673-20261205.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-04T12:02:31Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
