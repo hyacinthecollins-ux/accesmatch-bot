@@ -3635,7 +3635,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T13:22:32Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3940,10 +3940,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1234,
-  "llm_posts": 304,
+  "llm_calls": 1238,
+  "llm_posts": 305,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Toulouse × PSG !",
     "⏰ Bologna-Roma en Serie A, coup d’envoi dans 1 heure à 20h45 ! Bernardeschi compte 3 buts, Malen en affiche 13 et 3 passes décisives. Les filets vont-ils rester tranquilles ? Ton buteur ?",
     "⏱️ Tottenham et Fulham se quittent sur un 1-1 en Premier League. Un point chacun après un duel qui ne désigne pas de vainqueur. Qui a le mieux tenu son rang ?",
     "⏱️ Tottenham et Fulham font match nul 1-1 en Premier League. Aucun n’a réussi à faire pencher la balance : le suspense est resté entier. Ton joueur du match ?",
@@ -3972,6 +3971,7 @@
     "⏰ À 16h, Man United reçoit Coventry City en Premier League. Bruno Fernandes (4 buts, 2 passes décisives), Bryan Mbeumo (4 buts, 1 passe) et Jack Rudoni (3 buts, 3 passes) à surveiller. Qui gagne ?",
     "⏰ À une heure du coup d’envoi, Man United accueille Coventry City en Premier League, à 16h. Bruno Fernandes (4 buts, 2 passes) et Jack Rudoni (3 buts, 3 passes) sont à surveiller. Qui l’emporte ?",
     "🔥 C'est bientôt : Man United × Coventry City dans 1 heure !",
-    "⏰ Gros rendez-vous de Ligue 1 : Lille reçoit Auxerre dans 1 heure, à 17h15. Olivier Giroud (3 buts, 2 passes décisives) et Cameron Archer (6 buts) sont à suivre. Qui l’emporte ?"
+    "⏰ Gros rendez-vous de Ligue 1 : Lille reçoit Auxerre dans 1 heure, à 17h15. Olivier Giroud (3 buts, 2 passes décisives) et Cameron Archer (6 buts) sont à suivre. Qui l’emporte ?",
+    "⏰ Lille-Auxerre, affiche de Ligue 1, c’est dans 1 heure : coup d’envoi à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) peuvent animer la soirée. Votre buteur ?"
   ]
 }
