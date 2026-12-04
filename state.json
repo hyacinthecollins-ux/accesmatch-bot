@@ -3489,7 +3489,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a565877": {
@@ -3502,7 +3502,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p560673": {
@@ -3529,7 +3529,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a559606": {
@@ -3542,7 +3542,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a558501": {
@@ -3555,7 +3555,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p560677": {
@@ -3888,14 +3888,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1176,
-  "llm_posts": 295,
+  "llm_calls": 1191,
+  "llm_posts": 297,
   "x_texts": [
-    "⏱️ Liverpool et Sunderland se quittent sur un nul. Pas de vainqueur, pas de quoi chambrer les voisins : qui a le mieux tiré son épingle du jeu ?",
-    "⏱️ Barça 2-1 Atlético : le Barça remporte l’affiche et s’offre une soirée de gala. Le dernier mot est blaugrana ! Qui a marqué les esprits ?",
-    "⏱️ Barça 2-1 Atlético ! Le Barça fait tomber un gros morceau et transforme l’affiche en soirée de gala. Qui a le plus pesé sur le match ?",
-    "⏱️ Barça 2-1 Atlético ! Le Barça repart avec la victoire au terme d’une affiche qui avait tout d’un grand rendez-vous. Qui vous a le plus convaincus ?",
-    "🔥 Le Bayern et le SC Paderborn se retrouvent demain à 20h30 (heure de Paris) en Bundesliga. Michael Olise (6 buts, 3 passes décisives) et Stefano Marino (5 buts) sont à surveiller. Qui fera la différence ?",
     "🔥 Toulouse reçoit le PSG demain à 20h45 (heure de Paris) en Ligue 1 : Casper Tengstedt (6 buts, 2 passes décisives) et Ferrán Torres (5 buts, 1 passe décisive) sont attendus. Qui fera trembler les filets ?",
     "🔥 Bologna reçoit la Roma demain à 20h45 (heure de Paris) en Serie A : un grand rendez-vous où chaque détail peut faire basculer la soirée. Bernardeschi (3 buts) et Malen (13 buts, 3 passes) sont à surveiller. Qui l’emporte ?",
     "🚨 Bayern × SC Paderborn : rendez-vous demain à 20h30 !",
@@ -3920,6 +3915,11 @@
     "🔥 Leverkusen-M'gladbach, demain à 15h30 (heure de Paris) en Bundesliga : une affiche de gala où chaque détail comptera. Patrik Schick, 10 buts et 2 passes décisives, est à surveiller. Qui fera la différence ?",
     "🔥 Man United-Coventry City, demain à 16h (heure de Paris), en Premier League : Bruno Fernandes (4 buts, 2 passes décisives) et Jack Rudoni (3 buts, 3 passes décisives) sont à surveiller. Qui repart avec le sourire ?",
     "🔥 Lille-Auxerre, demain à 17h15 (heure de Paris) en Ligue 1 : les supporters ont déjà l’affiche en tête. Olivier Giroud (3 buts, 2 passes décisives) et Cameron Archer (6 buts) sont à suivre. Qui repart avec les points ?",
-    "🚨 Frosinone × Inter : rendez-vous demain à 18h !"
+    "🚨 Frosinone × Inter : rendez-vous demain à 18h !",
+    "🔥 Chelsea-Liverpool, demain à 13h30 (heure de Paris) en Premier League : deux poids lourds face à face. João Pedro (5 buts, 3 passes décisives) et Alexander Isak (7 buts) sont à surveiller. Qui trouvera la faille ?",
+    "🔥 Leverkusen × M'gladbach demain à 15h30 !",
+    "⚽ Premier League : Man United × Coventry City demain à 16h !",
+    "⚽ Ligue 1 : Lille × Auxerre demain à 17h15 !",
+    "🔥 Frosinone reçoit l’Inter demain à 18h (heure de Paris) en Serie A : Antonio Raimondo et Marcus Thuram-Ulien, chacun à 8 buts en Serie A cette saison, sont à surveiller. Qui fera pencher la balance ?"
   ]
 }
