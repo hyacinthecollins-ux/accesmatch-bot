@@ -3484,12 +3484,12 @@
       "match_id": 560676,
       "label": "CHELSEA-LIVERPOOL",
       "kickoff": "2026-12-05T12:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560676-20261205.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "a565877": {
@@ -3497,12 +3497,12 @@
       "match_id": 565877,
       "label": "LEVERKUSEN-M'GLADBACH",
       "kickoff": "2026-12-05T14:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x565877-20261205.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560673": {
@@ -3524,12 +3524,12 @@
       "match_id": 560673,
       "label": "MAN UNITED-COVENTRY CITY",
       "kickoff": "2026-12-05T15:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560673-20261205.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "a559606": {
@@ -3537,12 +3537,12 @@
       "match_id": 559606,
       "label": "LILLE-AUXERRE",
       "kickoff": "2026-12-05T16:15:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x559606-20261205.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "a558501": {
@@ -3550,12 +3550,12 @@
       "match_id": 558501,
       "label": "FROSINONE-INTER",
       "kickoff": "2026-12-05T17:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x558501-20261205.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560677": {
@@ -3888,14 +3888,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1191,
-  "llm_posts": 297,
+  "llm_calls": 1207,
+  "llm_posts": 299,
   "x_texts": [
-    "🔥 Toulouse reçoit le PSG demain à 20h45 (heure de Paris) en Ligue 1 : Casper Tengstedt (6 buts, 2 passes décisives) et Ferrán Torres (5 buts, 1 passe décisive) sont attendus. Qui fera trembler les filets ?",
-    "🔥 Bologna reçoit la Roma demain à 20h45 (heure de Paris) en Serie A : un grand rendez-vous où chaque détail peut faire basculer la soirée. Bernardeschi (3 buts) et Malen (13 buts, 3 passes) sont à surveiller. Qui l’emporte ?",
-    "🚨 Bayern × SC Paderborn : rendez-vous demain à 20h30 !",
-    "🔥 Toulouse × PSG demain à 20h45 !",
-    "🔥 Bologna-Roma, c’est l’affiche qui fait briller la Serie A : rendez-vous demain à 20h45 (heure de Paris). Malen (13 buts, 3 passes décisives) et Soule (5 buts, 3 passes) sont attendus. Qui fera la différence ?",
     "🚨 Bayern × SC Paderborn : rendez-vous demain à 20h30 !",
     "🔥 Toulouse-PSG, la Ligue 1 s’invite dans une soirée sous haute tension. Demain à 20h45 (heure de Paris), Tengstedt (6 buts), Mayulu (4 buts) et Dembélé seront à surveiller. Qui repartira avec la victoire ?",
     "🔥 Bologna reçoit Roma en Serie A : demain à 20h45 (heure de Paris), une affiche de gala au programme. Bernardeschi (3 buts) et Malen (13 buts, 3 passes décisives) sont attendus. Qui prendra le dessus ?",
@@ -3920,6 +3915,11 @@
     "🔥 Leverkusen × M'gladbach demain à 15h30 !",
     "⚽ Premier League : Man United × Coventry City demain à 16h !",
     "⚽ Ligue 1 : Lille × Auxerre demain à 17h15 !",
-    "🔥 Frosinone reçoit l’Inter demain à 18h (heure de Paris) en Serie A : Antonio Raimondo et Marcus Thuram-Ulien, chacun à 8 buts en Serie A cette saison, sont à surveiller. Qui fera pencher la balance ?"
+    "🔥 Frosinone reçoit l’Inter demain à 18h (heure de Paris) en Serie A : Antonio Raimondo et Marcus Thuram-Ulien, chacun à 8 buts en Serie A cette saison, sont à surveiller. Qui fera pencher la balance ?",
+    "⚽ Premier League : Chelsea × Liverpool demain à 13h30 !",
+    "🔥 Leverkusen × M'gladbach demain à 15h30 !",
+    "🔥 Man United reçoit Coventry City demain à 16h (heure de Paris) en Premier League : Bruno Fernandes et Bryan Mbeumo ont chacun 4 buts, Jack Rudoni en compte 3. Coventry va-t-il gâcher la fête ?",
+    "🔥 Lille reçoit Auxerre demain à 17h15 (heure de Paris) en Ligue 1 : Olivier Giroud compte 3 buts et 2 passes décisives, Cameron Archer 6 buts. Qui fera trembler les filets ?",
+    "🚨 Frosinone × Inter : rendez-vous demain à 18h !"
   ]
 }
