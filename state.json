@@ -3438,12 +3438,12 @@
       "match_id": 565882,
       "label": "BAYERN-SC PADERBORN",
       "kickoff": "2026-12-04T19:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr565882-20261204.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-04T21:32:47Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r559609": {
@@ -3457,7 +3457,8 @@
       "due": null,
       "created": "2026-12-04T21:52:30Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f559609": {
       "kind": "xr",
@@ -3469,7 +3470,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T21:52:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "f558502": {
@@ -3482,7 +3483,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T21:52:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3787,12 +3788,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1254,
-  "llm_posts": 310,
+  "llm_calls": 1261,
+  "llm_posts": 313,
   "x_texts": [
-    "🔥 Man United-Coventry City, demain à 16h (heure de Paris), en Premier League : Bruno Fernandes (4 buts, 2 passes décisives) et Jack Rudoni (3 buts, 3 passes décisives) sont à surveiller. Qui repart avec le sourire ?",
-    "🔥 Lille-Auxerre, demain à 17h15 (heure de Paris) en Ligue 1 : les supporters ont déjà l’affiche en tête. Olivier Giroud (3 buts, 2 passes décisives) et Cameron Archer (6 buts) sont à suivre. Qui repart avec les points ?",
-    "🚨 Frosinone × Inter : rendez-vous demain à 18h !",
     "🔥 Chelsea-Liverpool, demain à 13h30 (heure de Paris) en Premier League : deux poids lourds face à face. João Pedro (5 buts, 3 passes décisives) et Alexander Isak (7 buts) sont à surveiller. Qui trouvera la faille ?",
     "🔥 Leverkusen × M'gladbach demain à 15h30 !",
     "⚽ Premier League : Man United × Coventry City demain à 16h !",
@@ -3819,6 +3817,9 @@
     "🚨 Frosinone × Inter dans 1 heure (Serie A) !",
     "⏰ Frosinone-Inter, le grand rendez-vous de Serie A approche : coup d’envoi dans 1 heure, à 18h. Raimondo (8 buts) et Thuram-Ulien (8 buts, 3 passes décisives) sont à surveiller. Qui fait la différence ?",
     "⏱️ Bayern s’impose 1-0 face à SC Paderborn. Une soirée maîtrisée, le Bayern repart avec le gros morceau. Qui mérite le titre d’homme du match ?",
-    "⏱️ Bayern s’impose 1-0 contre SC Paderborn. Le tableau affiche un écart minime, mais la soirée est pour Bayern. Quel joueur vous a le plus convaincu ?"
+    "⏱️ Bayern s’impose 1-0 contre SC Paderborn. Le tableau affiche un écart minime, mais la soirée est pour Bayern. Quel joueur vous a le plus convaincu ?",
+    "⏱️ Bayern s’impose 1-0 face à SC Paderborn. Un succès serré, mais une soirée de gala pour Bayern. Qui mérite les projecteurs ?",
+    "⏱️ Toulouse 0-2 PSG. Le PSG repart avec la victoire et Toulouse reste muet : qui vous a le plus marqué ?",
+    "⏱️ Bologna 1-0 Roma : Bologna s’offre le gros morceau et signe une victoire qui a le goût des grandes soirées. Quel joueur a marqué le match à vos yeux ?"
   ]
 }
