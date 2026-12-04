@@ -3609,7 +3609,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T11:32:45Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3914,10 +3914,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1215,
-  "llm_posts": 300,
+  "llm_calls": 1217,
+  "llm_posts": 301,
   "x_texts": [
-    "⏰ Bayern-SC Paderborn, coup d’envoi dans 1 heure, à 20h30 ! En Bundesliga, Olise (6 buts, 3 passes décisives) et Musiala sont à surveiller. Le Bayern a rendez-vous avec le sérieux… et Paderborn avec les clés. Qui gagne ?",
     "🔥 C'est bientôt : Bayern × SC Paderborn dans 1 heure !",
     "🔥 C'est bientôt : Bayern × SC Paderborn dans 1 heure !",
     "⏰ Toulouse reçoit le PSG en Ligue 1 : coup d’envoi dans 1 heure, à 20h45 ! Tengstedt (6 buts, 2 passes décisives) et Ferrán Torres (5 buts, 1 passe décisive) sont à surveiller. Qui gagne ?",
@@ -3946,6 +3945,7 @@
     "🚨 Frosinone × Inter : rendez-vous demain à 18h !",
     "⏰ Dans 1h24, Chelsea-Liverpool en Premier League : coup d’envoi à 13h30 (heure de Paris). João Pedro, 5 buts et 3 passes décisives, et Alexander Isak, 7 buts, seront à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Chelsea × Liverpool dans 1h24 !",
-    "🔥 C'est bientôt : Chelsea × Liverpool dans 1h24 !"
+    "🔥 C'est bientôt : Chelsea × Liverpool dans 1h24 !",
+    "⏰ Leverkusen reçoit M'gladbach dans 1 heure, coup d’envoi à 15h30 en Bundesliga. Patrik Schick, 10 buts et 2 passes décisives, et Joseph Scally, 4 buts et 1 passe, à surveiller. Qui gagne ?"
   ]
 }
