@@ -3624,6 +3624,19 @@
       "created": "2026-12-04T12:02:31Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h559606": {
+      "kind": "x1",
+      "match_id": 559606,
+      "label": "LILLE-AUXERRE",
+      "kickoff": "2026-12-05T16:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x559606-20261205.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-04T13:22:32Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
