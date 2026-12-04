@@ -3418,6 +3418,32 @@
       "created": "2026-12-04T14:02:35Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r565882": {
+      "kind": "result",
+      "match_id": 565882,
+      "label": "BAYERN-SC PADERBORN",
+      "kickoff": "2026-12-04T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r565882-20261204.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-04T21:32:47Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f565882": {
+      "kind": "xr",
+      "match_id": 565882,
+      "label": "BAYERN-SC PADERBORN",
+      "kickoff": "2026-12-04T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr565882-20261204.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-04T21:32:47Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
