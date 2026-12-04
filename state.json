@@ -3476,7 +3476,8 @@
       "due": null,
       "created": "2026-12-04T00:02:35Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560676": {
       "kind": "x24",
@@ -3488,7 +3489,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a565877": {
@@ -3501,7 +3502,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560673": {
@@ -3515,7 +3516,8 @@
       "due": null,
       "created": "2026-12-04T00:02:35Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560673": {
       "kind": "x24",
@@ -3527,7 +3529,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a559606": {
@@ -3540,7 +3542,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a558501": {
@@ -3553,7 +3555,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T00:02:35Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560677": {
@@ -3567,7 +3569,8 @@
       "due": null,
       "created": "2026-12-04T00:02:35Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "p564773": {
       "kind": "preview",
@@ -3580,7 +3583,8 @@
       "due": null,
       "created": "2026-12-04T00:02:35Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     }
   },
   "squads": {
@@ -3589,7 +3593,7 @@
       "stars": []
     },
     "66": {
-      "t": "2026-11-21T00:00:44Z",
+      "t": "2026-12-04T00:02:44Z",
       "stars": []
     },
     "65": {
@@ -3764,11 +3768,11 @@
       "stars": []
     },
     "18": {
-      "t": "2026-11-20T00:00:50Z",
+      "t": "2026-12-04T00:02:44Z",
       "stars": []
     },
     "3": {
-      "t": "2026-11-20T00:00:50Z",
+      "t": "2026-12-04T00:02:44Z",
       "stars": []
     },
     "29": {
@@ -3780,7 +3784,7 @@
       "stars": []
     },
     "521": {
-      "t": "2026-11-20T00:00:50Z",
+      "t": "2026-12-04T00:02:44Z",
       "stars": [
         "Ethan Mbappé"
       ]
@@ -3800,7 +3804,7 @@
       ]
     },
     "470": {
-      "t": "2026-11-21T00:00:44Z",
+      "t": "2026-12-04T00:02:44Z",
       "stars": []
     },
     "535": {
@@ -3816,7 +3820,7 @@
       "stars": []
     },
     "108": {
-      "t": "2026-11-24T00:00:58Z",
+      "t": "2026-12-04T00:02:44Z",
       "stars": []
     },
     "10": {
@@ -3878,16 +3882,15 @@
     "103": {
       "t": "2026-12-03T00:02:43Z",
       "stars": []
+    },
+    "1076": {
+      "t": "2026-12-04T00:02:44Z",
+      "stars": []
     }
   },
-  "llm_calls": 1163,
-  "llm_posts": 291,
+  "llm_calls": 1176,
+  "llm_posts": 295,
   "x_texts": [
-    "⏱️ Man City 2-0 Leeds United ! Man City fait le travail, Leeds United reste muet. Le tableau est plié, les débats s’ouvrent : ton joueur du match ?",
-    "⏱️ Liverpool 2-1 Sunderland ! Ton joueur du match ? 👇",
-    "⏱️ Chelsea 2-1 Crystal Palace : Chelsea repart avec la victoire. Le score est serré, le verdict est là. Ton joueur du match ?",
-    "⏱️ Man City 2-0 Leeds United ! Ton joueur du match ? 👇",
-    "⏱️ Liverpool 2-1 Sunderland ! Liverpool prend le dessus, Sunderland repart avec un but pour le trajet. Le dernier mot est rouge… ton joueur du match ?",
     "⏱️ Liverpool et Sunderland se quittent sur un nul. Pas de vainqueur, pas de quoi chambrer les voisins : qui a le mieux tiré son épingle du jeu ?",
     "⏱️ Barça 2-1 Atlético : le Barça remporte l’affiche et s’offre une soirée de gala. Le dernier mot est blaugrana ! Qui a marqué les esprits ?",
     "⏱️ Barça 2-1 Atlético ! Le Barça fait tomber un gros morceau et transforme l’affiche en soirée de gala. Qui a le plus pesé sur le match ?",
@@ -3912,6 +3915,11 @@
     "⏰ Bologna-Roma en Serie A, coup d’envoi dans 1 heure à 20h45 ! Bernardeschi compte 3 buts, Malen en affiche 13 et 3 passes décisives. Les filets vont-ils rester tranquilles ? Ton buteur ?",
     "⏱️ Tottenham et Fulham se quittent sur un 1-1 en Premier League. Un point chacun après un duel qui ne désigne pas de vainqueur. Qui a le mieux tenu son rang ?",
     "⏱️ Tottenham et Fulham font match nul 1-1 en Premier League. Aucun n’a réussi à faire pencher la balance : le suspense est resté entier. Ton joueur du match ?",
-    "⏱️ Tottenham et Fulham se neutralisent en Premier League. Une affiche de gala, sans vainqueur au bout : qui t’a le plus convaincu ?"
+    "⏱️ Tottenham et Fulham se neutralisent en Premier League. Une affiche de gala, sans vainqueur au bout : qui t’a le plus convaincu ?",
+    "🔥 Chelsea-Liverpool, demain à 13h30, heure de Paris, en Premier League : les grandes affiches se jouent aussi dans les détails. João Pedro compte 5 buts et 3 passes décisives, Alexander Isak 7 buts. Qui fera la différence ?",
+    "🔥 Leverkusen-M'gladbach, demain à 15h30 (heure de Paris) en Bundesliga : une affiche de gala où chaque détail comptera. Patrik Schick, 10 buts et 2 passes décisives, est à surveiller. Qui fera la différence ?",
+    "🔥 Man United-Coventry City, demain à 16h (heure de Paris), en Premier League : Bruno Fernandes (4 buts, 2 passes décisives) et Jack Rudoni (3 buts, 3 passes décisives) sont à surveiller. Qui repart avec le sourire ?",
+    "🔥 Lille-Auxerre, demain à 17h15 (heure de Paris) en Ligue 1 : les supporters ont déjà l’affiche en tête. Olivier Giroud (3 buts, 2 passes décisives) et Cameron Archer (6 buts) sont à suivre. Qui repart avec les points ?",
+    "🚨 Frosinone × Inter : rendez-vous demain à 18h !"
   ]
 }
