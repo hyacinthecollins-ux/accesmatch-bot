@@ -3585,6 +3585,19 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
+    },
+    "h560676": {
+      "kind": "x1",
+      "match_id": 560676,
+      "label": "CHELSEA-LIVERPOOL",
+      "kickoff": "2026-12-05T12:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560676-20261205.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-04T09:32:27Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
