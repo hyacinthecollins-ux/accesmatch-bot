@@ -3648,7 +3648,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-04T14:02:35Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3953,10 +3953,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1240,
-  "llm_posts": 306,
+  "llm_calls": 1242,
+  "llm_posts": 307,
   "x_texts": [
-    "⏱️ Tottenham et Fulham se quittent sur un 1-1 en Premier League. Un point chacun après un duel qui ne désigne pas de vainqueur. Qui a le mieux tenu son rang ?",
     "⏱️ Tottenham et Fulham font match nul 1-1 en Premier League. Aucun n’a réussi à faire pencher la balance : le suspense est resté entier. Ton joueur du match ?",
     "⏱️ Tottenham et Fulham se neutralisent en Premier League. Une affiche de gala, sans vainqueur au bout : qui t’a le plus convaincu ?",
     "🔥 Chelsea-Liverpool, demain à 13h30, heure de Paris, en Premier League : les grandes affiches se jouent aussi dans les détails. João Pedro compte 5 buts et 3 passes décisives, Alexander Isak 7 buts. Qui fera la différence ?",
@@ -3985,6 +3984,7 @@
     "🔥 C'est bientôt : Man United × Coventry City dans 1 heure !",
     "⏰ Gros rendez-vous de Ligue 1 : Lille reçoit Auxerre dans 1 heure, à 17h15. Olivier Giroud (3 buts, 2 passes décisives) et Cameron Archer (6 buts) sont à suivre. Qui l’emporte ?",
     "⏰ Lille-Auxerre, affiche de Ligue 1, c’est dans 1 heure : coup d’envoi à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) peuvent animer la soirée. Votre buteur ?",
-    "⏰ Lille-Auxerre, un gros morceau de Ligue 1 : coup d’envoi dans 1 heure, à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) sont attendus, Ethan Mbappé à surveiller. Qui gagne ?"
+    "⏰ Lille-Auxerre, un gros morceau de Ligue 1 : coup d’envoi dans 1 heure, à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) sont attendus, Ethan Mbappé à surveiller. Qui gagne ?",
+    "⏰ Frosinone reçoit l’Inter en Serie A : le coup d’envoi est dans 1 heure, à 18h. Antonio Raimondo (8 buts) et Marcus Thuram-Ulien (8 buts, 3 passes décisives) sont attendus. Qui gagne ?"
   ]
 }
