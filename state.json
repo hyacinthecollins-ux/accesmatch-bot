@@ -3465,12 +3465,12 @@
       "match_id": 559609,
       "label": "TOULOUSE-PSG",
       "kickoff": "2026-12-04T19:45:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr559609-20261204.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-04T21:52:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "f558502": {
@@ -3478,12 +3478,12 @@
       "match_id": 558502,
       "label": "BOLOGNA-ROMA",
       "kickoff": "2026-12-04T19:45:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr558502-20261204.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-04T21:52:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3788,11 +3788,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1267,
-  "llm_posts": 315,
+  "llm_calls": 1275,
+  "llm_posts": 316,
   "x_texts": [
-    "⚽ Premier League : Man United × Coventry City demain à 16h !",
-    "⚽ Ligue 1 : Lille × Auxerre demain à 17h15 !",
     "🔥 Frosinone reçoit l’Inter demain à 18h (heure de Paris) en Serie A : Antonio Raimondo et Marcus Thuram-Ulien, chacun à 8 buts en Serie A cette saison, sont à surveiller. Qui fera pencher la balance ?",
     "⚽ Premier League : Chelsea × Liverpool demain à 13h30 !",
     "🔥 Leverkusen × M'gladbach demain à 15h30 !",
@@ -3820,6 +3818,8 @@
     "⏱️ Toulouse 0-2 PSG. Le PSG repart avec la victoire et Toulouse reste muet : qui vous a le plus marqué ?",
     "⏱️ Bologna 1-0 Roma : Bologna s’offre le gros morceau et signe une victoire qui a le goût des grandes soirées. Quel joueur a marqué le match à vos yeux ?",
     "⏱️ Toulouse 0-2 PSG. Le PSG termine vainqueur, Toulouse sans but : le score tranche net. Qui retenez-vous de ce match ?",
-    "⏱️ Bologna 1-0 Roma : Bologna boucle une soirée de gala face à Roma. Un score minimal pour un gros morceau. Qui ressort du lot ?"
+    "⏱️ Bologna 1-0 Roma : Bologna boucle une soirée de gala face à Roma. Un score minimal pour un gros morceau. Qui ressort du lot ?",
+    "⏱️ Toulouse 0-2 PSG. Le PSG refroidit l’affiche et Toulouse repart sans but : le tableau ne laisse pas de place au doute. Qui mérite le titre de joueur du match ?",
+    "⏱️ Bologna 1-0 Roma ! Ton joueur du match ? 👇"
   ]
 }
