@@ -3591,12 +3591,12 @@
       "match_id": 560676,
       "label": "CHELSEA-LIVERPOOL",
       "kickoff": "2026-12-05T12:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560676-20261205.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-04T09:32:27Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3901,10 +3901,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1212,
+  "llm_calls": 1215,
   "llm_posts": 300,
   "x_texts": [
-    "🔥 Bologna reçoit Roma en Serie A : demain à 20h45 (heure de Paris), une affiche de gala au programme. Bernardeschi (3 buts) et Malen (13 buts, 3 passes décisives) sont attendus. Qui prendra le dessus ?",
     "⏰ Bayern-SC Paderborn, coup d’envoi dans 1 heure, à 20h30 ! En Bundesliga, Olise (6 buts, 3 passes décisives) et Musiala sont à surveiller. Le Bayern a rendez-vous avec le sérieux… et Paderborn avec les clés. Qui gagne ?",
     "🔥 C'est bientôt : Bayern × SC Paderborn dans 1 heure !",
     "🔥 C'est bientôt : Bayern × SC Paderborn dans 1 heure !",
@@ -3933,6 +3932,7 @@
     "🔥 Lille reçoit Auxerre demain à 17h15 (heure de Paris) en Ligue 1 : Olivier Giroud compte 3 buts et 2 passes décisives, Cameron Archer 6 buts. Qui fera trembler les filets ?",
     "🚨 Frosinone × Inter : rendez-vous demain à 18h !",
     "⏰ Dans 1h24, Chelsea-Liverpool en Premier League : coup d’envoi à 13h30 (heure de Paris). João Pedro, 5 buts et 3 passes décisives, et Alexander Isak, 7 buts, seront à surveiller. Qui gagne ?",
+    "🔥 C'est bientôt : Chelsea × Liverpool dans 1h24 !",
     "🔥 C'est bientôt : Chelsea × Liverpool dans 1h24 !"
   ]
 }
