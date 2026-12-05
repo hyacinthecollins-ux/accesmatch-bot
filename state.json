@@ -3716,12 +3716,12 @@
       "match_id": 560673,
       "label": "MAN UNITED-COVENTRY CITY",
       "kickoff": "2026-12-05T16:35:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560673-20261205.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-05T18:42:25Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4034,10 +4034,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1402,
-  "llm_posts": 340,
+  "llm_calls": 1404,
+  "llm_posts": 341,
   "x_texts": [
-    "🔥 Schalke × Dortmund demain à 15h30 !",
     "🔥 Athletic-Real Madrid, demain à 16h15 (heure de Paris) en Liga : le choc approche, chaque duel peut peser. Mbappé (14 buts), Berenguer (5) et Nico Williams (3) sont à surveiller. Qui prend les commandes ?",
     "🚨 Tottenham × Arsenal : rendez-vous demain à 17h30 !",
     "🔥 La Ligue 1 s’offre une affiche de gala : OM-Nice, demain à 20h45 (heure de Paris). Amine Gouiri (9 buts), Igor Paixão (4) et Sepe Elye Wahi (9) peuvent faire basculer la soirée. Qui frappe en premier ?",
@@ -4066,6 +4065,7 @@
     "⏱️ Lille et Auxerre se quittent sur un 1-1 en Ligue 1. Les filets ont partagé la soirée, les points aussi. Qui a marqué le match à tes yeux ?",
     "⏱️ Lille 1-1 Auxerre : les deux équipes se partagent les points, personne ne repart avec le dernier mot. Quel moment t’a marqué ?",
     "⏱️ Man United 3-1 Coventry City ! Man United garde le dernier mot, Coventry City repart avec une leçon de réalisme. Le joueur du match, selon toi ?",
-    "⏱️ Man United 3-1 Coventry City ! Ton joueur du match ? 👇"
+    "⏱️ Man United 3-1 Coventry City ! Ton joueur du match ? 👇",
+    "⏱️ Man United 3-1 Coventry City : Man United repart avec la victoire, Coventry City avec le goût du « presque ». Qui t’a le plus convaincu ?"
   ]
 }
