@@ -3658,20 +3658,6 @@
       "fails": 3,
       "design": "crests-v1"
     },
-    "p560673": {
-      "kind": "preview",
-      "match_id": 560673,
-      "label": "MAN UNITED-COVENTRY CITY",
-      "kickoff": "2026-12-05T16:35:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p560673-20261205.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-05T16:02:32Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
     "f565877": {
       "kind": "xr",
       "match_id": 565877,
