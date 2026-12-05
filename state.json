@@ -3624,12 +3624,12 @@
       "match_id": 564775,
       "label": "ATHLETIC-REAL MADRID",
       "kickoff": "2026-12-06T15:15:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x564775-20261206.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-05T12:22:33Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3942,10 +3942,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1342,
+  "llm_calls": 1345,
   "llm_posts": 329,
   "x_texts": [
-    "⏱️ Bayern s’impose 1-0 face à SC Paderborn. Un succès serré, mais une soirée de gala pour Bayern. Qui mérite les projecteurs ?",
     "⏱️ Toulouse 0-2 PSG. Le PSG repart avec la victoire et Toulouse reste muet : qui vous a le plus marqué ?",
     "⏱️ Bologna 1-0 Roma : Bologna s’offre le gros morceau et signe une victoire qui a le goût des grandes soirées. Quel joueur a marqué le match à vos yeux ?",
     "⏱️ Toulouse 0-2 PSG. Le PSG termine vainqueur, Toulouse sans but : le score tranche net. Qui retenez-vous de ce match ?",
@@ -3974,6 +3973,7 @@
     "🔥 C'est bientôt : Schalke × Dortmund dans 1 heure !",
     "🔥 C'est bientôt : Schalke × Dortmund dans 1 heure !",
     "⏰ Athletic-Real Madrid dans 1 heure, coup d’envoi à 16h15 en Liga ! Nico Williams (3 buts, 2 passes décisives) et Kylian Mbappé (14 buts, 3 passes) seront attendus. Qui fait la différence ?",
-    "⏰ Athletic-Real Madrid, affiche de Liga : coup d’envoi dans 1 heure, à 16h15. Álex Berenguer (5 buts, 4 passes) et Kylian Mbappé (14 buts, 3 passes) sont attendus. Votre score ?"
+    "⏰ Athletic-Real Madrid, affiche de Liga : coup d’envoi dans 1 heure, à 16h15. Álex Berenguer (5 buts, 4 passes) et Kylian Mbappé (14 buts, 3 passes) sont attendus. Votre score ?",
+    "🔥 C'est bientôt : Athletic × Real Madrid dans 1 heure !"
   ]
 }
