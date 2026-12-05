@@ -3721,7 +3721,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T18:42:25Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4034,10 +4034,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1398,
+  "llm_calls": 1402,
   "llm_posts": 340,
   "x_texts": [
-    "🔥 Troyes-Lyon, demain à 15h (heure de Paris) en Ligue 1 : Antoine Mille (3 buts) et Ernest Nuamah (4 buts) sont attendus. Lyon vient pour jouer, Troyes pour brouiller les plans : qui repart avec les points ?",
     "🔥 Schalke × Dortmund demain à 15h30 !",
     "🔥 Athletic-Real Madrid, demain à 16h15 (heure de Paris) en Liga : le choc approche, chaque duel peut peser. Mbappé (14 buts), Berenguer (5) et Nico Williams (3) sont à surveiller. Qui prend les commandes ?",
     "🚨 Tottenham × Arsenal : rendez-vous demain à 17h30 !",
@@ -4066,6 +4065,7 @@
     "⏱️ Lille 1-1 Auxerre ! Ton joueur du match ? 👇",
     "⏱️ Lille et Auxerre se quittent sur un 1-1 en Ligue 1. Les filets ont partagé la soirée, les points aussi. Qui a marqué le match à tes yeux ?",
     "⏱️ Lille 1-1 Auxerre : les deux équipes se partagent les points, personne ne repart avec le dernier mot. Quel moment t’a marqué ?",
-    "⏱️ Man United 3-1 Coventry City ! Man United garde le dernier mot, Coventry City repart avec une leçon de réalisme. Le joueur du match, selon toi ?"
+    "⏱️ Man United 3-1 Coventry City ! Man United garde le dernier mot, Coventry City repart avec une leçon de réalisme. Le joueur du match, selon toi ?",
+    "⏱️ Man United 3-1 Coventry City ! Ton joueur du match ? 👇"
   ]
 }
