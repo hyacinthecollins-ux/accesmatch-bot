@@ -3618,6 +3618,19 @@
       "created": "2026-12-05T11:32:30Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h564775": {
+      "kind": "x1",
+      "match_id": 564775,
+      "label": "ATHLETIC-REAL MADRID",
+      "kickoff": "2026-12-06T15:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x564775-20261206.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-05T12:22:33Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
