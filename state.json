@@ -3682,7 +3682,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T16:32:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3995,10 +3995,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1368,
-  "llm_posts": 333,
+  "llm_calls": 1371,
+  "llm_posts": 334,
   "x_texts": [
-    "🔥 Demain à 15h, Troyes reçoit Lyon en Ligue 1 : Antoine Mille (3 buts) et Ernest Nuamah (4 buts) sont attendus, Zachary Athekame (2 buts, 3 passes décisives) aussi. Qui fera trembler les filets ?",
     "🔥 Demain à 15h30, Schalke reçoit Dortmund en Bundesliga : Adil Aouchiche (2 buts), Felix Kalu Nmecha (6 buts) et Sehrou Guirassy (3 buts, 2 passes décisives) seront à surveiller. Qui trouvera la faille ?",
     "🔥 Demain à 16h15, Athletic reçoit le Real Madrid en Liga. Nico Williams (3 buts, 2 passes décisives) et Kylian Mbappé (14 buts, 3 passes décisives) seront attendus. Qui marquera ?",
     "🔥 Demain à 17h30, Tottenham reçoit Arsenal pour un derby de gala en Premier League. James Maddison (3 buts), Kai Havertz (4 buts, 1 passe décisive) et Bukayo Saka (3 buts) sont à surveiller. Qui gagne ?",
@@ -4027,6 +4026,7 @@
     "⏰ Coup d'envoi dans 1 heure : Tottenham × Arsenal !",
     "⏱️ Chelsea s’impose 3-0 face à Liverpool. Une soirée où Chelsea a gardé les commandes jusqu’au bout. Vous retenez quoi de ce match ?",
     "⏱️ Chelsea et Liverpool se quittent sur un match nul. Les points sont partagés, les débats aussi : qui t’a le plus convaincu ?",
-    "⏱️ Chelsea bat Liverpool 3-0. Le tableau est propre, la soirée aussi : quel joueur t’a le plus plu ?"
+    "⏱️ Chelsea bat Liverpool 3-0. Le tableau est propre, la soirée aussi : quel joueur t’a le plus plu ?",
+    "⏱️ Leverkusen s’impose 3-1 face à M'gladbach en Bundesliga. Une affiche de gala, et Leverkusen repart avec la lumière. À qui revient le premier rôle ?"
   ]
 }
