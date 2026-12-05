@@ -3696,6 +3696,32 @@
       "created": "2026-12-05T18:22:27Z",
       "fails": 2,
       "design": "crests-v1"
+    },
+    "r560673": {
+      "kind": "result",
+      "match_id": 560673,
+      "label": "MAN UNITED-COVENTRY CITY",
+      "kickoff": "2026-12-05T16:35:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560673-20261205.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-05T18:42:25Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f560673": {
+      "kind": "xr",
+      "match_id": 560673,
+      "label": "MAN UNITED-COVENTRY CITY",
+      "kickoff": "2026-12-05T16:35:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr560673-20261205.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-05T18:42:25Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
