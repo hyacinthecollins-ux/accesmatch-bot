@@ -3736,6 +3736,19 @@
       "created": "2026-12-05T19:12:39Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r560677": {
+      "kind": "result",
+      "match_id": 560677,
+      "label": "BRENTFORD-MAN CITY",
+      "kickoff": "2026-12-05T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560677-20261205.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-05T22:02:26Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
