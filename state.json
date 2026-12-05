@@ -3603,7 +3603,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T11:02:47Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3916,10 +3916,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1321,
+  "llm_calls": 1324,
   "llm_posts": 326,
   "x_texts": [
-    "⏰ Lille-Auxerre, affiche de Ligue 1, c’est dans 1 heure : coup d’envoi à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) peuvent animer la soirée. Votre buteur ?",
     "⏰ Lille-Auxerre, un gros morceau de Ligue 1 : coup d’envoi dans 1 heure, à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) sont attendus, Ethan Mbappé à surveiller. Qui gagne ?",
     "⏰ Frosinone reçoit l’Inter en Serie A : le coup d’envoi est dans 1 heure, à 18h. Antonio Raimondo (8 buts) et Marcus Thuram-Ulien (8 buts, 3 passes décisives) sont attendus. Qui gagne ?",
     "🚨 Frosinone × Inter dans 1 heure (Serie A) !",
@@ -3948,6 +3947,7 @@
     "🔥 Athletic-Real Madrid, demain à 16h15 (heure de Paris) en Liga : le choc approche, chaque duel peut peser. Mbappé (14 buts), Berenguer (5) et Nico Williams (3) sont à surveiller. Qui prend les commandes ?",
     "🚨 Tottenham × Arsenal : rendez-vous demain à 17h30 !",
     "🔥 La Ligue 1 s’offre une affiche de gala : OM-Nice, demain à 20h45 (heure de Paris). Amine Gouiri (9 buts), Igor Paixão (4) et Sepe Elye Wahi (9) peuvent faire basculer la soirée. Qui frappe en premier ?",
-    "⏰ Troyes-Lyon en Ligue 1 : coup d’envoi dans 1 heure, à 15h (heure de Paris). Antoine Mille (3 buts, 1 passe décisive) et Ernest Nuamah (4 buts, 1 passe décisive) sont attendus. Qui gagne ?"
+    "⏰ Troyes-Lyon en Ligue 1 : coup d’envoi dans 1 heure, à 15h (heure de Paris). Antoine Mille (3 buts, 1 passe décisive) et Ernest Nuamah (4 buts, 1 passe décisive) sont attendus. Qui gagne ?",
+    "🚨 Troyes × Lyon dans 1 heure (Ligue 1) !"
   ]
 }
