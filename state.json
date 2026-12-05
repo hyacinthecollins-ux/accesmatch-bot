@@ -3723,6 +3723,19 @@
       "created": "2026-12-05T18:42:25Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "f558501": {
+      "kind": "xr",
+      "match_id": 558501,
+      "label": "FROSINONE-INTER",
+      "kickoff": "2026-12-05T17:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr558501-20261205.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-05T19:12:39Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
