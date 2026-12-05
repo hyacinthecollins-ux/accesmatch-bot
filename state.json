@@ -3629,7 +3629,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T12:22:33Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3942,10 +3942,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1335,
-  "llm_posts": 327,
+  "llm_calls": 1338,
+  "llm_posts": 328,
   "x_texts": [
-    "⏱️ Bayern s’impose 1-0 face à SC Paderborn. Une soirée maîtrisée, le Bayern repart avec le gros morceau. Qui mérite le titre d’homme du match ?",
     "⏱️ Bayern s’impose 1-0 contre SC Paderborn. Le tableau affiche un écart minime, mais la soirée est pour Bayern. Quel joueur vous a le plus convaincu ?",
     "⏱️ Bayern s’impose 1-0 face à SC Paderborn. Un succès serré, mais une soirée de gala pour Bayern. Qui mérite les projecteurs ?",
     "⏱️ Toulouse 0-2 PSG. Le PSG repart avec la victoire et Toulouse reste muet : qui vous a le plus marqué ?",
@@ -3974,6 +3973,7 @@
     "🚨 Troyes × Lyon dans 1 heure (Ligue 1) !",
     "⏰ Schalke-Dortmund, grand rendez-vous de Bundesliga : coup d’envoi dans 1 heure, à 15h30 (heure de Paris). Adil Aouchiche (2 buts) et Felix Kalu Nmecha (6) sont à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Schalke × Dortmund dans 1 heure !",
-    "🔥 C'est bientôt : Schalke × Dortmund dans 1 heure !"
+    "🔥 C'est bientôt : Schalke × Dortmund dans 1 heure !",
+    "⏰ Athletic-Real Madrid dans 1 heure, coup d’envoi à 16h15 en Liga ! Nico Williams (3 buts, 2 passes décisives) et Kylian Mbappé (14 buts, 3 passes) seront attendus. Qui fait la différence ?"
   ]
 }
