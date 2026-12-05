@@ -3496,7 +3496,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a565876": {
@@ -3509,7 +3509,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p564775": {
@@ -3536,7 +3536,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p560672": {
@@ -3563,7 +3563,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p559607": {
@@ -3590,7 +3590,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3903,14 +3903,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1288,
-  "llm_posts": 321,
+  "llm_calls": 1302,
+  "llm_posts": 322,
   "x_texts": [
-    "🚨 Frosinone × Inter : rendez-vous demain à 18h !",
-    "⏰ Dans 1h24, Chelsea-Liverpool en Premier League : coup d’envoi à 13h30 (heure de Paris). João Pedro, 5 buts et 3 passes décisives, et Alexander Isak, 7 buts, seront à surveiller. Qui gagne ?",
-    "🔥 C'est bientôt : Chelsea × Liverpool dans 1h24 !",
-    "🔥 C'est bientôt : Chelsea × Liverpool dans 1h24 !",
-    "⏰ Leverkusen reçoit M'gladbach dans 1 heure, coup d’envoi à 15h30 en Bundesliga. Patrik Schick, 10 buts et 2 passes décisives, et Joseph Scally, 4 buts et 1 passe, à surveiller. Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Leverkusen × M'gladbach !",
     "⏰ Coup d'envoi dans 1 heure : Leverkusen × M'gladbach !",
     "⏰ À 16h, Man United reçoit Coventry City en Premier League. Bruno Fernandes (4 buts, 2 passes décisives), Bryan Mbeumo (4 buts, 1 passe) et Jack Rudoni (3 buts, 3 passes) à surveiller. Qui gagne ?",
@@ -3935,6 +3930,11 @@
     "🔥 Demain à 15h30, Schalke reçoit Dortmund en Bundesliga : Adil Aouchiche (2 buts), Felix Kalu Nmecha (6 buts) et Sehrou Guirassy (3 buts, 2 passes décisives) seront à surveiller. Qui trouvera la faille ?",
     "🔥 Demain à 16h15, Athletic reçoit le Real Madrid en Liga. Nico Williams (3 buts, 2 passes décisives) et Kylian Mbappé (14 buts, 3 passes décisives) seront attendus. Qui marquera ?",
     "🔥 Demain à 17h30, Tottenham reçoit Arsenal pour un derby de gala en Premier League. James Maddison (3 buts), Kai Havertz (4 buts, 1 passe décisive) et Bukayo Saka (3 buts) sont à surveiller. Qui gagne ?",
-    "🔥 L’OM-Nice, un gros morceau demain à 20h45 en Ligue 1 : Amine Gouiri (9 buts, 4 passes décisives) et Sepe Elye Wahi (9 buts, 2 passes décisives) sont à surveiller. Qui fera la différence ?"
+    "🔥 L’OM-Nice, un gros morceau demain à 20h45 en Ligue 1 : Amine Gouiri (9 buts, 4 passes décisives) et Sepe Elye Wahi (9 buts, 2 passes décisives) sont à surveiller. Qui fera la différence ?",
+    "🔥 Demain à 15h, Troyes reçoit Lyon en Ligue 1 : Antoine Mille (3 buts, 1 passe décisive) et Ernest Nuamah (4 buts, 1 passe décisive) sont à surveiller. Les filets ont intérêt à rester réveillés… Qui trouve la faille ?",
+    "🔥 Schalke × Dortmund demain à 15h30 !",
+    "🔥 Athletic × Real Madrid demain à 16h15 !",
+    "🚨 Tottenham × Arsenal : rendez-vous demain à 17h30 !",
+    "🔥 OM × Nice demain à 20h45 !"
   ]
 }
