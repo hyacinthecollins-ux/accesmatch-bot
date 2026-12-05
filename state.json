@@ -3664,12 +3664,12 @@
       "match_id": 560676,
       "label": "CHELSEA-LIVERPOOL",
       "kickoff": "2026-12-05T12:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560676-20261205.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-05T14:42:42Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3982,10 +3982,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1363,
-  "llm_posts": 332,
+  "llm_calls": 1368,
+  "llm_posts": 333,
   "x_texts": [
-    "⏱️ Bologna 1-0 Roma ! Ton joueur du match ? 👇",
     "🔥 Demain à 15h, Troyes reçoit Lyon en Ligue 1 : Antoine Mille (3 buts) et Ernest Nuamah (4 buts) sont attendus, Zachary Athekame (2 buts, 3 passes décisives) aussi. Qui fera trembler les filets ?",
     "🔥 Demain à 15h30, Schalke reçoit Dortmund en Bundesliga : Adil Aouchiche (2 buts), Felix Kalu Nmecha (6 buts) et Sehrou Guirassy (3 buts, 2 passes décisives) seront à surveiller. Qui trouvera la faille ?",
     "🔥 Demain à 16h15, Athletic reçoit le Real Madrid en Liga. Nico Williams (3 buts, 2 passes décisives) et Kylian Mbappé (14 buts, 3 passes décisives) seront attendus. Qui marquera ?",
@@ -4014,6 +4013,7 @@
     "⏰ Coup d'envoi dans 1 heure : Tottenham × Arsenal !",
     "⏰ Coup d'envoi dans 1 heure : Tottenham × Arsenal !",
     "⏱️ Chelsea s’impose 3-0 face à Liverpool. Une soirée où Chelsea a gardé les commandes jusqu’au bout. Vous retenez quoi de ce match ?",
-    "⏱️ Chelsea et Liverpool se quittent sur un match nul. Les points sont partagés, les débats aussi : qui t’a le plus convaincu ?"
+    "⏱️ Chelsea et Liverpool se quittent sur un match nul. Les points sont partagés, les débats aussi : qui t’a le plus convaincu ?",
+    "⏱️ Chelsea bat Liverpool 3-0. Le tableau est propre, la soirée aussi : quel joueur t’a le plus plu ?"
   ]
 }
