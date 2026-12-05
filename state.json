@@ -3496,7 +3496,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a565876": {
@@ -3509,7 +3509,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p564775": {
@@ -3523,7 +3523,8 @@
       "due": null,
       "created": "2026-12-05T00:02:30Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a564775": {
       "kind": "x24",
@@ -3535,7 +3536,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560672": {
@@ -3549,7 +3550,8 @@
       "due": null,
       "created": "2026-12-05T00:02:30Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560672": {
       "kind": "x24",
@@ -3561,7 +3563,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p559607": {
@@ -3575,7 +3577,8 @@
       "due": null,
       "created": "2026-12-05T00:02:30Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a559607": {
       "kind": "x24",
@@ -3587,7 +3590,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3621,7 +3624,7 @@
       ]
     },
     "4": {
-      "t": "2026-11-20T00:00:50Z",
+      "t": "2026-12-05T00:02:39Z",
       "stars": [
         "Jobe Bellingham"
       ]
@@ -3644,7 +3647,7 @@
       "stars": []
     },
     "86": {
-      "t": "2026-11-23T00:00:40Z",
+      "t": "2026-12-05T00:02:39Z",
       "stars": [
         "Eduardo Camavinga",
         "Jude Bellingham",
@@ -3660,13 +3663,13 @@
       ]
     },
     "57": {
-      "t": "2026-11-23T00:00:40Z",
+      "t": "2026-12-05T00:02:39Z",
       "stars": [
         "Bukayo Saka"
       ]
     },
     "516": {
-      "t": "2026-11-21T00:00:44Z",
+      "t": "2026-12-05T00:02:39Z",
       "stars": []
     },
     "511": {
@@ -3736,7 +3739,7 @@
       "stars": []
     },
     "531": {
-      "t": "2026-11-06T00:01:01Z",
+      "t": "2026-12-05T00:02:39Z",
       "stars": []
     },
     "113": {
@@ -3784,7 +3787,7 @@
       "stars": []
     },
     "522": {
-      "t": "2026-11-20T00:00:50Z",
+      "t": "2026-12-05T00:02:39Z",
       "stars": []
     },
     "521": {
@@ -3794,7 +3797,7 @@
       ]
     },
     "523": {
-      "t": "2026-11-20T00:00:50Z",
+      "t": "2026-12-05T00:02:39Z",
       "stars": []
     },
     "109": {
@@ -3890,16 +3893,19 @@
     "1076": {
       "t": "2026-12-04T00:02:44Z",
       "stars": []
+    },
+    "6": {
+      "t": "2026-12-05T00:02:39Z",
+      "stars": []
+    },
+    "77": {
+      "t": "2026-12-05T00:02:39Z",
+      "stars": []
     }
   },
-  "llm_calls": 1275,
-  "llm_posts": 316,
+  "llm_calls": 1288,
+  "llm_posts": 321,
   "x_texts": [
-    "🔥 Frosinone reçoit l’Inter demain à 18h (heure de Paris) en Serie A : Antonio Raimondo et Marcus Thuram-Ulien, chacun à 8 buts en Serie A cette saison, sont à surveiller. Qui fera pencher la balance ?",
-    "⚽ Premier League : Chelsea × Liverpool demain à 13h30 !",
-    "🔥 Leverkusen × M'gladbach demain à 15h30 !",
-    "🔥 Man United reçoit Coventry City demain à 16h (heure de Paris) en Premier League : Bruno Fernandes et Bryan Mbeumo ont chacun 4 buts, Jack Rudoni en compte 3. Coventry va-t-il gâcher la fête ?",
-    "🔥 Lille reçoit Auxerre demain à 17h15 (heure de Paris) en Ligue 1 : Olivier Giroud compte 3 buts et 2 passes décisives, Cameron Archer 6 buts. Qui fera trembler les filets ?",
     "🚨 Frosinone × Inter : rendez-vous demain à 18h !",
     "⏰ Dans 1h24, Chelsea-Liverpool en Premier League : coup d’envoi à 13h30 (heure de Paris). João Pedro, 5 buts et 3 passes décisives, et Alexander Isak, 7 buts, seront à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Chelsea × Liverpool dans 1h24 !",
@@ -3924,6 +3930,11 @@
     "⏱️ Toulouse 0-2 PSG. Le PSG termine vainqueur, Toulouse sans but : le score tranche net. Qui retenez-vous de ce match ?",
     "⏱️ Bologna 1-0 Roma : Bologna boucle une soirée de gala face à Roma. Un score minimal pour un gros morceau. Qui ressort du lot ?",
     "⏱️ Toulouse 0-2 PSG. Le PSG refroidit l’affiche et Toulouse repart sans but : le tableau ne laisse pas de place au doute. Qui mérite le titre de joueur du match ?",
-    "⏱️ Bologna 1-0 Roma ! Ton joueur du match ? 👇"
+    "⏱️ Bologna 1-0 Roma ! Ton joueur du match ? 👇",
+    "🔥 Demain à 15h, Troyes reçoit Lyon en Ligue 1 : Antoine Mille (3 buts) et Ernest Nuamah (4 buts) sont attendus, Zachary Athekame (2 buts, 3 passes décisives) aussi. Qui fera trembler les filets ?",
+    "🔥 Demain à 15h30, Schalke reçoit Dortmund en Bundesliga : Adil Aouchiche (2 buts), Felix Kalu Nmecha (6 buts) et Sehrou Guirassy (3 buts, 2 passes décisives) seront à surveiller. Qui trouvera la faille ?",
+    "🔥 Demain à 16h15, Athletic reçoit le Real Madrid en Liga. Nico Williams (3 buts, 2 passes décisives) et Kylian Mbappé (14 buts, 3 passes décisives) seront attendus. Qui marquera ?",
+    "🔥 Demain à 17h30, Tottenham reçoit Arsenal pour un derby de gala en Premier League. James Maddison (3 buts), Kai Havertz (4 buts, 1 passe décisive) et Bukayo Saka (3 buts) sont à surveiller. Qui gagne ?",
+    "🔥 L’OM-Nice, un gros morceau demain à 20h45 en Ligue 1 : Amine Gouiri (9 buts, 4 passes décisives) et Sepe Elye Wahi (9 buts, 2 passes décisives) sont à surveiller. Qui fera la différence ?"
   ]
 }
