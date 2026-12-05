@@ -3734,7 +3734,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T19:12:39Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4047,10 +4047,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1407,
+  "llm_calls": 1410,
   "llm_posts": 342,
   "x_texts": [
-    "🚨 Tottenham × Arsenal : rendez-vous demain à 17h30 !",
     "🔥 La Ligue 1 s’offre une affiche de gala : OM-Nice, demain à 20h45 (heure de Paris). Amine Gouiri (9 buts), Igor Paixão (4) et Sepe Elye Wahi (9) peuvent faire basculer la soirée. Qui frappe en premier ?",
     "⏰ Troyes-Lyon en Ligue 1 : coup d’envoi dans 1 heure, à 15h (heure de Paris). Antoine Mille (3 buts, 1 passe décisive) et Ernest Nuamah (4 buts, 1 passe décisive) sont attendus. Qui gagne ?",
     "🚨 Troyes × Lyon dans 1 heure (Ligue 1) !",
@@ -4079,6 +4078,7 @@
     "⏱️ Man United 3-1 Coventry City ! Man United garde le dernier mot, Coventry City repart avec une leçon de réalisme. Le joueur du match, selon toi ?",
     "⏱️ Man United 3-1 Coventry City ! Ton joueur du match ? 👇",
     "⏱️ Man United 3-1 Coventry City : Man United repart avec la victoire, Coventry City avec le goût du « presque ». Qui t’a le plus convaincu ?",
-    "⏱️ Frosinone 4-4 Inter : un nul qui a des airs de match sans frein. À qui revient le titre de joueur du match ?"
+    "⏱️ Frosinone 4-4 Inter : un nul qui a des airs de match sans frein. À qui revient le titre de joueur du match ?",
+    "⏱️ Frosinone 4-4 Inter ! Ton joueur du match ? 👇"
   ]
 }
