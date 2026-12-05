@@ -3689,12 +3689,12 @@
       "match_id": 559606,
       "label": "LILLE-AUXERRE",
       "kickoff": "2026-12-05T16:15:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr559606-20261205.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-05T18:22:27Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r560673": {
@@ -3708,7 +3708,8 @@
       "due": null,
       "created": "2026-12-05T18:42:25Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f560673": {
       "kind": "xr",
@@ -3720,7 +3721,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T18:42:25Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4033,11 +4034,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1392,
-  "llm_posts": 338,
+  "llm_calls": 1398,
+  "llm_posts": 340,
   "x_texts": [
-    "🚨 Tottenham × Arsenal : rendez-vous demain à 17h30 !",
-    "🔥 OM × Nice demain à 20h45 !",
     "🔥 Troyes-Lyon, demain à 15h (heure de Paris) en Ligue 1 : Antoine Mille (3 buts) et Ernest Nuamah (4 buts) sont attendus. Lyon vient pour jouer, Troyes pour brouiller les plans : qui repart avec les points ?",
     "🔥 Schalke × Dortmund demain à 15h30 !",
     "🔥 Athletic-Real Madrid, demain à 16h15 (heure de Paris) en Liga : le choc approche, chaque duel peut peser. Mbappé (14 buts), Berenguer (5) et Nico Williams (3) sont à surveiller. Qui prend les commandes ?",
@@ -4065,6 +4064,8 @@
     "⏰ Coup d'envoi dans 1 heure : OM × Nice !",
     "⏰ Dans 1 heure, OM-Nice démarre à 20h45 en Ligue 1. Amine Gouiri (9 buts, 4 passes décisives) et Sepe Elye Wahi (9 buts, 2 passes) seront à surveiller. Les gardiens peuvent finir leur café… Ton buteur ?",
     "⏱️ Lille 1-1 Auxerre ! Ton joueur du match ? 👇",
-    "⏱️ Lille et Auxerre se quittent sur un 1-1 en Ligue 1. Les filets ont partagé la soirée, les points aussi. Qui a marqué le match à tes yeux ?"
+    "⏱️ Lille et Auxerre se quittent sur un 1-1 en Ligue 1. Les filets ont partagé la soirée, les points aussi. Qui a marqué le match à tes yeux ?",
+    "⏱️ Lille 1-1 Auxerre : les deux équipes se partagent les points, personne ne repart avec le dernier mot. Quel moment t’a marqué ?",
+    "⏱️ Man United 3-1 Coventry City ! Man United garde le dernier mot, Coventry City repart avec une leçon de réalisme. Le joueur du match, selon toi ?"
   ]
 }
