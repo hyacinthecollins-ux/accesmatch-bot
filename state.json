@@ -3491,12 +3491,12 @@
       "match_id": 559603,
       "label": "TROYES-LYON",
       "kickoff": "2026-12-06T14:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x559603-20261206.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "a565876": {
@@ -3504,12 +3504,12 @@
       "match_id": 565876,
       "label": "SCHALKE-DORTMUND",
       "kickoff": "2026-12-06T14:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x565876-20261206.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p564775": {
@@ -3531,12 +3531,12 @@
       "match_id": 564775,
       "label": "ATHLETIC-REAL MADRID",
       "kickoff": "2026-12-06T15:15:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x564775-20261206.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560672": {
@@ -3558,12 +3558,12 @@
       "match_id": 560672,
       "label": "TOTTENHAM-ARSENAL",
       "kickoff": "2026-12-06T16:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560672-20261206.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p559607": {
@@ -3585,12 +3585,12 @@
       "match_id": 559607,
       "label": "OM-NICE",
       "kickoff": "2026-12-06T19:45:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x559607-20261206.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-05T00:02:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3903,14 +3903,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1302,
-  "llm_posts": 322,
+  "llm_calls": 1319,
+  "llm_posts": 325,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Leverkusen × M'gladbach !",
-    "⏰ Coup d'envoi dans 1 heure : Leverkusen × M'gladbach !",
-    "⏰ À 16h, Man United reçoit Coventry City en Premier League. Bruno Fernandes (4 buts, 2 passes décisives), Bryan Mbeumo (4 buts, 1 passe) et Jack Rudoni (3 buts, 3 passes) à surveiller. Qui gagne ?",
-    "⏰ À une heure du coup d’envoi, Man United accueille Coventry City en Premier League, à 16h. Bruno Fernandes (4 buts, 2 passes) et Jack Rudoni (3 buts, 3 passes) sont à surveiller. Qui l’emporte ?",
-    "🔥 C'est bientôt : Man United × Coventry City dans 1 heure !",
     "⏰ Gros rendez-vous de Ligue 1 : Lille reçoit Auxerre dans 1 heure, à 17h15. Olivier Giroud (3 buts, 2 passes décisives) et Cameron Archer (6 buts) sont à suivre. Qui l’emporte ?",
     "⏰ Lille-Auxerre, affiche de Ligue 1, c’est dans 1 heure : coup d’envoi à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) peuvent animer la soirée. Votre buteur ?",
     "⏰ Lille-Auxerre, un gros morceau de Ligue 1 : coup d’envoi dans 1 heure, à 17h15. Giroud (3 buts, 2 passes décisives) et Archer (6 buts) sont attendus, Ethan Mbappé à surveiller. Qui gagne ?",
@@ -3935,6 +3930,11 @@
     "🔥 Schalke × Dortmund demain à 15h30 !",
     "🔥 Athletic × Real Madrid demain à 16h15 !",
     "🚨 Tottenham × Arsenal : rendez-vous demain à 17h30 !",
-    "🔥 OM × Nice demain à 20h45 !"
+    "🔥 OM × Nice demain à 20h45 !",
+    "🔥 Troyes-Lyon, demain à 15h (heure de Paris) en Ligue 1 : Antoine Mille (3 buts) et Ernest Nuamah (4 buts) sont attendus. Lyon vient pour jouer, Troyes pour brouiller les plans : qui repart avec les points ?",
+    "🔥 Schalke × Dortmund demain à 15h30 !",
+    "🔥 Athletic-Real Madrid, demain à 16h15 (heure de Paris) en Liga : le choc approche, chaque duel peut peser. Mbappé (14 buts), Berenguer (5) et Nico Williams (3) sont à surveiller. Qui prend les commandes ?",
+    "🚨 Tottenham × Arsenal : rendez-vous demain à 17h30 !",
+    "🔥 La Ligue 1 s’offre une affiche de gala : OM-Nice, demain à 20h45 (heure de Paris). Amine Gouiri (9 buts), Igor Paixão (4) et Sepe Elye Wahi (9) peuvent faire basculer la soirée. Qui frappe en premier ?"
   ]
 }
