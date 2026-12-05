@@ -3616,7 +3616,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-05T11:32:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3929,10 +3929,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1327,
-  "llm_posts": 326,
+  "llm_calls": 1329,
+  "llm_posts": 327,
   "x_texts": [
-    "⏰ Frosinone reçoit l’Inter en Serie A : le coup d’envoi est dans 1 heure, à 18h. Antonio Raimondo (8 buts) et Marcus Thuram-Ulien (8 buts, 3 passes décisives) sont attendus. Qui gagne ?",
     "🚨 Frosinone × Inter dans 1 heure (Serie A) !",
     "⏰ Frosinone-Inter, le grand rendez-vous de Serie A approche : coup d’envoi dans 1 heure, à 18h. Raimondo (8 buts) et Thuram-Ulien (8 buts, 3 passes décisives) sont à surveiller. Qui fait la différence ?",
     "⏱️ Bayern s’impose 1-0 face à SC Paderborn. Une soirée maîtrisée, le Bayern repart avec le gros morceau. Qui mérite le titre d’homme du match ?",
@@ -3961,6 +3960,7 @@
     "🔥 La Ligue 1 s’offre une affiche de gala : OM-Nice, demain à 20h45 (heure de Paris). Amine Gouiri (9 buts), Igor Paixão (4) et Sepe Elye Wahi (9) peuvent faire basculer la soirée. Qui frappe en premier ?",
     "⏰ Troyes-Lyon en Ligue 1 : coup d’envoi dans 1 heure, à 15h (heure de Paris). Antoine Mille (3 buts, 1 passe décisive) et Ernest Nuamah (4 buts, 1 passe décisive) sont attendus. Qui gagne ?",
     "🚨 Troyes × Lyon dans 1 heure (Ligue 1) !",
-    "🚨 Troyes × Lyon dans 1 heure (Ligue 1) !"
+    "🚨 Troyes × Lyon dans 1 heure (Ligue 1) !",
+    "⏰ Schalke-Dortmund, grand rendez-vous de Bundesliga : coup d’envoi dans 1 heure, à 15h30 (heure de Paris). Adil Aouchiche (2 buts) et Felix Kalu Nmecha (6) sont à surveiller. Qui gagne ?"
   ]
 }
