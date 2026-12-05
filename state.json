@@ -3750,6 +3750,19 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
+    },
+    "r564773": {
+      "kind": "result",
+      "match_id": 564773,
+      "label": "BARÇA-CELTA",
+      "kickoff": "2026-12-05T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r564773-20261205.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-05T22:12:32Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
