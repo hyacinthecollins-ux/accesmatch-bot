@@ -3790,6 +3790,32 @@
       "created": "2026-12-06T16:42:28Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r564775": {
+      "kind": "result",
+      "match_id": 564775,
+      "label": "ATHLETIC-REAL MADRID",
+      "kickoff": "2026-12-06T15:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r564775-20261206.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-06T17:22:46Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f564775": {
+      "kind": "xr",
+      "match_id": 564775,
+      "label": "ATHLETIC-REAL MADRID",
+      "kickoff": "2026-12-06T15:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr564775-20261206.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-06T17:22:46Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
