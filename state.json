@@ -3842,7 +3842,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-06T18:32:31Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4155,10 +4155,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1440,
-  "llm_posts": 352,
+  "llm_calls": 1442,
+  "llm_posts": 353,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Tottenham × Arsenal !",
     "⏰ Coup d'envoi dans 1 heure : Tottenham × Arsenal !",
     "⏱️ Chelsea s’impose 3-0 face à Liverpool. Une soirée où Chelsea a gardé les commandes jusqu’au bout. Vous retenez quoi de ce match ?",
     "⏱️ Chelsea et Liverpool se quittent sur un match nul. Les points sont partagés, les débats aussi : qui t’a le plus convaincu ?",
@@ -4187,6 +4186,7 @@
     "⏱️ Athletic 1-1 Real Madrid. Personne ne lâche, personne ne passe devant : les deux équipes se neutralisent jusqu’au bout. Ton joueur du match ?",
     "⏱️ Athletic 1-1 Real Madrid. Les deux équipes se quittent dos à dos : aucun camp n’a trouvé la faille décisive. Ton joueur du match ?",
     "⏱️ Athletic 1-1 Real Madrid. Personne ne plie, personne ne s’échappe : chacun repart avec un point. Qui a le plus pesé dans ce match ?",
-    "⏱️ Tottenham 1-1 Arsenal ! Un derby londonien qui se partage les points, sans céder un pouce de terrain. Qui a été le joueur du match ?"
+    "⏱️ Tottenham 1-1 Arsenal ! Un derby londonien qui se partage les points, sans céder un pouce de terrain. Qui a été le joueur du match ?",
+    "⏱️ Tottenham 1-1 Arsenal. Le choc londonien se termine sur un partage des points : personne ne prend le dessus dans ce grand rendez-vous. Qui t’a le plus convaincu ?"
   ]
 }
