@@ -3770,12 +3770,12 @@
       "match_id": 559603,
       "label": "TROYES-LYON",
       "kickoff": "2026-12-06T14:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr559603-20261206.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-06T16:02:40Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4088,10 +4088,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1419,
-  "llm_posts": 345,
+  "llm_calls": 1422,
+  "llm_posts": 346,
   "x_texts": [
-    "🚨 Troyes × Lyon dans 1 heure (Ligue 1) !",
     "⏰ Schalke-Dortmund, grand rendez-vous de Bundesliga : coup d’envoi dans 1 heure, à 15h30 (heure de Paris). Adil Aouchiche (2 buts) et Felix Kalu Nmecha (6) sont à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Schalke × Dortmund dans 1 heure !",
     "🔥 C'est bientôt : Schalke × Dortmund dans 1 heure !",
@@ -4120,6 +4119,7 @@
     "⏱️ Frosinone 4-4 Inter ! Ton joueur du match ? 👇",
     "⏱️ Frosinone et Inter se quittent sur un match nul, les points sont partagés. Quel joueur t’a le plus marqué ?",
     "⏱️ Troyes 1-2 Lyon : Lyon repart avec la victoire, Troyes reste à un but du partage. Les Lyonnais gardent le dernier mot ; qui mérite le plus de crédit ?",
-    "⏱️ Troyes et Lyon se neutralisent : le nul est confirmé, mais le score exact et les buteurs ne sont pas précisés. Qui a tiré son épingle du jeu ?"
+    "⏱️ Troyes et Lyon se neutralisent : le nul est confirmé, mais le score exact et les buteurs ne sont pas précisés. Qui a tiré son épingle du jeu ?",
+    "⏱️ Troyes 1-2 Lyon : Lyon s’impose, sans buteur précisé dans les faits. Troyes voit la victoire lui filer entre les doigts : qui t’a convaincu ?"
   ]
 }
