@@ -3764,6 +3764,19 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
+    },
+    "f559603": {
+      "kind": "xr",
+      "match_id": 559603,
+      "label": "TROYES-LYON",
+      "kickoff": "2026-12-06T14:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr559603-20261206.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-06T16:02:40Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
