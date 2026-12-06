@@ -3777,6 +3777,19 @@
       "created": "2026-12-06T16:02:40Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "f565876": {
+      "kind": "xr",
+      "match_id": 565876,
+      "label": "SCHALKE-DORTMUND",
+      "kickoff": "2026-12-06T14:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr565876-20261206.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-06T16:42:28Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
