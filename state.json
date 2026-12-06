@@ -3788,7 +3788,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-06T16:42:28Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4101,10 +4101,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1422,
-  "llm_posts": 346,
+  "llm_calls": 1425,
+  "llm_posts": 347,
   "x_texts": [
-    "⏰ Schalke-Dortmund, grand rendez-vous de Bundesliga : coup d’envoi dans 1 heure, à 15h30 (heure de Paris). Adil Aouchiche (2 buts) et Felix Kalu Nmecha (6) sont à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Schalke × Dortmund dans 1 heure !",
     "🔥 C'est bientôt : Schalke × Dortmund dans 1 heure !",
     "⏰ Athletic-Real Madrid dans 1 heure, coup d’envoi à 16h15 en Liga ! Nico Williams (3 buts, 2 passes décisives) et Kylian Mbappé (14 buts, 3 passes) seront attendus. Qui fait la différence ?",
@@ -4133,6 +4132,7 @@
     "⏱️ Frosinone et Inter se quittent sur un match nul, les points sont partagés. Quel joueur t’a le plus marqué ?",
     "⏱️ Troyes 1-2 Lyon : Lyon repart avec la victoire, Troyes reste à un but du partage. Les Lyonnais gardent le dernier mot ; qui mérite le plus de crédit ?",
     "⏱️ Troyes et Lyon se neutralisent : le nul est confirmé, mais le score exact et les buteurs ne sont pas précisés. Qui a tiré son épingle du jeu ?",
-    "⏱️ Troyes 1-2 Lyon : Lyon s’impose, sans buteur précisé dans les faits. Troyes voit la victoire lui filer entre les doigts : qui t’a convaincu ?"
+    "⏱️ Troyes 1-2 Lyon : Lyon s’impose, sans buteur précisé dans les faits. Troyes voit la victoire lui filer entre les doigts : qui t’a convaincu ?",
+    "⏱️ Schalke 0-1 Dortmund : Dortmund s’impose. Aucun buteur n’est précisé dans les faits, mais ce petit écart suffit au bonheur des supporters. Qui mérite les applaudissements ?"
   ]
 }
