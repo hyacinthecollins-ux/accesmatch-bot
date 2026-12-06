@@ -3837,12 +3837,12 @@
       "match_id": 560672,
       "label": "TOTTENHAM-ARSENAL",
       "kickoff": "2026-12-06T16:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560672-20261206.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-06T18:32:31Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4155,10 +4155,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1442,
-  "llm_posts": 353,
+  "llm_calls": 1445,
+  "llm_posts": 354,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Tottenham × Arsenal !",
     "⏱️ Chelsea s’impose 3-0 face à Liverpool. Une soirée où Chelsea a gardé les commandes jusqu’au bout. Vous retenez quoi de ce match ?",
     "⏱️ Chelsea et Liverpool se quittent sur un match nul. Les points sont partagés, les débats aussi : qui t’a le plus convaincu ?",
     "⏱️ Chelsea bat Liverpool 3-0. Le tableau est propre, la soirée aussi : quel joueur t’a le plus plu ?",
@@ -4187,6 +4186,7 @@
     "⏱️ Athletic 1-1 Real Madrid. Les deux équipes se quittent dos à dos : aucun camp n’a trouvé la faille décisive. Ton joueur du match ?",
     "⏱️ Athletic 1-1 Real Madrid. Personne ne plie, personne ne s’échappe : chacun repart avec un point. Qui a le plus pesé dans ce match ?",
     "⏱️ Tottenham 1-1 Arsenal ! Un derby londonien qui se partage les points, sans céder un pouce de terrain. Qui a été le joueur du match ?",
-    "⏱️ Tottenham 1-1 Arsenal. Le choc londonien se termine sur un partage des points : personne ne prend le dessus dans ce grand rendez-vous. Qui t’a le plus convaincu ?"
+    "⏱️ Tottenham 1-1 Arsenal. Le choc londonien se termine sur un partage des points : personne ne prend le dessus dans ce grand rendez-vous. Qui t’a le plus convaincu ?",
+    "⏱️ Tottenham 1-1 Arsenal. Le derby londonien se conclut sans départager les deux équipes : un grand rendez-vous, mais personne ne prend les commandes. Quel joueur t’a marqué ?"
   ]
 }
