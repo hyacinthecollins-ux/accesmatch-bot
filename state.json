@@ -3844,6 +3844,32 @@
       "created": "2026-12-06T18:32:31Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r559607": {
+      "kind": "result",
+      "match_id": 559607,
+      "label": "OM-NICE",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r559607-20261206.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-06T21:52:28Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f559607": {
+      "kind": "xr",
+      "match_id": 559607,
+      "label": "OM-NICE",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr559607-20261206.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-06T21:52:28Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
