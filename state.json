@@ -3869,7 +3869,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-06T21:52:28Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4182,10 +4182,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1449,
-  "llm_posts": 355,
+  "llm_calls": 1451,
+  "llm_posts": 356,
   "x_texts": [
-    "⏱️ Chelsea et Liverpool se quittent sur un match nul. Les points sont partagés, les débats aussi : qui t’a le plus convaincu ?",
     "⏱️ Chelsea bat Liverpool 3-0. Le tableau est propre, la soirée aussi : quel joueur t’a le plus plu ?",
     "⏱️ Leverkusen s’impose 3-1 face à M'gladbach en Bundesliga. Une affiche de gala, et Leverkusen repart avec la lumière. À qui revient le premier rôle ?",
     "⏱️ Leverkusen s’impose 3-1 face à M'gladbach. Une affiche de gala bouclée avec maîtrise : quelle prestation mérite les applaudissements ?",
@@ -4214,6 +4213,7 @@
     "⏱️ Tottenham 1-1 Arsenal ! Un derby londonien qui se partage les points, sans céder un pouce de terrain. Qui a été le joueur du match ?",
     "⏱️ Tottenham 1-1 Arsenal. Le choc londonien se termine sur un partage des points : personne ne prend le dessus dans ce grand rendez-vous. Qui t’a le plus convaincu ?",
     "⏱️ Tottenham 1-1 Arsenal. Le derby londonien se conclut sans départager les deux équipes : un grand rendez-vous, mais personne ne prend les commandes. Quel joueur t’a marqué ?",
-    "⏱️ OM 1-0 Nice ! L’OM s’offre Nice dans un duel de haut niveau : le genre de soirée où un seul but change tout. Quel joueur t’a le plus impressionné ?"
+    "⏱️ OM 1-0 Nice ! L’OM s’offre Nice dans un duel de haut niveau : le genre de soirée où un seul but change tout. Quel joueur t’a le plus impressionné ?",
+    "⏱️ OM 1-0 Nice. L’OM fait tomber Nice dans un choc au verdict minimal : soirée de gala, précision maximale. Qui mérite le titre de joueur du match ?"
   ]
 }
