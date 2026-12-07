@@ -3755,7 +3755,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h575416": {
@@ -3768,7 +3768,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h575419": {
@@ -3781,7 +3781,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h575415": {
@@ -3794,7 +3794,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h575417": {
@@ -4128,13 +4128,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1509,
-  "llm_posts": 368,
+  "llm_calls": 1521,
+  "llm_posts": 369,
   "x_texts": [
-    "⏱️ Schalke et Dortmund se quittent sur un nul. Sans score ni buteur précisés, difficile de désigner le héros : le partage des points te paraît mérité ?",
-    "⏱️ Schalke None-None Dortmund ! Ton joueur du match ? 👇",
-    "⏱️ Athletic 1-1 Real Madrid. Personne ne lâche, personne ne passe devant : les deux équipes se neutralisent jusqu’au bout. Ton joueur du match ?",
-    "⏱️ Athletic 1-1 Real Madrid. Les deux équipes se quittent dos à dos : aucun camp n’a trouvé la faille décisive. Ton joueur du match ?",
     "⏱️ Athletic 1-1 Real Madrid. Personne ne plie, personne ne s’échappe : chacun repart avec un point. Qui a le plus pesé dans ce match ?",
     "⏱️ Tottenham 1-1 Arsenal ! Un derby londonien qui se partage les points, sans céder un pouce de terrain. Qui a été le joueur du match ?",
     "⏱️ Tottenham 1-1 Arsenal. Le choc londonien se termine sur un partage des points : personne ne prend le dessus dans ce grand rendez-vous. Qui t’a le plus convaincu ?",
@@ -4160,6 +4156,10 @@
     "⏰ Napoli reçoit Club Brugge en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Scott McTominay et ses 3 buts face à Nicolo Tresoldi, auteur de 5 buts. Qui gagne ?",
     "⏰ Aston Villa reçoit le PSG en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Nicolas Jackson compte 3 buts, Ousmane Dembélé 4 buts et 3 passes décisives. Qui gagne ?",
     "⏰ Roma-Sporting CP en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Donyell Malen, 5 buts et 2 passes décisives, face à Luis Suárez, 6 buts. Qui gagne ?",
-    "⏰ Barça-Man City, choc de Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Raphinha compte 4 buts, Haaland 5 ; Foden en a inscrit 3 et délivré 1 passe décisive. Qui gagne ?"
+    "⏰ Barça-Man City, choc de Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Raphinha compte 4 buts, Haaland 5 ; Foden en a inscrit 3 et délivré 1 passe décisive. Qui gagne ?",
+    "⏰ Dans une heure, Napoli et Club Brugge entrent en scène en Ligue des champions, à 21h à Paris. Scott McTominay arrive avec 3 buts, Nicolo Tresoldi en compte 5. Qui l’emporte ?",
+    "🚨 Aston Villa × PSG dans 1 heure (Ligue des champions) !",
+    "⏰ Coup d'envoi dans 1 heure : Roma × Sporting CP !",
+    "🚨 Barça × Man City dans 1 heure (Ligue des champions) !"
   ]
 }
