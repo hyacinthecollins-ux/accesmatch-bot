@@ -3896,7 +3896,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a575419": {
@@ -3909,7 +3909,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p575415": {
@@ -3936,7 +3936,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p575416": {
@@ -3963,7 +3963,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a575418": {
@@ -3976,7 +3976,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p575420": {
@@ -4311,14 +4311,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1470,
-  "llm_posts": 362,
+  "llm_calls": 1485,
+  "llm_posts": 363,
   "x_texts": [
-    "⏰ Dans 1 heure, OM-Nice démarre à 20h45 en Ligue 1. Amine Gouiri (9 buts, 4 passes décisives) et Sepe Elye Wahi (9 buts, 2 passes) seront à surveiller. Les gardiens peuvent finir leur café… Ton buteur ?",
-    "⏱️ Lille 1-1 Auxerre ! Ton joueur du match ? 👇",
-    "⏱️ Lille et Auxerre se quittent sur un 1-1 en Ligue 1. Les filets ont partagé la soirée, les points aussi. Qui a marqué le match à tes yeux ?",
-    "⏱️ Lille 1-1 Auxerre : les deux équipes se partagent les points, personne ne repart avec le dernier mot. Quel moment t’a marqué ?",
-    "⏱️ Man United 3-1 Coventry City ! Man United garde le dernier mot, Coventry City repart avec une leçon de réalisme. Le joueur du match, selon toi ?",
     "⏱️ Man United 3-1 Coventry City ! Ton joueur du match ? 👇",
     "⏱️ Man United 3-1 Coventry City : Man United repart avec la victoire, Coventry City avec le goût du « presque ». Qui t’a le plus convaincu ?",
     "⏱️ Frosinone 4-4 Inter : un nul qui a des airs de match sans frein. À qui revient le titre de joueur du match ?",
@@ -4343,6 +4338,11 @@
     "🔥 Roma-Sporting CP, demain à 21h (heure de Paris) en Ligue des champions : Donyell Malen, auteur de 5 buts, et Luis Suárez, à 6, seront à surveiller. Qui fera la différence ?",
     "🔥 Le Barça reçoit Man City demain à 21h (heure de Paris) en Ligue des champions. Raphinha (4 buts cette saison) et Erling Haaland (5) sont à surveiller. Deux très grosses équipes, aucun répit : qui marquera ?",
     "🔥 Aston Villa et le PSG se retrouvent demain à 21h (heure de Paris) en Ligue des champions. Nicolas Jackson (3 buts) et Ousmane Dembélé (4 buts, 3 passes décisives) auront un rôle à jouer. Qui fera trembler les filets ?",
-    "🔥 Napoli reçoit Club Brugge demain à 21h (heure de Paris) en Ligue des champions. Scott McTominay (3 buts) et Nicolo Tresoldi (5) sont à surveiller : les filets vont avoir du travail… qui trouvera la faille ?"
+    "🔥 Napoli reçoit Club Brugge demain à 21h (heure de Paris) en Ligue des champions. Scott McTominay (3 buts) et Nicolo Tresoldi (5) sont à surveiller : les filets vont avoir du travail… qui trouvera la faille ?",
+    "🔥 Le Bayern reçoit Slavia Praha demain à 21h (heure de Paris) en Ligue des champions : Harry Kane (4 buts, 3 passes décisives) et Alphonso Davies (2 buts) face à Danijel Sturm (2 buts). Qui fera trembler le filet ?",
+    "⚽ Ligue des champions : Roma × Sporting CP demain à 21h !",
+    "⚽ Ligue des champions : Barça × Man City demain à 21h !",
+    "🚨 Aston Villa × PSG : rendez-vous demain à 21h !",
+    "🚨 Napoli × Club Brugge : rendez-vous demain à 21h !"
   ]
 }
