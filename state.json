@@ -3750,12 +3750,12 @@
       "match_id": 575418,
       "label": "NAPOLI-CLUB BRUGGE",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575418-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h575416": {
@@ -3763,12 +3763,12 @@
       "match_id": 575416,
       "label": "ASTON VILLA-PSG",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575416-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h575419": {
@@ -3776,12 +3776,12 @@
       "match_id": 575419,
       "label": "ROMA-SPORTING CP",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575419-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h575415": {
@@ -3789,12 +3789,12 @@
       "match_id": 575415,
       "label": "BARÇA-MAN CITY",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575415-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h575417": {
@@ -4128,13 +4128,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1521,
-  "llm_posts": 369,
+  "llm_calls": 1532,
+  "llm_posts": 370,
   "x_texts": [
-    "⏱️ Athletic 1-1 Real Madrid. Personne ne plie, personne ne s’échappe : chacun repart avec un point. Qui a le plus pesé dans ce match ?",
-    "⏱️ Tottenham 1-1 Arsenal ! Un derby londonien qui se partage les points, sans céder un pouce de terrain. Qui a été le joueur du match ?",
-    "⏱️ Tottenham 1-1 Arsenal. Le choc londonien se termine sur un partage des points : personne ne prend le dessus dans ce grand rendez-vous. Qui t’a le plus convaincu ?",
-    "⏱️ Tottenham 1-1 Arsenal. Le derby londonien se conclut sans départager les deux équipes : un grand rendez-vous, mais personne ne prend les commandes. Quel joueur t’a marqué ?",
     "⏱️ OM 1-0 Nice ! L’OM s’offre Nice dans un duel de haut niveau : le genre de soirée où un seul but change tout. Quel joueur t’a le plus impressionné ?",
     "⏱️ OM 1-0 Nice. L’OM fait tomber Nice dans un choc au verdict minimal : soirée de gala, précision maximale. Qui mérite le titre de joueur du match ?",
     "⏱️ OM et Nice se quittent sur un match nul en Ligue 1. Un gros rendez-vous sans vainqueur : quel joueur retiens-tu de cette soirée ?",
@@ -4160,6 +4156,10 @@
     "⏰ Dans une heure, Napoli et Club Brugge entrent en scène en Ligue des champions, à 21h à Paris. Scott McTominay arrive avec 3 buts, Nicolo Tresoldi en compte 5. Qui l’emporte ?",
     "🚨 Aston Villa × PSG dans 1 heure (Ligue des champions) !",
     "⏰ Coup d'envoi dans 1 heure : Roma × Sporting CP !",
-    "🚨 Barça × Man City dans 1 heure (Ligue des champions) !"
+    "🚨 Barça × Man City dans 1 heure (Ligue des champions) !",
+    "🚨 Napoli × Club Brugge dans 1 heure (Ligue des champions) !",
+    "🚨 Aston Villa × PSG dans 1 heure (Ligue des champions) !",
+    "⏰ Coup d'envoi dans 1 heure : Roma × Sporting CP !",
+    "⏰ Barça-Man City, c’est dans 1 heure : coup d’envoi à 21h en Ligue des champions. Raphinha (4 buts) et Haaland (5) seront à surveiller. Qui fait la différence ?"
   ]
 }
