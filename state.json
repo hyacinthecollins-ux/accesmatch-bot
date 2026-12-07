@@ -3883,7 +3883,8 @@
       "due": null,
       "created": "2026-12-07T00:02:30Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a575417": {
       "kind": "x24",
@@ -3895,7 +3896,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a575419": {
@@ -3908,7 +3909,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p575415": {
@@ -3922,7 +3923,8 @@
       "due": null,
       "created": "2026-12-07T00:02:30Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a575415": {
       "kind": "x24",
@@ -3934,7 +3936,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p575416": {
@@ -3948,7 +3950,8 @@
       "due": null,
       "created": "2026-12-07T00:02:30Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a575416": {
       "kind": "x24",
@@ -3960,7 +3963,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a575418": {
@@ -3973,7 +3976,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p575420": {
@@ -3987,7 +3990,8 @@
       "due": null,
       "created": "2026-12-07T00:02:30Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     }
   },
   "squads": {
@@ -4073,7 +4077,7 @@
       "stars": []
     },
     "58": {
-      "t": "2026-11-02T00:00:52Z",
+      "t": "2026-12-07T00:02:39Z",
       "stars": []
     },
     "94": {
@@ -4093,7 +4097,7 @@
       "stars": []
     },
     "100": {
-      "t": "2026-11-24T00:00:58Z",
+      "t": "2026-12-07T00:02:39Z",
       "stars": [
         "Anass Salah-Eddine"
       ]
@@ -4111,7 +4115,7 @@
       "stars": []
     },
     "930": {
-      "t": "2026-11-03T00:01:11Z",
+      "t": "2026-12-07T00:02:39Z",
       "stars": []
     },
     "341": {
@@ -4139,7 +4143,7 @@
       "stars": []
     },
     "113": {
-      "t": "2026-11-23T00:00:40Z",
+      "t": "2026-12-07T00:02:39Z",
       "stars": []
     },
     "110": {
@@ -4297,16 +4301,19 @@
     "77": {
       "t": "2026-12-05T00:02:39Z",
       "stars": []
+    },
+    "498": {
+      "t": "2026-12-07T00:02:39Z",
+      "stars": []
+    },
+    "851": {
+      "t": "2026-12-07T00:02:39Z",
+      "stars": []
     }
   },
-  "llm_calls": 1455,
-  "llm_posts": 357,
+  "llm_calls": 1470,
+  "llm_posts": 362,
   "x_texts": [
-    "⏱️ Leverkusen s’impose 3-1 face à M'gladbach en Bundesliga. Une affiche de gala, et Leverkusen repart avec la lumière. À qui revient le premier rôle ?",
-    "⏱️ Leverkusen s’impose 3-1 face à M'gladbach. Une affiche de gala bouclée avec maîtrise : quelle prestation mérite les applaudissements ?",
-    "⏱️ Leverkusen 3-1 M'gladbach ! Ton joueur du match ? 👇",
-    "⏰ OM-Nice, coup d’envoi dans 1 heure à 20h45 en Ligue 1. Amine Gouiri (9 buts, 4 passes décisives) et Sepe Elye Wahi (9 buts, 2 passes) sont à surveiller. Qui gagne ? Les filets sont prévenus.",
-    "⏰ Coup d'envoi dans 1 heure : OM × Nice !",
     "⏰ Dans 1 heure, OM-Nice démarre à 20h45 en Ligue 1. Amine Gouiri (9 buts, 4 passes décisives) et Sepe Elye Wahi (9 buts, 2 passes) seront à surveiller. Les gardiens peuvent finir leur café… Ton buteur ?",
     "⏱️ Lille 1-1 Auxerre ! Ton joueur du match ? 👇",
     "⏱️ Lille et Auxerre se quittent sur un 1-1 en Ligue 1. Les filets ont partagé la soirée, les points aussi. Qui a marqué le match à tes yeux ?",
@@ -4331,6 +4338,11 @@
     "⏱️ Tottenham 1-1 Arsenal. Le derby londonien se conclut sans départager les deux équipes : un grand rendez-vous, mais personne ne prend les commandes. Quel joueur t’a marqué ?",
     "⏱️ OM 1-0 Nice ! L’OM s’offre Nice dans un duel de haut niveau : le genre de soirée où un seul but change tout. Quel joueur t’a le plus impressionné ?",
     "⏱️ OM 1-0 Nice. L’OM fait tomber Nice dans un choc au verdict minimal : soirée de gala, précision maximale. Qui mérite le titre de joueur du match ?",
-    "⏱️ OM et Nice se quittent sur un match nul en Ligue 1. Un gros rendez-vous sans vainqueur : quel joueur retiens-tu de cette soirée ?"
+    "⏱️ OM et Nice se quittent sur un match nul en Ligue 1. Un gros rendez-vous sans vainqueur : quel joueur retiens-tu de cette soirée ?",
+    "🔥 Le Bayern reçoit Slavia Praha demain à 21h en Ligue des champions : une affiche de gala, avec Harry Kane attendu après ses 4 buts et 3 passes décisives, et Alphonso Davies à surveiller (2 buts). Qui fera la différence ?",
+    "🔥 Roma-Sporting CP, demain à 21h (heure de Paris) en Ligue des champions : Donyell Malen, auteur de 5 buts, et Luis Suárez, à 6, seront à surveiller. Qui fera la différence ?",
+    "🔥 Le Barça reçoit Man City demain à 21h (heure de Paris) en Ligue des champions. Raphinha (4 buts cette saison) et Erling Haaland (5) sont à surveiller. Deux très grosses équipes, aucun répit : qui marquera ?",
+    "🔥 Aston Villa et le PSG se retrouvent demain à 21h (heure de Paris) en Ligue des champions. Nicolas Jackson (3 buts) et Ousmane Dembélé (4 buts, 3 passes décisives) auront un rôle à jouer. Qui fera trembler les filets ?",
+    "🔥 Napoli reçoit Club Brugge demain à 21h (heure de Paris) en Ligue des champions. Scott McTominay (3 buts) et Nicolo Tresoldi (5) sont à surveiller : les filets vont avoir du travail… qui trouvera la faille ?"
   ]
 }
