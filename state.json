@@ -1,21 +1,5 @@
 {
   "items": {
-    "a560632": {
-      "kind": "x24",
-      "match_id": 560632,
-      "label": "LEEDS UNITED-TOTTENHAM",
-      "kickoff": "2026-11-07T12:30:00Z",
-      "status": "scheduled",
-      "poster": "posters/x560632-20261107.jpg",
-      "post_id": "6aed18d47b7e47e8f4f72564",
-      "due": "2026-11-06T12:30:00Z",
-      "created": "2026-11-06T00:00:49Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "🔥 Demain à 13h30 (heure de Paris), Leeds United reçoit Tottenham en Premier League. Dominic Calvert-Lewin (3 buts, 1 passe décisive) et Jan Paul van Hecke (2 buts) à surveiller. Qui prend les points ?\n\n#LeedsUnited #THFC #PremierLeague #CalvertLewin",
-      "text_src": "IA",
-      "reply": null
-    },
     "p565851": {
       "kind": "preview",
       "match_id": 565851,
@@ -149,22 +133,6 @@
       "text": "🔥 Paris ne veut rien laisser respirer : demain à 21h05 (heure de Paris), le PSG reçoit Troyes en Ligue 1. Ferrán Torres (4 buts, 1 passe décisive) et Marquinhos (3 buts) à surveiller. Qui fera la différence ?\n\n#PSG #Troyes #Ligue1 #Torres",
       "text_src": "IA",
       "reply": null
-    },
-    "h560632": {
-      "kind": "x1",
-      "match_id": 560632,
-      "label": "LEEDS UNITED-TOTTENHAM",
-      "kickoff": "2026-11-07T12:30:00Z",
-      "status": "scheduled",
-      "poster": "posters/x560632-20261107.jpg",
-      "post_id": "6aed9e4c07f945cca954a872",
-      "due": "2026-11-07T11:06:00Z",
-      "created": "2026-11-06T09:30:41Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "🔥 C'est bientôt : Leeds United × Tottenham dans 1h24 !\n\nLes yeux sur Calvert-Lewin, Bogle et Jan Paul van Hecke. Ton score ? 👇\n📲 bio 👆\n\n#LeedsUnited #THFC #PremierLeague #CalvertLewin",
-      "text_src": "secours",
-      "reply": "📺 Le direct, c'est par ici 👉 https://t.me/accesmatch"
     },
     "h565851": {
       "kind": "x1",
@@ -427,22 +395,6 @@
       "text": "⏰ Coup d'envoi dans 1 heure : Genoa × AC Milan !\n\nLes yeux sur Osmajić, Messias et Rabiot. Qui plante en premier ? 👇\n🔗 bio\n\n#Genoa #ACMilan #SerieA #Osmaji",
       "text_src": "secours",
       "reply": "📺 Le direct, c'est par ici 👉 https://t.me/accesmatch"
-    },
-    "f560632": {
-      "kind": "xr",
-      "match_id": 560632,
-      "label": "LEEDS UNITED-TOTTENHAM",
-      "kickoff": "2026-11-07T12:30:00Z",
-      "status": "scheduled",
-      "poster": "posters/xr560632-20261107.jpg",
-      "post_id": "6aef386d229bf05daf5785ab",
-      "due": "2026-11-07T14:43:38Z",
-      "created": "2026-11-07T14:40:33Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "⏱️ Leeds United bat Tottenham 1-0 en Premier League. Le genre de soirée où un but suffit à faire chavirer tout un stade. Ton joueur du match ?\n📲 bio 👆\n\n#LeedsUnited #THFC #PremierLeague",
-      "text_src": "IA",
-      "reply": null
     },
     "f565850": {
       "kind": "xr",
