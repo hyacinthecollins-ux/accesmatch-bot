@@ -3891,12 +3891,12 @@
       "match_id": 575417,
       "label": "BAYERN-SLAVIA PRAHA",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575417-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "a575419": {
@@ -3904,12 +3904,12 @@
       "match_id": 575419,
       "label": "ROMA-SPORTING CP",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575419-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p575415": {
@@ -3931,12 +3931,12 @@
       "match_id": 575415,
       "label": "BARÇA-MAN CITY",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575415-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p575416": {
@@ -3958,12 +3958,12 @@
       "match_id": 575416,
       "label": "ASTON VILLA-PSG",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575416-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "a575418": {
@@ -3971,12 +3971,12 @@
       "match_id": 575418,
       "label": "NAPOLI-CLUB BRUGGE",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575418-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-07T00:02:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p575420": {
@@ -4311,14 +4311,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1485,
-  "llm_posts": 363,
+  "llm_calls": 1501,
+  "llm_posts": 364,
   "x_texts": [
-    "⏱️ Man United 3-1 Coventry City ! Ton joueur du match ? 👇",
-    "⏱️ Man United 3-1 Coventry City : Man United repart avec la victoire, Coventry City avec le goût du « presque ». Qui t’a le plus convaincu ?",
-    "⏱️ Frosinone 4-4 Inter : un nul qui a des airs de match sans frein. À qui revient le titre de joueur du match ?",
-    "⏱️ Frosinone 4-4 Inter ! Ton joueur du match ? 👇",
-    "⏱️ Frosinone et Inter se quittent sur un match nul, les points sont partagés. Quel joueur t’a le plus marqué ?",
     "⏱️ Troyes 1-2 Lyon : Lyon repart avec la victoire, Troyes reste à un but du partage. Les Lyonnais gardent le dernier mot ; qui mérite le plus de crédit ?",
     "⏱️ Troyes et Lyon se neutralisent : le nul est confirmé, mais le score exact et les buteurs ne sont pas précisés. Qui a tiré son épingle du jeu ?",
     "⏱️ Troyes 1-2 Lyon : Lyon s’impose, sans buteur précisé dans les faits. Troyes voit la victoire lui filer entre les doigts : qui t’a convaincu ?",
@@ -4342,6 +4337,11 @@
     "🔥 Le Bayern reçoit Slavia Praha demain à 21h (heure de Paris) en Ligue des champions : Harry Kane (4 buts, 3 passes décisives) et Alphonso Davies (2 buts) face à Danijel Sturm (2 buts). Qui fera trembler le filet ?",
     "⚽ Ligue des champions : Roma × Sporting CP demain à 21h !",
     "⚽ Ligue des champions : Barça × Man City demain à 21h !",
+    "🚨 Aston Villa × PSG : rendez-vous demain à 21h !",
+    "🚨 Napoli × Club Brugge : rendez-vous demain à 21h !",
+    "🚨 Bayern × Slavia Praha : rendez-vous demain à 21h !",
+    "⚽ Ligue des champions : Roma × Sporting CP demain à 21h !",
+    "🔥 Le Barça reçoit Man City en Ligue des champions demain à 21h, heure de Paris. Raphinha, 4 buts, face à Haaland, 5 : duel de finisseurs. Foden, 3 buts et 1 passe, aussi attendu. Qui fera la différence ?",
     "🚨 Aston Villa × PSG : rendez-vous demain à 21h !",
     "🚨 Napoli × Club Brugge : rendez-vous demain à 21h !"
   ]
