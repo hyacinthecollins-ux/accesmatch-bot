@@ -1,19 +1,5 @@
 {
   "items": {
-    "p564741": {
-      "kind": "preview",
-      "match_id": 564741,
-      "label": "VALENCIA-REAL MADRID",
-      "kickoff": "2026-11-07T20:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p564741-20261107.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-06T00:00:49Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
     "p559635": {
       "kind": "preview",
       "match_id": 559635,
@@ -289,20 +275,6 @@
       "text": "⏰ Dans 1 heure, à 21h, Atlético-Barça lance un choc de gala en Liga. Álex Baena (5 buts), Raphinha (15) et Lamine Yamal (10) sont à surveiller. Qui gagne ?\n🔗 bio\n\n#Atleti #FCBarcelona #LaLiga #Yamal",
       "text_src": "IA",
       "reply": "📺 Le direct, c'est par ici 👉 https://t.me/accesmatch"
-    },
-    "r564741": {
-      "kind": "result",
-      "match_id": 564741,
-      "label": "VALENCIA-REAL MADRID",
-      "kickoff": "2026-11-07T20:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r564741-20261107.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-07T22:10:36Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
     },
     "r559635": {
       "kind": "result",
