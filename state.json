@@ -3779,7 +3779,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4100,10 +4100,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1534,
-  "llm_posts": 371,
+  "llm_calls": 1538,
+  "llm_posts": 372,
   "x_texts": [
-    "⏱️ OM 1-0 Nice. L’OM fait tomber Nice dans un choc au verdict minimal : soirée de gala, précision maximale. Qui mérite le titre de joueur du match ?",
     "⏱️ OM et Nice se quittent sur un match nul en Ligue 1. Un gros rendez-vous sans vainqueur : quel joueur retiens-tu de cette soirée ?",
     "🔥 Le Bayern reçoit Slavia Praha demain à 21h en Ligue des champions : une affiche de gala, avec Harry Kane attendu après ses 4 buts et 3 passes décisives, et Alphonso Davies à surveiller (2 buts). Qui fera la différence ?",
     "🔥 Roma-Sporting CP, demain à 21h (heure de Paris) en Ligue des champions : Donyell Malen, auteur de 5 buts, et Luis Suárez, à 6, seront à surveiller. Qui fera la différence ?",
@@ -4132,6 +4131,7 @@
     "🚨 Aston Villa × PSG dans 1 heure (Ligue des champions) !",
     "⏰ Coup d'envoi dans 1 heure : Roma × Sporting CP !",
     "⏰ Barça-Man City, c’est dans 1 heure : coup d’envoi à 21h en Ligue des champions. Raphinha (4 buts) et Haaland (5) seront à surveiller. Qui fait la différence ?",
-    "⏰ Bayern-Slavia Praha, coup d’envoi dans 1 heure à 21h ! Harry Kane (4 buts, 3 passes décisives) et Danijel Sturm (2 buts) à surveiller. Le Bayern reçoit, mais Slavia Praha n’est pas venu pour admirer le stade : qui gagne ?"
+    "⏰ Bayern-Slavia Praha, coup d’envoi dans 1 heure à 21h ! Harry Kane (4 buts, 3 passes décisives) et Danijel Sturm (2 buts) à surveiller. Le Bayern reçoit, mais Slavia Praha n’est pas venu pour admirer le stade : qui gagne ?",
+    "⏰ Bayern-Slavia Praha, rendez-vous à 21h : coup d’envoi dans 1 heure en Ligue des champions. Harry Kane (4 buts, 3 passes décisives) et Danijel Sturm (2 buts) sont à surveiller. Qui ouvre le score ?"
   ]
 }
