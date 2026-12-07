@@ -1,19 +1,5 @@
 {
   "items": {
-    "p560641": {
-      "kind": "preview",
-      "match_id": 560641,
-      "label": "NOTTINGHAM-MAN CITY",
-      "kickoff": "2026-11-07T17:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p560641-20261107.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-06T00:00:49Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
     "p564741": {
       "kind": "preview",
       "match_id": 564741,
@@ -303,20 +289,6 @@
       "text": "⏰ Dans 1 heure, à 21h, Atlético-Barça lance un choc de gala en Liga. Álex Baena (5 buts), Raphinha (15) et Lamine Yamal (10) sont à surveiller. Qui gagne ?\n🔗 bio\n\n#Atleti #FCBarcelona #LaLiga #Yamal",
       "text_src": "IA",
       "reply": "📺 Le direct, c'est par ici 👉 https://t.me/accesmatch"
-    },
-    "r560641": {
-      "kind": "result",
-      "match_id": 560641,
-      "label": "NOTTINGHAM-MAN CITY",
-      "kickoff": "2026-11-07T17:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r560641-20261107.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-07T19:40:35Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
     },
     "r564741": {
       "kind": "result",
@@ -3807,7 +3779,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4128,10 +4100,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1532,
-  "llm_posts": 370,
+  "llm_calls": 1534,
+  "llm_posts": 371,
   "x_texts": [
-    "⏱️ OM 1-0 Nice ! L’OM s’offre Nice dans un duel de haut niveau : le genre de soirée où un seul but change tout. Quel joueur t’a le plus impressionné ?",
     "⏱️ OM 1-0 Nice. L’OM fait tomber Nice dans un choc au verdict minimal : soirée de gala, précision maximale. Qui mérite le titre de joueur du match ?",
     "⏱️ OM et Nice se quittent sur un match nul en Ligue 1. Un gros rendez-vous sans vainqueur : quel joueur retiens-tu de cette soirée ?",
     "🔥 Le Bayern reçoit Slavia Praha demain à 21h en Ligue des champions : une affiche de gala, avec Harry Kane attendu après ses 4 buts et 3 passes décisives, et Alphonso Davies à surveiller (2 buts). Qui fera la différence ?",
@@ -4160,6 +4131,7 @@
     "🚨 Napoli × Club Brugge dans 1 heure (Ligue des champions) !",
     "🚨 Aston Villa × PSG dans 1 heure (Ligue des champions) !",
     "⏰ Coup d'envoi dans 1 heure : Roma × Sporting CP !",
-    "⏰ Barça-Man City, c’est dans 1 heure : coup d’envoi à 21h en Ligue des champions. Raphinha (4 buts) et Haaland (5) seront à surveiller. Qui fait la différence ?"
+    "⏰ Barça-Man City, c’est dans 1 heure : coup d’envoi à 21h en Ligue des champions. Raphinha (4 buts) et Haaland (5) seront à surveiller. Qui fait la différence ?",
+    "⏰ Bayern-Slavia Praha, coup d’envoi dans 1 heure à 21h ! Harry Kane (4 buts, 3 passes décisives) et Danijel Sturm (2 buts) à surveiller. Le Bayern reçoit, mais Slavia Praha n’est pas venu pour admirer le stade : qui gagne ?"
   ]
 }
