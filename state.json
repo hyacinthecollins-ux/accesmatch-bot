@@ -3755,7 +3755,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h575416": {
@@ -3768,7 +3768,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h575419": {
@@ -3781,7 +3781,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h575415": {
@@ -3794,7 +3794,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-07T17:02:37Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h575417": {
@@ -4128,13 +4128,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1501,
-  "llm_posts": 364,
+  "llm_calls": 1509,
+  "llm_posts": 368,
   "x_texts": [
-    "⏱️ Troyes 1-2 Lyon : Lyon repart avec la victoire, Troyes reste à un but du partage. Les Lyonnais gardent le dernier mot ; qui mérite le plus de crédit ?",
-    "⏱️ Troyes et Lyon se neutralisent : le nul est confirmé, mais le score exact et les buteurs ne sont pas précisés. Qui a tiré son épingle du jeu ?",
-    "⏱️ Troyes 1-2 Lyon : Lyon s’impose, sans buteur précisé dans les faits. Troyes voit la victoire lui filer entre les doigts : qui t’a convaincu ?",
-    "⏱️ Schalke 0-1 Dortmund : Dortmund s’impose. Aucun buteur n’est précisé dans les faits, mais ce petit écart suffit au bonheur des supporters. Qui mérite les applaudissements ?",
     "⏱️ Schalke et Dortmund se quittent sur un nul. Sans score ni buteur précisés, difficile de désigner le héros : le partage des points te paraît mérité ?",
     "⏱️ Schalke None-None Dortmund ! Ton joueur du match ? 👇",
     "⏱️ Athletic 1-1 Real Madrid. Personne ne lâche, personne ne passe devant : les deux équipes se neutralisent jusqu’au bout. Ton joueur du match ?",
@@ -4160,6 +4156,10 @@
     "⚽ Ligue des champions : Roma × Sporting CP demain à 21h !",
     "🔥 Le Barça reçoit Man City en Ligue des champions demain à 21h, heure de Paris. Raphinha, 4 buts, face à Haaland, 5 : duel de finisseurs. Foden, 3 buts et 1 passe, aussi attendu. Qui fera la différence ?",
     "🚨 Aston Villa × PSG : rendez-vous demain à 21h !",
-    "🚨 Napoli × Club Brugge : rendez-vous demain à 21h !"
+    "🚨 Napoli × Club Brugge : rendez-vous demain à 21h !",
+    "⏰ Napoli reçoit Club Brugge en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Scott McTominay et ses 3 buts face à Nicolo Tresoldi, auteur de 5 buts. Qui gagne ?",
+    "⏰ Aston Villa reçoit le PSG en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Nicolas Jackson compte 3 buts, Ousmane Dembélé 4 buts et 3 passes décisives. Qui gagne ?",
+    "⏰ Roma-Sporting CP en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Donyell Malen, 5 buts et 2 passes décisives, face à Luis Suárez, 6 buts. Qui gagne ?",
+    "⏰ Barça-Man City, choc de Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Raphinha compte 4 buts, Haaland 5 ; Foden en a inscrit 3 et délivré 1 passe décisive. Qui gagne ?"
   ]
 }
