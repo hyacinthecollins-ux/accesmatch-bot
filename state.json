@@ -3744,6 +3744,71 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
+    },
+    "h575418": {
+      "kind": "x1",
+      "match_id": 575418,
+      "label": "NAPOLI-CLUB BRUGGE",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x575418-20261208.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-07T17:02:37Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h575416": {
+      "kind": "x1",
+      "match_id": 575416,
+      "label": "ASTON VILLA-PSG",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x575416-20261208.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-07T17:02:37Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h575419": {
+      "kind": "x1",
+      "match_id": 575419,
+      "label": "ROMA-SPORTING CP",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x575419-20261208.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-07T17:02:37Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h575415": {
+      "kind": "x1",
+      "match_id": 575415,
+      "label": "BARÇA-MAN CITY",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x575415-20261208.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-07T17:02:37Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h575417": {
+      "kind": "x1",
+      "match_id": 575417,
+      "label": "BAYERN-SLAVIA PRAHA",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x575417-20261208.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-07T17:02:37Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
