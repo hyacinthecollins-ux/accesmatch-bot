@@ -1,51 +1,5 @@
 {
   "items": {
-    "p559635": {
-      "kind": "preview",
-      "match_id": 559635,
-      "label": "PSG-TROYES",
-      "kickoff": "2026-11-07T20:05:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p559635-20261107.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-06T00:00:49Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a559635": {
-      "kind": "x24",
-      "match_id": 559635,
-      "label": "PSG-TROYES",
-      "kickoff": "2026-11-07T20:05:00Z",
-      "status": "scheduled",
-      "poster": "posters/x559635-20261107.jpg",
-      "post_id": "6aed18f9dbada656bedfef97",
-      "due": "2026-11-06T20:05:00Z",
-      "created": "2026-11-06T00:00:49Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "🔥 Paris ne veut rien laisser respirer : demain à 21h05 (heure de Paris), le PSG reçoit Troyes en Ligue 1. Ferrán Torres (4 buts, 1 passe décisive) et Marquinhos (3 buts) à surveiller. Qui fera la différence ?\n\n#PSG #Troyes #Ligue1 #Torres",
-      "text_src": "IA",
-      "reply": null
-    },
-    "h559635": {
-      "kind": "x1",
-      "match_id": 559635,
-      "label": "PSG-TROYES",
-      "kickoff": "2026-11-07T20:05:00Z",
-      "status": "scheduled",
-      "poster": "posters/x559635-20261107.jpg",
-      "post_id": "6aee0a189214322f689d1122",
-      "due": "2026-11-07T19:05:00Z",
-      "created": "2026-11-06T17:10:34Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "⏰ Plus qu’une heure avant PSG-Troyes, coup d’envoi à 21h05 en Ligue 1 ! Ferrán Torres (4 buts, 1 passe décisive) et Marquinhos (3 buts) pourraient peser ; Ousmane Dembélé est aussi attendu. Votre buteur ?\n📺 en bio 👆\n\n#PSG #Troyes #Ligue1 #Dembélé",
-      "text_src": "IA",
-      "reply": "📺 Où suivre le match 👉 https://t.me/accesmatch"
-    },
     "a558533": {
       "kind": "x24",
       "match_id": 558533,
@@ -275,36 +229,6 @@
       "text": "⏰ Dans 1 heure, à 21h, Atlético-Barça lance un choc de gala en Liga. Álex Baena (5 buts), Raphinha (15) et Lamine Yamal (10) sont à surveiller. Qui gagne ?\n🔗 bio\n\n#Atleti #FCBarcelona #LaLiga #Yamal",
       "text_src": "IA",
       "reply": "📺 Le direct, c'est par ici 👉 https://t.me/accesmatch"
-    },
-    "r559635": {
-      "kind": "result",
-      "match_id": 559635,
-      "label": "PSG-TROYES",
-      "kickoff": "2026-11-07T20:05:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r559635-20261107.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-07T22:10:36Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f559635": {
-      "kind": "xr",
-      "match_id": 559635,
-      "label": "PSG-TROYES",
-      "kickoff": "2026-11-07T20:05:00Z",
-      "status": "scheduled",
-      "poster": "posters/xr559635-20261107.jpg",
-      "post_id": "6aefa1e951492b796e023dd9",
-      "due": "2026-11-07T22:13:41Z",
-      "created": "2026-11-07T22:10:36Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "⏱️ PSG s’impose 1-0 face à Troyes ! Un but suffit, et la tension reste jusqu’au bout. Qui a le plus pesé dans cette victoire ?\n📺 en bio 👆\n\n#PSG #Troyes #Ligue1",
-      "text_src": "IA",
-      "reply": null
     },
     "f558533": {
       "kind": "xr",
