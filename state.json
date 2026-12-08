@@ -3461,12 +3461,12 @@
       "match_id": 575418,
       "label": "NAPOLI-CLUB BRUGGE",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr575418-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T22:00:31Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r575420": {
@@ -3502,12 +3502,12 @@
       "match_id": 575416,
       "label": "ASTON VILLA-PSG",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr575416-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T22:00:31Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "f575419": {
@@ -3515,12 +3515,12 @@
       "match_id": 575419,
       "label": "ROMA-SPORTING CP",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr575419-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T22:00:31Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r575415": {
@@ -3542,12 +3542,12 @@
       "match_id": 575415,
       "label": "BARÇA-MAN CITY",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr575415-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T22:00:31Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r575417": {
@@ -3569,12 +3569,12 @@
       "match_id": 575417,
       "label": "BAYERN-SLAVIA PRAHA",
       "kickoff": "2026-12-08T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr575417-20261208.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T22:00:31Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3899,14 +3899,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1651,
-  "llm_posts": 402,
+  "llm_calls": 1669,
+  "llm_posts": 405,
   "x_texts": [
-    "⚽ Ligue des champions : Dortmund × Inter demain à 21h !",
-    "⚽ Ligue des champions : Liverpool × Porto demain à 21h !",
-    "🔥 Stuttgart reçoit Lille demain à 21h en Ligue des champions : Ermedin Demirovic, déjà 4 buts, et Ayase Ueda, 2 buts, seront attendus. Ethan Mbappé est aussi à surveiller. Qui sortira vainqueur ?",
-    "🔥 PSV accueille Atlético demain à 21h (heure de Paris) en Ligue des champions. Chaque duel peut faire basculer la soirée. Qui l’emporte ?",
-    "🔥 Arsenal reçoit Real Madrid demain à 21h (heure de Paris) en Ligue des champions. Eberechi Eze, 2 buts, face à Kylian Mbappé, 6 buts et 2 passes décisives : le duel est lancé. Qui fera la différence ?",
     "⏰ Dans 1 heure, Dortmund reçoit Inter en Ligue des champions : coup d’envoi à 21h, heure de Paris. Sehrou Guirassy (4 buts) et Jobe Bellingham sont à surveiller, comme Lautaro Martínez (3 buts, 1 passe décisive). Qui gagne ?",
     "⏰ Liverpool reçoit Porto dans 1 heure en Ligue des champions : coup d’envoi à 21h, heure de Paris. Alexis Mac Allister (3 buts), Florian Wirtz et Gabriel Veiga (2 buts, 1 passe décisive) sont à surveiller. Qui gagne ?",
     "⏰ Arsenal reçoit Real Madrid dans 1 heure en Ligue des champions, coup d’envoi à 21h (heure de Paris). Eberechi Eze (2 buts) et Kylian Mbappé (6 buts, 2 passes décisives) sont attendus. Qui gagne ?",
@@ -3931,6 +3926,11 @@
     "⏱️ Aston Villa et PSG se neutralisent en Ligue des champions. Match nul au terme de la rencontre : quel joueur vous a le plus marqué ?",
     "⏱️ Roma et Sporting CP se neutralisent en Ligue des champions. Pas de vainqueur au bout : quel joueur a le plus pesé dans cette rencontre ?",
     "⏱️ Barça et Man City se partagent les points en Ligue des champions. Match nul, sans buteur précisé : quelle équipe vous a le plus convaincu ?",
-    "⏱️ En Ligue des champions, Bayern et Slavia Praha se partagent les points. Une affiche de gala sans vainqueur : qui a marqué la soirée ?"
+    "⏱️ En Ligue des champions, Bayern et Slavia Praha se partagent les points. Une affiche de gala sans vainqueur : qui a marqué la soirée ?",
+    "⏱️ Napoli 2-1 Club Brugge ! Ton joueur du match ? 👇",
+    "⏱️ Aston Villa 1-1 PSG ! Ton joueur du match ? 👇",
+    "⏱️ Roma 0-0 Sporting CP en Ligue des champions. La tension est retombée sans faire trembler les filets. Qui a le mieux tenu son rang ?",
+    "⏱️ Barça 2-1 Man City ! Barça frappe fort et s’offre la victoire. Qui a fait basculer le match ?",
+    "⏱️ Bayern 3-5 Slavia Praha : le Slavia Praha repart avec la victoire au terme d’un score qui fait tourner les têtes. Qui a marqué cette soirée ?"
   ]
 }
