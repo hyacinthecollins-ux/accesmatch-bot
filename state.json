@@ -3683,12 +3683,12 @@
       "match_id": 575286,
       "label": "DORTMUND-INTER",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575286-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T00:02:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p575295": {
@@ -3710,12 +3710,12 @@
       "match_id": 575295,
       "label": "LIVERPOOL-PORTO",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575295-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T00:02:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "a575322": {
@@ -3723,12 +3723,12 @@
       "match_id": 575322,
       "label": "STUTTGART-LILLE",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575322-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T00:02:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "a575290": {
@@ -3736,12 +3736,12 @@
       "match_id": 575290,
       "label": "PSV-ATLÉTICO",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575290-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T00:02:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p575280": {
@@ -3763,12 +3763,12 @@
       "match_id": 575280,
       "label": "ARSENAL-REAL MADRID",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575280-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T00:02:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4093,14 +4093,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1568,
-  "llm_posts": 379,
+  "llm_calls": 1582,
+  "llm_posts": 382,
   "x_texts": [
-    "🚨 Bayern × Slavia Praha : rendez-vous demain à 21h !",
-    "⚽ Ligue des champions : Roma × Sporting CP demain à 21h !",
-    "🔥 Le Barça reçoit Man City en Ligue des champions demain à 21h, heure de Paris. Raphinha, 4 buts, face à Haaland, 5 : duel de finisseurs. Foden, 3 buts et 1 passe, aussi attendu. Qui fera la différence ?",
-    "🚨 Aston Villa × PSG : rendez-vous demain à 21h !",
-    "🚨 Napoli × Club Brugge : rendez-vous demain à 21h !",
     "⏰ Napoli reçoit Club Brugge en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Scott McTominay et ses 3 buts face à Nicolo Tresoldi, auteur de 5 buts. Qui gagne ?",
     "⏰ Aston Villa reçoit le PSG en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Nicolas Jackson compte 3 buts, Ousmane Dembélé 4 buts et 3 passes décisives. Qui gagne ?",
     "⏰ Roma-Sporting CP en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Donyell Malen, 5 buts et 2 passes décisives, face à Luis Suárez, 6 buts. Qui gagne ?",
@@ -4125,6 +4120,11 @@
     "⚽ Ligue des champions : Liverpool × Porto demain à 21h !",
     "🔥 Stuttgart reçoit Lille demain à 21h (heure de Paris) en Ligue des champions : une soirée de gala, et pas le droit de cligner des yeux. Demirovic (4 buts), Ueda (2) et Ethan Mbappé sont à surveiller. Qui fera la fête ?",
     "🚨 PSV × Atlético : rendez-vous demain à 21h !",
-    "🔥 Arsenal × Real Madrid demain à 21h !"
+    "🔥 Arsenal × Real Madrid demain à 21h !",
+    "⚽ Ligue des champions : Dortmund × Inter demain à 21h !",
+    "⚽ Ligue des champions : Liverpool × Porto demain à 21h !",
+    "🔥 Stuttgart reçoit Lille demain à 21h en Ligue des champions : Ermedin Demirovic, déjà 4 buts, et Ayase Ueda, 2 buts, seront attendus. Ethan Mbappé est aussi à surveiller. Qui sortira vainqueur ?",
+    "🔥 PSV accueille Atlético demain à 21h (heure de Paris) en Ligue des champions. Chaque duel peut faire basculer la soirée. Qui l’emporte ?",
+    "🔥 Arsenal reçoit Real Madrid demain à 21h (heure de Paris) en Ligue des champions. Eberechi Eze, 2 buts, face à Kylian Mbappé, 6 buts et 2 passes décisives : le duel est lancé. Qui fera la différence ?"
   ]
 }
