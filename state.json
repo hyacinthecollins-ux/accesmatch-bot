@@ -3542,6 +3542,71 @@
       "created": "2026-12-08T00:02:36Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h575286": {
+      "kind": "x1",
+      "match_id": 575286,
+      "label": "DORTMUND-INTER",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x575286-20261209.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-08T17:00:39Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h575295": {
+      "kind": "x1",
+      "match_id": 575295,
+      "label": "LIVERPOOL-PORTO",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x575295-20261209.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-08T17:00:39Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h575280": {
+      "kind": "x1",
+      "match_id": 575280,
+      "label": "ARSENAL-REAL MADRID",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x575280-20261209.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-08T17:00:39Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h575322": {
+      "kind": "x1",
+      "match_id": 575322,
+      "label": "STUTTGART-LILLE",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x575322-20261209.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-08T17:00:39Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h575290": {
+      "kind": "x1",
+      "match_id": 575290,
+      "label": "PSV-ATLÉTICO",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x575290-20261209.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-08T17:00:39Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
