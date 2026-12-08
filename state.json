@@ -3553,7 +3553,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h575295": {
@@ -3566,7 +3566,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h575280": {
@@ -3579,7 +3579,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h575322": {
@@ -3592,7 +3592,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h575290": {
@@ -3605,7 +3605,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3930,14 +3930,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1594,
-  "llm_posts": 387,
+  "llm_calls": 1608,
+  "llm_posts": 389,
   "x_texts": [
-    "🚨 Aston Villa × PSG dans 1 heure (Ligue des champions) !",
-    "⏰ Coup d'envoi dans 1 heure : Roma × Sporting CP !",
-    "🚨 Barça × Man City dans 1 heure (Ligue des champions) !",
-    "🚨 Napoli × Club Brugge dans 1 heure (Ligue des champions) !",
-    "🚨 Aston Villa × PSG dans 1 heure (Ligue des champions) !",
     "⏰ Coup d'envoi dans 1 heure : Roma × Sporting CP !",
     "⏰ Barça-Man City, c’est dans 1 heure : coup d’envoi à 21h en Ligue des champions. Raphinha (4 buts) et Haaland (5) seront à surveiller. Qui fait la différence ?",
     "⏰ Bayern-Slavia Praha, coup d’envoi dans 1 heure à 21h ! Harry Kane (4 buts, 3 passes décisives) et Danijel Sturm (2 buts) à surveiller. Le Bayern reçoit, mais Slavia Praha n’est pas venu pour admirer le stade : qui gagne ?",
@@ -3962,6 +3957,11 @@
     "⏰ Liverpool reçoit Porto dans 1 heure en Ligue des champions : coup d’envoi à 21h, heure de Paris. Alexis Mac Allister (3 buts), Florian Wirtz et Gabriel Veiga (2 buts, 1 passe décisive) sont à surveiller. Qui gagne ?",
     "⏰ Arsenal reçoit Real Madrid dans 1 heure en Ligue des champions, coup d’envoi à 21h (heure de Paris). Eberechi Eze (2 buts) et Kylian Mbappé (6 buts, 2 passes décisives) sont attendus. Qui gagne ?",
     "⏰ Stuttgart reçoit Lille dans 1 heure en Ligue des champions, coup d’envoi à 21h (heure de Paris). Ermedin Demirovic, 4 buts, et Ayase Ueda, 2 buts, sont attendus ; Ethan Mbappé aussi. Qui gagne ?",
-    "⏰ Dans 1 heure, le PSV accueille l’Atlético en Ligue des champions. Coup d’envoi à 21h, heure de Paris : soirée européenne au programme. Qui gagne ?"
+    "⏰ Dans 1 heure, le PSV accueille l’Atlético en Ligue des champions. Coup d’envoi à 21h, heure de Paris : soirée européenne au programme. Qui gagne ?",
+    "🔥 C'est bientôt : Dortmund × Inter dans 1 heure !",
+    "🚨 Liverpool × Porto dans 1 heure (Ligue des champions) !",
+    "⏰ Arsenal reçoit le Real Madrid en Ligue des champions : rendez-vous à 21h, dans 1 heure. Eberechi Eze compte 2 buts, Kylian Mbappé 6 buts et 2 passes décisives cette saison. Qui sortira gagnant de ce choc ?",
+    "🚨 Stuttgart × Lille dans 1 heure (Ligue des champions) !",
+    "⏰ Le PSV reçoit l’Atlético dans 1 heure, à 21h en Ligue des champions. Une soirée européenne à savourer : qui gagne ?"
   ]
 }
