@@ -3466,7 +3466,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T22:00:31Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "r575420": {
@@ -3507,7 +3507,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T22:00:31Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "f575419": {
@@ -3520,7 +3520,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T22:00:31Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "r575415": {
@@ -3547,7 +3547,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T22:00:31Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "r575417": {
@@ -3574,7 +3574,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T22:00:31Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3899,14 +3899,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1636,
-  "llm_posts": 397,
+  "llm_calls": 1651,
+  "llm_posts": 402,
   "x_texts": [
-    "🔥 Dortmund et Inter se défient demain à 21h (heure de Paris) en Ligue des champions. Guirassy (4 buts) et Lautaro Martínez (3 buts, 1 passe décisive) auront les projecteurs sur eux. Qui l’emporte ?",
-    "⚽ Ligue des champions : Liverpool × Porto demain à 21h !",
-    "🔥 Stuttgart reçoit Lille demain à 21h (heure de Paris) en Ligue des champions : une soirée de gala, et pas le droit de cligner des yeux. Demirovic (4 buts), Ueda (2) et Ethan Mbappé sont à surveiller. Qui fera la fête ?",
-    "🚨 PSV × Atlético : rendez-vous demain à 21h !",
-    "🔥 Arsenal × Real Madrid demain à 21h !",
     "⚽ Ligue des champions : Dortmund × Inter demain à 21h !",
     "⚽ Ligue des champions : Liverpool × Porto demain à 21h !",
     "🔥 Stuttgart reçoit Lille demain à 21h en Ligue des champions : Ermedin Demirovic, déjà 4 buts, et Ayase Ueda, 2 buts, seront attendus. Ethan Mbappé est aussi à surveiller. Qui sortira vainqueur ?",
@@ -3931,6 +3926,11 @@
     "⏱️ Aston Villa et le PSG se quittent sur un 1-1 en Ligue des champions. Personne ne prend le dessus, les deux équipes se partagent la soirée. Ton avis sur ce nul ?",
     "⏱️ Roma et Sporting CP se quittent sur un 0-0 en Ligue des champions. Les filets sont restés muets, mais la tension n’a pas manqué. Qui a le mieux maîtrisé ce bras de fer ?",
     "⏱️ Barça 2-1 Man City ! Ton joueur du match ? 👇",
-    "⏱️ Slavia Praha fait tomber Bayern 5-3 en Ligue des champions. Un festival offensif qui transforme cette affiche en soirée de gala : qui a signé la plus belle performance ?"
+    "⏱️ Slavia Praha fait tomber Bayern 5-3 en Ligue des champions. Un festival offensif qui transforme cette affiche en soirée de gala : qui a signé la plus belle performance ?",
+    "⏱️ Napoli et Club Brugge se quittent sur un match nul en Ligue des champions. Aucun vainqueur pour fanfaronner ce soir : ton joueur du match ?",
+    "⏱️ Aston Villa et PSG se neutralisent en Ligue des champions. Match nul au terme de la rencontre : quel joueur vous a le plus marqué ?",
+    "⏱️ Roma et Sporting CP se neutralisent en Ligue des champions. Pas de vainqueur au bout : quel joueur a le plus pesé dans cette rencontre ?",
+    "⏱️ Barça et Man City se partagent les points en Ligue des champions. Match nul, sans buteur précisé : quelle équipe vous a le plus convaincu ?",
+    "⏱️ En Ligue des champions, Bayern et Slavia Praha se partagent les points. Une affiche de gala sans vainqueur : qui a marqué la soirée ?"
   ]
 }
