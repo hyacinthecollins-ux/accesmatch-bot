@@ -3553,7 +3553,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h575295": {
@@ -3566,7 +3566,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h575280": {
@@ -3579,7 +3579,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h575322": {
@@ -3592,7 +3592,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h575290": {
@@ -3605,7 +3605,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3930,14 +3930,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1582,
-  "llm_posts": 382,
+  "llm_calls": 1594,
+  "llm_posts": 387,
   "x_texts": [
-    "⏰ Napoli reçoit Club Brugge en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Scott McTominay et ses 3 buts face à Nicolo Tresoldi, auteur de 5 buts. Qui gagne ?",
-    "⏰ Aston Villa reçoit le PSG en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Nicolas Jackson compte 3 buts, Ousmane Dembélé 4 buts et 3 passes décisives. Qui gagne ?",
-    "⏰ Roma-Sporting CP en Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Donyell Malen, 5 buts et 2 passes décisives, face à Luis Suárez, 6 buts. Qui gagne ?",
-    "⏰ Barça-Man City, choc de Ligue des champions : coup d’envoi dans 1 heure, à 21h, heure de Paris. Raphinha compte 4 buts, Haaland 5 ; Foden en a inscrit 3 et délivré 1 passe décisive. Qui gagne ?",
-    "⏰ Dans une heure, Napoli et Club Brugge entrent en scène en Ligue des champions, à 21h à Paris. Scott McTominay arrive avec 3 buts, Nicolo Tresoldi en compte 5. Qui l’emporte ?",
     "🚨 Aston Villa × PSG dans 1 heure (Ligue des champions) !",
     "⏰ Coup d'envoi dans 1 heure : Roma × Sporting CP !",
     "🚨 Barça × Man City dans 1 heure (Ligue des champions) !",
@@ -3962,6 +3957,11 @@
     "⚽ Ligue des champions : Liverpool × Porto demain à 21h !",
     "🔥 Stuttgart reçoit Lille demain à 21h en Ligue des champions : Ermedin Demirovic, déjà 4 buts, et Ayase Ueda, 2 buts, seront attendus. Ethan Mbappé est aussi à surveiller. Qui sortira vainqueur ?",
     "🔥 PSV accueille Atlético demain à 21h (heure de Paris) en Ligue des champions. Chaque duel peut faire basculer la soirée. Qui l’emporte ?",
-    "🔥 Arsenal reçoit Real Madrid demain à 21h (heure de Paris) en Ligue des champions. Eberechi Eze, 2 buts, face à Kylian Mbappé, 6 buts et 2 passes décisives : le duel est lancé. Qui fera la différence ?"
+    "🔥 Arsenal reçoit Real Madrid demain à 21h (heure de Paris) en Ligue des champions. Eberechi Eze, 2 buts, face à Kylian Mbappé, 6 buts et 2 passes décisives : le duel est lancé. Qui fera la différence ?",
+    "⏰ Dans 1 heure, Dortmund reçoit Inter en Ligue des champions : coup d’envoi à 21h, heure de Paris. Sehrou Guirassy (4 buts) et Jobe Bellingham sont à surveiller, comme Lautaro Martínez (3 buts, 1 passe décisive). Qui gagne ?",
+    "⏰ Liverpool reçoit Porto dans 1 heure en Ligue des champions : coup d’envoi à 21h, heure de Paris. Alexis Mac Allister (3 buts), Florian Wirtz et Gabriel Veiga (2 buts, 1 passe décisive) sont à surveiller. Qui gagne ?",
+    "⏰ Arsenal reçoit Real Madrid dans 1 heure en Ligue des champions, coup d’envoi à 21h (heure de Paris). Eberechi Eze (2 buts) et Kylian Mbappé (6 buts, 2 passes décisives) sont attendus. Qui gagne ?",
+    "⏰ Stuttgart reçoit Lille dans 1 heure en Ligue des champions, coup d’envoi à 21h (heure de Paris). Ermedin Demirovic, 4 buts, et Ayase Ueda, 2 buts, sont attendus ; Ethan Mbappé aussi. Qui gagne ?",
+    "⏰ Dans 1 heure, le PSV accueille l’Atlético en Ligue des champions. Coup d’envoi à 21h, heure de Paris : soirée européenne au programme. Qui gagne ?"
   ]
 }
