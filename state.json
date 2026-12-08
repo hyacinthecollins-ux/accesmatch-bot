@@ -3688,7 +3688,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T00:02:36Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p575295": {
@@ -3715,7 +3715,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T00:02:36Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a575322": {
@@ -3728,7 +3728,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T00:02:36Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a575290": {
@@ -3741,7 +3741,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T00:02:36Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p575280": {
@@ -3768,7 +3768,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-08T00:02:36Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4093,14 +4093,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1554,
-  "llm_posts": 377,
+  "llm_calls": 1568,
+  "llm_posts": 379,
   "x_texts": [
-    "🔥 Le Bayern reçoit Slavia Praha demain à 21h (heure de Paris) en Ligue des champions : Harry Kane (4 buts, 3 passes décisives) et Alphonso Davies (2 buts) face à Danijel Sturm (2 buts). Qui fera trembler le filet ?",
-    "⚽ Ligue des champions : Roma × Sporting CP demain à 21h !",
-    "⚽ Ligue des champions : Barça × Man City demain à 21h !",
-    "🚨 Aston Villa × PSG : rendez-vous demain à 21h !",
-    "🚨 Napoli × Club Brugge : rendez-vous demain à 21h !",
     "🚨 Bayern × Slavia Praha : rendez-vous demain à 21h !",
     "⚽ Ligue des champions : Roma × Sporting CP demain à 21h !",
     "🔥 Le Barça reçoit Man City en Ligue des champions demain à 21h, heure de Paris. Raphinha, 4 buts, face à Haaland, 5 : duel de finisseurs. Foden, 3 buts et 1 passe, aussi attendu. Qui fera la différence ?",
@@ -4125,6 +4120,11 @@
     "🔥 Liverpool et Porto se retrouvent demain à 21h (heure de Paris) en Ligue des champions. Mac Allister (3 buts) et Gabriel Veiga (2 buts, 1 passe décisive) seront à surveiller. Qui prend le dessus ?",
     "🔥 Stuttgart reçoit Lille demain à 21h (heure de Paris) en Ligue des champions : affiche de gala, les regards seront braqués sur Demirovic (4 buts), Ueda (2 buts) et Ethan Mbappé. Qui repart avec la victoire ?",
     "🔥 Le PSV reçoit l’Atlético demain à 21h (heure de Paris) en Ligue des champions. Une affiche où chaque ballon comptera. Qui sortira gagnant ?",
-    "🔥 Arsenal reçoit Real Madrid demain à 21h (heure de Paris) en Ligue des champions. Deux géants, aucun répit : Eberechi Eze (2 buts) et Kylian Mbappé (6 buts, 2 passes décisives) sont à surveiller. Qui frappe le premier ?"
+    "🔥 Arsenal reçoit Real Madrid demain à 21h (heure de Paris) en Ligue des champions. Deux géants, aucun répit : Eberechi Eze (2 buts) et Kylian Mbappé (6 buts, 2 passes décisives) sont à surveiller. Qui frappe le premier ?",
+    "🔥 Dortmund et Inter se défient demain à 21h (heure de Paris) en Ligue des champions. Guirassy (4 buts) et Lautaro Martínez (3 buts, 1 passe décisive) auront les projecteurs sur eux. Qui l’emporte ?",
+    "⚽ Ligue des champions : Liverpool × Porto demain à 21h !",
+    "🔥 Stuttgart reçoit Lille demain à 21h (heure de Paris) en Ligue des champions : une soirée de gala, et pas le droit de cligner des yeux. Demirovic (4 buts), Ueda (2) et Ethan Mbappé sont à surveiller. Qui fera la fête ?",
+    "🚨 PSV × Atlético : rendez-vous demain à 21h !",
+    "🔥 Arsenal × Real Madrid demain à 21h !"
   ]
 }
