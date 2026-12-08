@@ -1,21 +1,5 @@
 {
   "items": {
-    "a558533": {
-      "kind": "x24",
-      "match_id": 558533,
-      "label": "NAPOLI-LAZIO",
-      "kickoff": "2026-11-08T11:30:00Z",
-      "status": "scheduled",
-      "poster": "posters/x558533-20261108.jpg",
-      "post_id": "6aee6a4b9214322f68bc7bf8",
-      "due": "2026-11-07T11:54:00Z",
-      "created": "2026-11-07T00:00:44Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "🔥 Napoli reçoit la Lazio demain à 12h30 (heure de Paris) en Serie A : Kevin De Bruyne (4 buts, 1 passe décisive) et Rasmus Højlund (3 buts) sont à surveiller, comme Tijjani Noslin (4 buts, 3 passes). Qui sortira du lot ?\n\n#Napoli #Lazio #SerieA #KevinDeBruyne",
-      "text_src": "IA",
-      "reply": null
-    },
     "p560635": {
       "kind": "preview",
       "match_id": 560635,
@@ -150,22 +134,6 @@
       "text_src": "IA",
       "reply": null
     },
-    "h558533": {
-      "kind": "x1",
-      "match_id": 558533,
-      "label": "NAPOLI-LAZIO",
-      "kickoff": "2026-11-08T11:30:00Z",
-      "status": "scheduled",
-      "poster": "posters/x558533-20261108.jpg",
-      "post_id": "6aeee1b1af7e526d430cca4b",
-      "due": "2026-11-08T10:30:00Z",
-      "created": "2026-11-07T08:30:29Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "⏰ Coup d'envoi dans 1 heure : Napoli × Lazio !\n\nLes yeux sur Kevin De Bruyne, Højlund et Noslin. Qui plante en premier ? 👇\n🔗 bio\n\n#Napoli #Lazio #SerieA #KevinDeBruyne",
-      "text_src": "secours",
-      "reply": "📺 Où suivre le match 👉 https://t.me/accesmatch"
-    },
     "h560635": {
       "kind": "x1",
       "match_id": 560635,
@@ -229,22 +197,6 @@
       "text": "⏰ Dans 1 heure, à 21h, Atlético-Barça lance un choc de gala en Liga. Álex Baena (5 buts), Raphinha (15) et Lamine Yamal (10) sont à surveiller. Qui gagne ?\n🔗 bio\n\n#Atleti #FCBarcelona #LaLiga #Yamal",
       "text_src": "IA",
       "reply": "📺 Le direct, c'est par ici 👉 https://t.me/accesmatch"
-    },
-    "f558533": {
-      "kind": "xr",
-      "match_id": 558533,
-      "label": "NAPOLI-LAZIO",
-      "kickoff": "2026-11-08T11:30:00Z",
-      "status": "scheduled",
-      "poster": "posters/xr558533-20261108.jpg",
-      "post_id": "6af0798b51492b796e3de5e3",
-      "due": "2026-11-08T13:33:41Z",
-      "created": "2026-11-08T13:30:36Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "text": "⏱️ Napoli et Lazio se quittent sur un 1-1 en Serie A. Un point chacun : même la calculette n’a pas réussi à les départager. Qui a mieux négocié ce nul ?\n🔗 bio\n\n#Napoli #Lazio #SerieA",
-      "text_src": "IA",
-      "reply": null
     },
     "r560636": {
       "kind": "result",
