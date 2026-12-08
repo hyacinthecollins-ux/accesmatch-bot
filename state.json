@@ -1,19 +1,5 @@
 {
   "items": {
-    "p560639": {
-      "kind": "preview",
-      "match_id": 560639,
-      "label": "MAN UNITED-ASTON VILLA",
-      "kickoff": "2026-11-08T16:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p560639-20261108.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-07T00:00:44Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
     "p559630": {
       "kind": "preview",
       "match_id": 559630,
@@ -105,20 +91,6 @@
       "text": "⏰ Dans 1 heure, à 21h, Atlético-Barça lance un choc de gala en Liga. Álex Baena (5 buts), Raphinha (15) et Lamine Yamal (10) sont à surveiller. Qui gagne ?\n🔗 bio\n\n#Atleti #FCBarcelona #LaLiga #Yamal",
       "text_src": "IA",
       "reply": "📺 Le direct, c'est par ici 👉 https://t.me/accesmatch"
-    },
-    "r560639": {
-      "kind": "result",
-      "match_id": 560639,
-      "label": "MAN UNITED-ASTON VILLA",
-      "kickoff": "2026-11-08T16:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r560639-20261108.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-08T18:40:45Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
     },
     "r559630": {
       "kind": "result",
