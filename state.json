@@ -3548,12 +3548,12 @@
       "match_id": 575286,
       "label": "DORTMUND-INTER",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575286-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h575295": {
@@ -3561,12 +3561,12 @@
       "match_id": 575295,
       "label": "LIVERPOOL-PORTO",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575295-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h575280": {
@@ -3574,12 +3574,12 @@
       "match_id": 575280,
       "label": "ARSENAL-REAL MADRID",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575280-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h575322": {
@@ -3587,12 +3587,12 @@
       "match_id": 575322,
       "label": "STUTTGART-LILLE",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575322-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h575290": {
@@ -3600,12 +3600,12 @@
       "match_id": 575290,
       "label": "PSV-ATLÉTICO",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x575290-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-08T17:00:39Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3930,14 +3930,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1608,
-  "llm_posts": 389,
+  "llm_calls": 1624,
+  "llm_posts": 393,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Roma × Sporting CP !",
-    "⏰ Barça-Man City, c’est dans 1 heure : coup d’envoi à 21h en Ligue des champions. Raphinha (4 buts) et Haaland (5) seront à surveiller. Qui fait la différence ?",
-    "⏰ Bayern-Slavia Praha, coup d’envoi dans 1 heure à 21h ! Harry Kane (4 buts, 3 passes décisives) et Danijel Sturm (2 buts) à surveiller. Le Bayern reçoit, mais Slavia Praha n’est pas venu pour admirer le stade : qui gagne ?",
-    "⏰ Bayern-Slavia Praha, rendez-vous à 21h : coup d’envoi dans 1 heure en Ligue des champions. Harry Kane (4 buts, 3 passes décisives) et Danijel Sturm (2 buts) sont à surveiller. Qui ouvre le score ?",
-    "⏰ Coup d'envoi dans 1 heure : Bayern × Slavia Praha !",
     "🔥 Demain à 21h (heure de Paris), Dortmund reçoit Inter en Ligue des champions : deux poids lourds, chaque duel comptera. Guirassy (4 buts) et Lautaro Martínez (3 buts, 1 passe décisive) sont à surveiller. Qui l’emporte ?",
     "🔥 Liverpool et Porto se retrouvent demain à 21h (heure de Paris) en Ligue des champions. Mac Allister (3 buts) et Gabriel Veiga (2 buts, 1 passe décisive) seront à surveiller. Qui prend le dessus ?",
     "🔥 Stuttgart reçoit Lille demain à 21h (heure de Paris) en Ligue des champions : affiche de gala, les regards seront braqués sur Demirovic (4 buts), Ueda (2 buts) et Ethan Mbappé. Qui repart avec la victoire ?",
@@ -3962,6 +3957,11 @@
     "🚨 Liverpool × Porto dans 1 heure (Ligue des champions) !",
     "⏰ Arsenal reçoit le Real Madrid en Ligue des champions : rendez-vous à 21h, dans 1 heure. Eberechi Eze compte 2 buts, Kylian Mbappé 6 buts et 2 passes décisives cette saison. Qui sortira gagnant de ce choc ?",
     "🚨 Stuttgart × Lille dans 1 heure (Ligue des champions) !",
-    "⏰ Le PSV reçoit l’Atlético dans 1 heure, à 21h en Ligue des champions. Une soirée européenne à savourer : qui gagne ?"
+    "⏰ Le PSV reçoit l’Atlético dans 1 heure, à 21h en Ligue des champions. Une soirée européenne à savourer : qui gagne ?",
+    "⏰ Dortmund et Inter se retrouvent pour un grand rendez-vous européen : coup d’envoi dans 1 heure, à 21h. Guirassy (4 buts) et Lautaro Martínez (3 buts, 1 passe décisive) seront à surveiller. Qui l’emporte ?",
+    "⏰ À 21h, Liverpool accueille Porto en Ligue des champions : le coup d’envoi est dans 1 heure. Mac Allister et Barcola comptent chacun 3 buts, Wirtz sera à surveiller. Qui gagne ?",
+    "🚨 Arsenal × Real Madrid dans 1 heure (Ligue des champions) !",
+    "⏰ À 21h, Stuttgart reçoit Lille en Ligue des champions : coup d’envoi dans 1 heure. Demirovic (4 buts), Ueda (2) et Ethan Mbappé seront à surveiller. Qui sortira du vestiaire avec le sourire ?",
+    "⏰ Le PSV et l’Atlético de Madrid se retrouvent en Ligue des champions : coup d’envoi dans 1 heure, à 21h. L’affiche est lancée, les supporters sont prêts. Qui gagne ?"
   ]
 }
