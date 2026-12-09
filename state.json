@@ -3596,12 +3596,12 @@
       "match_id": 575295,
       "label": "LIVERPOOL-PORTO",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr575295-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-09T22:00:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r575280": {
@@ -3623,12 +3623,12 @@
       "match_id": 575280,
       "label": "ARSENAL-REAL MADRID",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr575280-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-09T22:00:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "f575322": {
@@ -3636,12 +3636,12 @@
       "match_id": 575322,
       "label": "STUTTGART-LILLE",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr575322-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-09T22:00:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "f575286": {
@@ -3654,7 +3654,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-09T22:10:53Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "f575290": {
@@ -3667,7 +3667,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-09T22:10:53Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3992,14 +3992,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1698,
-  "llm_posts": 410,
+  "llm_calls": 1718,
+  "llm_posts": 415,
   "x_texts": [
-    "🚨 Stuttgart × Lille dans 1 heure (Ligue des champions) !",
-    "⏰ Le PSV reçoit l’Atlético dans 1 heure, à 21h en Ligue des champions. Une soirée européenne à savourer : qui gagne ?",
-    "⏰ Dortmund et Inter se retrouvent pour un grand rendez-vous européen : coup d’envoi dans 1 heure, à 21h. Guirassy (4 buts) et Lautaro Martínez (3 buts, 1 passe décisive) seront à surveiller. Qui l’emporte ?",
-    "⏰ À 21h, Liverpool accueille Porto en Ligue des champions : le coup d’envoi est dans 1 heure. Mac Allister et Barcola comptent chacun 3 buts, Wirtz sera à surveiller. Qui gagne ?",
-    "🚨 Arsenal × Real Madrid dans 1 heure (Ligue des champions) !",
     "⏰ À 21h, Stuttgart reçoit Lille en Ligue des champions : coup d’envoi dans 1 heure. Demirovic (4 buts), Ueda (2) et Ethan Mbappé seront à surveiller. Qui sortira du vestiaire avec le sourire ?",
     "⏰ Le PSV et l’Atlético de Madrid se retrouvent en Ligue des champions : coup d’envoi dans 1 heure, à 21h. L’affiche est lancée, les supporters sont prêts. Qui gagne ?",
     "⏱️ Napoli s’impose 2-1 face à Club Brugge en Ligue des champions. Les Napolitains gardent le sourire, Brugge repart avec le goût du boulot à finir. Qui a le plus pesé sur ce match ?",
@@ -4024,6 +4019,11 @@
     "⏱️ Arsenal 2-4 Real Madrid ! Les Madrilènes repartent avec la victoire, Arsenal reste à quai. Qui t’a le plus marqué dans ce match ?",
     "⏱️ Stuttgart 0-1 Lille ! Ton joueur du match ? 👇",
     "⏱️ Dortmund 2-1 Inter ! Dortmund garde le dernier mot, les supporters peuvent savourer. À qui décernerais-tu le titre d’homme du match ?",
-    "⏱️ PSV 1-1 Atlético. Aucun vainqueur au bout : les deux équipes se quittent dos à dos. Quel joueur t’a le plus convaincu ?"
+    "⏱️ PSV 1-1 Atlético. Aucun vainqueur au bout : les deux équipes se quittent dos à dos. Quel joueur t’a le plus convaincu ?",
+    "⏱️ Liverpool 1-2 Porto ! Porto repart avec la victoire, Liverpool tombe à domicile. Le verdict est là : quel joueur mérite ton vote ?",
+    "⏱️ Arsenal 2-4 Real Madrid ! Le Real Madrid repart vainqueur, Arsenal s’incline au terme d’un match fou. Quel joueur a mérité les applaudissements ?",
+    "⏱️ Stuttgart 0-1 Lille ! Lille repart avec un succès précieux en Ligue des champions, et la soirée avait tout d’un grand rendez-vous. Qui t’a marqué ce soir ?",
+    "⏱️ Dortmund 2-1 Inter ! Dortmund s’impose en Ligue des champions. Les supporters de Dortmund peuvent savourer : qui a signé la prestation la plus marquante ?",
+    "⏱️ PSV 1-1 Atlético ! La Ligue des champions se conclut sur un partage des points. À qui va ton coup de cœur ?"
   ]
 }
