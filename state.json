@@ -3643,6 +3643,32 @@
       "created": "2026-12-09T22:00:36Z",
       "fails": 1,
       "design": "crests-v1"
+    },
+    "f575286": {
+      "kind": "xr",
+      "match_id": 575286,
+      "label": "DORTMUND-INTER",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr575286-20261209.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-09T22:10:53Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f575290": {
+      "kind": "xr",
+      "match_id": 575290,
+      "label": "PSV-ATLÉTICO",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr575290-20261209.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-09T22:10:53Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
