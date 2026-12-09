@@ -3588,7 +3588,8 @@
       "due": null,
       "created": "2026-12-09T22:00:36Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f575295": {
       "kind": "xr",
@@ -3600,7 +3601,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-09T22:00:36Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "r575280": {
@@ -3614,7 +3615,8 @@
       "due": null,
       "created": "2026-12-09T22:00:36Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f575280": {
       "kind": "xr",
@@ -3626,7 +3628,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-09T22:00:36Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "f575322": {
@@ -3639,7 +3641,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-09T22:00:36Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3964,12 +3966,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1669,
-  "llm_posts": 405,
+  "llm_calls": 1680,
+  "llm_posts": 406,
   "x_texts": [
-    "⏰ Dans 1 heure, Dortmund reçoit Inter en Ligue des champions : coup d’envoi à 21h, heure de Paris. Sehrou Guirassy (4 buts) et Jobe Bellingham sont à surveiller, comme Lautaro Martínez (3 buts, 1 passe décisive). Qui gagne ?",
-    "⏰ Liverpool reçoit Porto dans 1 heure en Ligue des champions : coup d’envoi à 21h, heure de Paris. Alexis Mac Allister (3 buts), Florian Wirtz et Gabriel Veiga (2 buts, 1 passe décisive) sont à surveiller. Qui gagne ?",
-    "⏰ Arsenal reçoit Real Madrid dans 1 heure en Ligue des champions, coup d’envoi à 21h (heure de Paris). Eberechi Eze (2 buts) et Kylian Mbappé (6 buts, 2 passes décisives) sont attendus. Qui gagne ?",
     "⏰ Stuttgart reçoit Lille dans 1 heure en Ligue des champions, coup d’envoi à 21h (heure de Paris). Ermedin Demirovic, 4 buts, et Ayase Ueda, 2 buts, sont attendus ; Ethan Mbappé aussi. Qui gagne ?",
     "⏰ Dans 1 heure, le PSV accueille l’Atlético en Ligue des champions. Coup d’envoi à 21h, heure de Paris : soirée européenne au programme. Qui gagne ?",
     "🔥 C'est bientôt : Dortmund × Inter dans 1 heure !",
@@ -3996,6 +3995,9 @@
     "⏱️ Aston Villa 1-1 PSG ! Ton joueur du match ? 👇",
     "⏱️ Roma 0-0 Sporting CP en Ligue des champions. La tension est retombée sans faire trembler les filets. Qui a le mieux tenu son rang ?",
     "⏱️ Barça 2-1 Man City ! Barça frappe fort et s’offre la victoire. Qui a fait basculer le match ?",
-    "⏱️ Bayern 3-5 Slavia Praha : le Slavia Praha repart avec la victoire au terme d’un score qui fait tourner les têtes. Qui a marqué cette soirée ?"
+    "⏱️ Bayern 3-5 Slavia Praha : le Slavia Praha repart avec la victoire au terme d’un score qui fait tourner les têtes. Qui a marqué cette soirée ?",
+    "⏱️ Liverpool 1-2 Porto ! Porto fait plier Liverpool et repart avec la victoire. Le coup de sifflet final a dû faire du bruit : qui a marqué le match ?",
+    "⏱️ Arsenal 2-4 Real Madrid ! Ton joueur du match ? 👇",
+    "⏱️ Stuttgart 0-1 Lille ! Ton joueur du match ? 👇"
   ]
 }
