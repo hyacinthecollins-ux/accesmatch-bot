@@ -3649,12 +3649,12 @@
       "match_id": 575286,
       "label": "DORTMUND-INTER",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr575286-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-09T22:10:53Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "f575290": {
@@ -3662,12 +3662,12 @@
       "match_id": 575290,
       "label": "PSV-ATLÉTICO",
       "kickoff": "2026-12-09T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr575290-20261209.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-09T22:10:53Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -3992,11 +3992,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1718,
+  "llm_calls": 1724,
   "llm_posts": 415,
   "x_texts": [
-    "⏰ À 21h, Stuttgart reçoit Lille en Ligue des champions : coup d’envoi dans 1 heure. Demirovic (4 buts), Ueda (2) et Ethan Mbappé seront à surveiller. Qui sortira du vestiaire avec le sourire ?",
-    "⏰ Le PSV et l’Atlético de Madrid se retrouvent en Ligue des champions : coup d’envoi dans 1 heure, à 21h. L’affiche est lancée, les supporters sont prêts. Qui gagne ?",
     "⏱️ Napoli s’impose 2-1 face à Club Brugge en Ligue des champions. Les Napolitains gardent le sourire, Brugge repart avec le goût du boulot à finir. Qui a le plus pesé sur ce match ?",
     "⏱️ Aston Villa et le PSG se quittent sur un 1-1 en Ligue des champions. Personne ne prend le dessus, les deux équipes se partagent la soirée. Ton avis sur ce nul ?",
     "⏱️ Roma et Sporting CP se quittent sur un 0-0 en Ligue des champions. Les filets sont restés muets, mais la tension n’a pas manqué. Qui a le mieux maîtrisé ce bras de fer ?",
@@ -4024,6 +4022,8 @@
     "⏱️ Arsenal 2-4 Real Madrid ! Le Real Madrid repart vainqueur, Arsenal s’incline au terme d’un match fou. Quel joueur a mérité les applaudissements ?",
     "⏱️ Stuttgart 0-1 Lille ! Lille repart avec un succès précieux en Ligue des champions, et la soirée avait tout d’un grand rendez-vous. Qui t’a marqué ce soir ?",
     "⏱️ Dortmund 2-1 Inter ! Dortmund s’impose en Ligue des champions. Les supporters de Dortmund peuvent savourer : qui a signé la prestation la plus marquante ?",
-    "⏱️ PSV 1-1 Atlético ! La Ligue des champions se conclut sur un partage des points. À qui va ton coup de cœur ?"
+    "⏱️ PSV 1-1 Atlético ! La Ligue des champions se conclut sur un partage des points. À qui va ton coup de cœur ?",
+    "⏱️ Dortmund None-None Inter ! Ton joueur du match ? 👇",
+    "⏱️ PSV None-None Atlético ! Ton joueur du match ? 👇"
   ]
 }
