@@ -3802,7 +3802,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-11T11:30:43Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4139,10 +4139,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1766,
-  "llm_posts": 423,
+  "llm_calls": 1768,
+  "llm_posts": 424,
   "x_texts": [
-    "⏱️ Liverpool 1-2 Porto ! Porto fait plier Liverpool et repart avec la victoire. Le coup de sifflet final a dû faire du bruit : qui a marqué le match ?",
     "⏱️ Arsenal 2-4 Real Madrid ! Ton joueur du match ? 👇",
     "⏱️ Stuttgart 0-1 Lille ! Ton joueur du match ? 👇",
     "⏱️ Liverpool 1-2 Porto. Porto frappe fort et repart vainqueur ! Liverpool tombe d’un but. Qui a fait la différence selon toi ?",
@@ -4171,6 +4170,7 @@
     "🔥 Liverpool-Leeds United en Premier League, demain à 16h (heure de Paris) : chaque ballon peut faire basculer l’affiche. Alexander Isak (7 buts) et Dominic Calvert-Lewin (7 buts, 2 passes décisives) à surveiller. Qui gagne ?",
     "🔥 PSG × Paris FC demain à 17h15 !",
     "🚨 Málaga × Barça : rendez-vous demain à 18h30 !",
-    "⚽ Premier League : Man City × Chelsea demain à 18h30 !"
+    "⚽ Premier League : Man City × Chelsea demain à 18h30 !",
+    "⏰ Dans 1h, Dortmund reçoit Augsburg en Bundesliga : coup d’envoi à 15h30 (heure de Paris). Felix Kalu Nmecha (6 buts) et Michael Gregoritsch (7) à surveiller. Qui gagne ? La sieste attendra."
   ]
 }
