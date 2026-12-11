@@ -3680,7 +3680,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-11T00:00:33Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p560690": {
@@ -3707,7 +3707,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-11T00:00:33Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p559596": {
@@ -3734,7 +3734,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-11T00:00:33Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p564779": {
@@ -3761,7 +3761,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-11T00:00:33Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p560689": {
@@ -3776,7 +3776,8 @@
       "created": "2026-12-11T00:00:33Z",
       "fails": 0,
       "design": "crests-v1",
-      "tg_fails": 1
+      "tg_fails": 1,
+      "tg": "sent"
     },
     "a560689": {
       "kind": "x24",
@@ -3788,7 +3789,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-11T00:00:33Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -3802,7 +3803,7 @@
       "stars": []
     },
     "65": {
-      "t": "2026-12-01T00:02:38Z",
+      "t": "2026-12-11T00:30:38Z",
       "stars": [
         "Phil Foden",
         "Rayan Cherki",
@@ -3828,7 +3829,7 @@
       ]
     },
     "81": {
-      "t": "2026-12-01T00:02:38Z",
+      "t": "2026-12-11T00:30:38Z",
       "stars": [
         "Rodri",
         "Pedri",
@@ -3854,7 +3855,7 @@
       ]
     },
     "64": {
-      "t": "2026-12-01T00:02:38Z",
+      "t": "2026-12-11T00:30:38Z",
       "stars": [
         "Florian Wirtz",
         "Bradley Barcola"
@@ -3917,7 +3918,7 @@
       "stars": []
     },
     "341": {
-      "t": "2026-12-01T00:02:38Z",
+      "t": "2026-12-11T00:30:38Z",
       "stars": []
     },
     "73": {
@@ -4125,14 +4126,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1736,
-  "llm_posts": 420,
+  "llm_calls": 1751,
+  "llm_posts": 421,
   "x_texts": [
-    "⏱️ Napoli et Club Brugge se quittent sur un match nul en Ligue des champions. Aucun vainqueur pour fanfaronner ce soir : ton joueur du match ?",
-    "⏱️ Aston Villa et PSG se neutralisent en Ligue des champions. Match nul au terme de la rencontre : quel joueur vous a le plus marqué ?",
-    "⏱️ Roma et Sporting CP se neutralisent en Ligue des champions. Pas de vainqueur au bout : quel joueur a le plus pesé dans cette rencontre ?",
-    "⏱️ Barça et Man City se partagent les points en Ligue des champions. Match nul, sans buteur précisé : quelle équipe vous a le plus convaincu ?",
-    "⏱️ En Ligue des champions, Bayern et Slavia Praha se partagent les points. Une affiche de gala sans vainqueur : qui a marqué la soirée ?",
     "⏱️ Napoli 2-1 Club Brugge ! Ton joueur du match ? 👇",
     "⏱️ Aston Villa 1-1 PSG ! Ton joueur du match ? 👇",
     "⏱️ Roma 0-0 Sporting CP en Ligue des champions. La tension est retombée sans faire trembler les filets. Qui a le mieux tenu son rang ?",
@@ -4157,6 +4153,11 @@
     "🔥 Liverpool reçoit Leeds United demain à 16h (heure de Paris) en Premier League. Alexander Isak, 7 buts, et Dominic Calvert-Lewin, 7 buts et 2 passes décisives, sont attendus. Qui repartira avec les points ?",
     "🔥 Paris FC débarque chez le PSG demain à 17h15 (heure de Paris), en Ligue 1 : Ferrán Torres (6 buts, 1 passe décisive) et Lassine Sinayoko (9 buts, 5 passes) seront à surveiller. Qui fera la différence ?",
     "🔥 Málaga accueille le Barça demain à 18h30 (heure de Paris) en Liga : Adrián (7 buts, 1 passe décisive), Raphinha (21 buts, 2 passes) et Lamine Yamal (12 buts, 11 passes) sont à surveiller. Qui fera trembler les filets ?",
-    "🔥 Man City-Chelsea, demain à 18h30 (heure de Paris) en Premier League : duel XXL, chaque détail comptera. Haaland (12 buts), Cherki (5 buts, 2 passes) et João Pedro (5 buts, 3 passes) sont à suivre. Qui marque ?"
+    "🔥 Man City-Chelsea, demain à 18h30 (heure de Paris) en Premier League : duel XXL, chaque détail comptera. Haaland (12 buts), Cherki (5 buts, 2 passes) et João Pedro (5 buts, 3 passes) sont à suivre. Qui marque ?",
+    "🚨 Dortmund × Augsburg : rendez-vous demain à 15h30 !",
+    "⚽ Premier League : Liverpool × Leeds United demain à 16h !",
+    "🔥 PSG × Paris FC demain à 17h15 !",
+    "🚨 Málaga × Barça : rendez-vous demain à 18h30 !",
+    "🔥 Man City-Chelsea, demain à 18h30 en Premier League : deux grosses équipes, zéro place pour souffler. Haaland (12 buts cette saison) et João Pedro (5 buts) seront à suivre. Qui trouvera la faille ?"
   ]
 }
