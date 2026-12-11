@@ -3841,7 +3841,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-11T14:30:37Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h564779": {
@@ -3854,7 +3854,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-11T14:30:37Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4191,11 +4191,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1796,
+  "llm_calls": 1802,
   "llm_posts": 430,
   "x_texts": [
-    "⏱️ Dortmund 2-1 Inter ! Dortmund s’impose en Ligue des champions. Les supporters de Dortmund peuvent savourer : qui a signé la prestation la plus marquante ?",
-    "⏱️ PSV 1-1 Atlético ! La Ligue des champions se conclut sur un partage des points. À qui va ton coup de cœur ?",
     "⏱️ Dortmund None-None Inter ! Ton joueur du match ? 👇",
     "⏱️ PSV None-None Atlético ! Ton joueur du match ? 👇",
     "🔥 Dortmund reçoit Augsburg en Bundesliga demain à 15h30 : une affiche qui mérite toute la lumière. Felix Kalu Nmecha, 6 buts, et Michael Gregoritsch, 7, seront à surveiller. Qui l’emporte ?",
@@ -4223,6 +4221,8 @@
     "🔥 C'est bientôt : PSG × Paris FC dans 1 heure !",
     "🔥 C'est bientôt : PSG × Paris FC dans 1 heure !",
     "⏰ Man City-Chelsea, choc de Premier League : coup d’envoi dans 1 heure, à 18h30. Erling Haaland (12 buts) et João Pedro (5 buts, 3 passes décisives) sont à surveiller. Qui gagne ?",
-    "⏰ Málaga-Barça en Liga : rendez-vous à 18h30, le coup d’envoi est dans 1 heure. Adrián compte 7 buts et 1 passe décisive, Raphinha 21 buts et 2 passes décisives, Lamine Yamal 12 buts et 11 passes décisives. Qui l’emporte ?"
+    "⏰ Málaga-Barça en Liga : rendez-vous à 18h30, le coup d’envoi est dans 1 heure. Adrián compte 7 buts et 1 passe décisive, Raphinha 21 buts et 2 passes décisives, Lamine Yamal 12 buts et 11 passes décisives. Qui l’emporte ?",
+    "🔥 C'est bientôt : Man City × Chelsea dans 1 heure !",
+    "🔥 C'est bientôt : Málaga × Barça dans 1 heure !"
   ]
 }
