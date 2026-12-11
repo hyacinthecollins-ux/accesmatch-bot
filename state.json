@@ -3675,12 +3675,12 @@
       "match_id": 565887,
       "label": "DORTMUND-AUGSBURG",
       "kickoff": "2026-12-12T14:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x565887-20261212.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-11T00:00:33Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560690": {
@@ -3702,12 +3702,12 @@
       "match_id": 560690,
       "label": "LIVERPOOL-LEEDS UNITED",
       "kickoff": "2026-12-12T15:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560690-20261212.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-11T00:00:33Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p559596": {
@@ -3729,12 +3729,12 @@
       "match_id": 559596,
       "label": "PSG-PARIS FC",
       "kickoff": "2026-12-12T16:15:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x559596-20261212.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-11T00:00:33Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p564779": {
@@ -3756,12 +3756,12 @@
       "match_id": 564779,
       "label": "MÁLAGA-BARÇA",
       "kickoff": "2026-12-12T17:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x564779-20261212.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-11T00:00:33Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560689": {
@@ -3784,12 +3784,12 @@
       "match_id": 560689,
       "label": "MAN CITY-CHELSEA",
       "kickoff": "2026-12-12T17:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560689-20261212.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-11T00:00:33Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4126,14 +4126,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1751,
-  "llm_posts": 421,
+  "llm_calls": 1766,
+  "llm_posts": 423,
   "x_texts": [
-    "⏱️ Napoli 2-1 Club Brugge ! Ton joueur du match ? 👇",
-    "⏱️ Aston Villa 1-1 PSG ! Ton joueur du match ? 👇",
-    "⏱️ Roma 0-0 Sporting CP en Ligue des champions. La tension est retombée sans faire trembler les filets. Qui a le mieux tenu son rang ?",
-    "⏱️ Barça 2-1 Man City ! Barça frappe fort et s’offre la victoire. Qui a fait basculer le match ?",
-    "⏱️ Bayern 3-5 Slavia Praha : le Slavia Praha repart avec la victoire au terme d’un score qui fait tourner les têtes. Qui a marqué cette soirée ?",
     "⏱️ Liverpool 1-2 Porto ! Porto fait plier Liverpool et repart avec la victoire. Le coup de sifflet final a dû faire du bruit : qui a marqué le match ?",
     "⏱️ Arsenal 2-4 Real Madrid ! Ton joueur du match ? 👇",
     "⏱️ Stuttgart 0-1 Lille ! Ton joueur du match ? 👇",
@@ -4158,6 +4153,11 @@
     "⚽ Premier League : Liverpool × Leeds United demain à 16h !",
     "🔥 PSG × Paris FC demain à 17h15 !",
     "🚨 Málaga × Barça : rendez-vous demain à 18h30 !",
-    "🔥 Man City-Chelsea, demain à 18h30 en Premier League : deux grosses équipes, zéro place pour souffler. Haaland (12 buts cette saison) et João Pedro (5 buts) seront à suivre. Qui trouvera la faille ?"
+    "🔥 Man City-Chelsea, demain à 18h30 en Premier League : deux grosses équipes, zéro place pour souffler. Haaland (12 buts cette saison) et João Pedro (5 buts) seront à suivre. Qui trouvera la faille ?",
+    "🔥 Dortmund reçoit Augsburg demain à 15h30 en Bundesliga : le décor est planté pour un grand rendez-vous. Guirassy (4 buts, 2 passes décisives) et Gregoritsch (7 buts) peuvent peser. Qui fera la différence ?",
+    "🔥 Liverpool-Leeds United en Premier League, demain à 16h (heure de Paris) : chaque ballon peut faire basculer l’affiche. Alexander Isak (7 buts) et Dominic Calvert-Lewin (7 buts, 2 passes décisives) à surveiller. Qui gagne ?",
+    "🔥 PSG × Paris FC demain à 17h15 !",
+    "🚨 Málaga × Barça : rendez-vous demain à 18h30 !",
+    "⚽ Premier League : Man City × Chelsea demain à 18h30 !"
   ]
 }
