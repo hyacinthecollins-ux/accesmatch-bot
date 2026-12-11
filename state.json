@@ -3797,12 +3797,12 @@
       "match_id": 565887,
       "label": "DORTMUND-AUGSBURG",
       "kickoff": "2026-12-12T14:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x565887-20261212.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-11T11:30:43Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4139,10 +4139,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1771,
-  "llm_posts": 424,
+  "llm_calls": 1774,
+  "llm_posts": 425,
   "x_texts": [
-    "⏱️ Stuttgart 0-1 Lille ! Ton joueur du match ? 👇",
     "⏱️ Liverpool 1-2 Porto. Porto frappe fort et repart vainqueur ! Liverpool tombe d’un but. Qui a fait la différence selon toi ?",
     "⏱️ Arsenal 2-4 Real Madrid ! Les Madrilènes repartent avec la victoire, Arsenal reste à quai. Qui t’a le plus marqué dans ce match ?",
     "⏱️ Stuttgart 0-1 Lille ! Ton joueur du match ? 👇",
@@ -4171,6 +4170,7 @@
     "🚨 Málaga × Barça : rendez-vous demain à 18h30 !",
     "⚽ Premier League : Man City × Chelsea demain à 18h30 !",
     "⏰ Dans 1h, Dortmund reçoit Augsburg en Bundesliga : coup d’envoi à 15h30 (heure de Paris). Felix Kalu Nmecha (6 buts) et Michael Gregoritsch (7) à surveiller. Qui gagne ? La sieste attendra.",
-    "⏰ Coup d'envoi dans 1 heure : Dortmund × Augsburg !"
+    "⏰ Coup d'envoi dans 1 heure : Dortmund × Augsburg !",
+    "⏰ Dortmund-Augsburg en Bundesliga : rendez-vous dans 1 heure, à 15h30. Guirassy (4 buts, 2 passes décisives) et Gregoritsch (7 buts) sont à surveiller. Les filets peuvent déjà s’inquiéter : ton buteur ?"
   ]
 }
