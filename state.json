@@ -3828,7 +3828,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-11T13:20:45Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4165,10 +4165,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1783,
-  "llm_posts": 427,
+  "llm_calls": 1785,
+  "llm_posts": 428,
   "x_texts": [
-    "⏱️ Dortmund 2-1 Inter ! Dortmund garde le dernier mot, les supporters peuvent savourer. À qui décernerais-tu le titre d’homme du match ?",
     "⏱️ PSV 1-1 Atlético. Aucun vainqueur au bout : les deux équipes se quittent dos à dos. Quel joueur t’a le plus convaincu ?",
     "⏱️ Liverpool 1-2 Porto ! Porto repart avec la victoire, Liverpool tombe à domicile. Le verdict est là : quel joueur mérite ton vote ?",
     "⏱️ Arsenal 2-4 Real Madrid ! Le Real Madrid repart vainqueur, Arsenal s’incline au terme d’un match fou. Quel joueur a mérité les applaudissements ?",
@@ -4197,6 +4196,7 @@
     "⏰ Dortmund-Augsburg en Bundesliga : rendez-vous dans 1 heure, à 15h30. Guirassy (4 buts, 2 passes décisives) et Gregoritsch (7 buts) sont à surveiller. Les filets peuvent déjà s’inquiéter : ton buteur ?",
     "⏰ Liverpool reçoit Leeds United en Premier League : coup d’envoi dans 1 heure, à 16h. Isak (7 buts), Szoboszlai (3 buts, 1 passe décisive) et Calvert-Lewin (7 buts) sont à surveiller. Alors, qui gagne ?",
     "⏰ Liverpool accueille Leeds United en Premier League : rendez-vous dans 1 heure, à 16h. Alexander Isak (7 buts) et Dominik Szoboszlai (3 buts, 1 passe décisive) auront les regards sur eux. Qui prend les points ?",
-    "🔥 C'est bientôt : Liverpool × Leeds United dans 1 heure !"
+    "🔥 C'est bientôt : Liverpool × Leeds United dans 1 heure !",
+    "⏰ PSG-Paris FC en Ligue 1 : coup d’envoi dans 1 heure, à 17h15. Ferrán Torres (6 buts, 1 passe décisive) et Lassine Sinayoko (9 buts, 5 passes décisives) sont attendus. Qui gagne ?"
   ]
 }
