@@ -3791,6 +3791,19 @@
       "created": "2026-12-11T00:00:33Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h565887": {
+      "kind": "x1",
+      "match_id": 565887,
+      "label": "DORTMUND-AUGSBURG",
+      "kickoff": "2026-12-12T14:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x565887-20261212.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-11T11:30:43Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
