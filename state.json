@@ -3830,6 +3830,32 @@
       "created": "2026-12-11T13:20:45Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h560689": {
+      "kind": "x1",
+      "match_id": 560689,
+      "label": "MAN CITY-CHELSEA",
+      "kickoff": "2026-12-12T17:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560689-20261212.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-11T14:30:37Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "h564779": {
+      "kind": "x1",
+      "match_id": 564779,
+      "label": "MÁLAGA-BARÇA",
+      "kickoff": "2026-12-12T17:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x564779-20261212.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-11T14:30:37Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
