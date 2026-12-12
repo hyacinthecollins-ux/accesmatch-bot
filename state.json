@@ -4002,7 +4002,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T08:30:29Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4347,10 +4347,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1851,
-  "llm_posts": 437,
+  "llm_calls": 1853,
+  "llm_posts": 438,
   "x_texts": [
-    "⏰ Dans 1h, Dortmund reçoit Augsburg en Bundesliga : coup d’envoi à 15h30 (heure de Paris). Felix Kalu Nmecha (6 buts) et Michael Gregoritsch (7) à surveiller. Qui gagne ? La sieste attendra.",
     "⏰ Coup d'envoi dans 1 heure : Dortmund × Augsburg !",
     "⏰ Dortmund-Augsburg en Bundesliga : rendez-vous dans 1 heure, à 15h30. Guirassy (4 buts, 2 passes décisives) et Gregoritsch (7 buts) sont à surveiller. Les filets peuvent déjà s’inquiéter : ton buteur ?",
     "⏰ Liverpool reçoit Leeds United en Premier League : coup d’envoi dans 1 heure, à 16h. Isak (7 buts), Szoboszlai (3 buts, 1 passe décisive) et Calvert-Lewin (7 buts) sont à surveiller. Alors, qui gagne ?",
@@ -4379,6 +4378,7 @@
     "🚨 Atlético × Valencia : rendez-vous demain à 14h !",
     "🔥 Arsenal × Bournemouth demain à 15h !",
     "🔥 Lyon × OM demain à 20h45 !",
-    "🔥 Napoli × AC Milan demain à 20h45 !"
+    "🔥 Napoli × AC Milan demain à 20h45 !",
+    "⏰ Lazio-Roma, coup d’envoi dans 1 heure à 12h30 ! Tijjani Noslin, 6 buts et 5 passes décisives, et Donyell Malen, 13 buts et 3 passes, sont à surveiller. Qui l’emporte ?"
   ]
 }
