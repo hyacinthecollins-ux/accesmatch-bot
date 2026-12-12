@@ -4041,7 +4041,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T16:40:38Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h559594": {
@@ -4054,7 +4054,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T16:50:27Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h558489": {
@@ -4067,7 +4067,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T16:50:27Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4412,12 +4412,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1880,
-  "llm_posts": 443,
+  "llm_calls": 1888,
+  "llm_posts": 446,
   "x_texts": [
-    "⏰ Málaga-Barça en Liga : rendez-vous à 18h30, le coup d’envoi est dans 1 heure. Adrián compte 7 buts et 1 passe décisive, Raphinha 21 buts et 2 passes décisives, Lamine Yamal 12 buts et 11 passes décisives. Qui l’emporte ?",
-    "🔥 C'est bientôt : Man City × Chelsea dans 1 heure !",
-    "🔥 C'est bientôt : Málaga × Barça dans 1 heure !",
     "🔥 C'est bientôt : Man City × Chelsea dans 1 heure !",
     "🔥 C'est bientôt : Málaga × Barça dans 1 heure !",
     "🔥 Demain à 12h30 (heure de Paris), Lazio-Roma en Serie A : Tijjani Noslin, 6 buts et 5 passes décisives, face à Donyell Malen, 13 buts et 3 passes. Le derby, ça ne se joue pas en pantoufles… Qui fera la différence ?",
@@ -4444,6 +4441,9 @@
     "⏰ Arsenal-Bournemouth, coup d’envoi dans 1 heure à 15h en Premier League ! Kai Havertz (4 buts, 1 passe) et Evanilson (6 buts, 5 passes) seront à surveiller. Qui gagne ?",
     "🚨 Arsenal × Bournemouth dans 1 heure (Premier League) !",
     "🚨 Arsenal × Bournemouth dans 1 heure (Premier League) !",
-    "⏱️ Dortmund 4-2 Augsburg, c’est terminé ! Dortmund s’offre une soirée de gala et fait parler la poudre. Quel moment du match t’a marqué ?"
+    "⏱️ Dortmund 4-2 Augsburg, c’est terminé ! Dortmund s’offre une soirée de gala et fait parler la poudre. Quel moment du match t’a marqué ?",
+    "⏱️ Dortmund 4-2 Augsburg : le score final d’une soirée de gala. Dortmund a transformé le match en feu d’artifice au tableau d’affichage. Quel joueur a marqué la rencontre ?",
+    "⏰ Lyon-OM, choc de Ligue 1 : coup d’envoi dans 1 heure, à 20h45 ! Ernest Nuamah (4 buts, 1 passe décisive) et Amine Gouiri (9 buts, 4 passes décisives) à surveiller. Qui gagne ?",
+    "⏰ Napoli-AC Milan, choc de Serie A : rendez-vous dans 1 heure, à 20h45 ! Kevin De Bruyne (4 buts, 1 passe décisive) et Adrien Rabiot (6 buts, 6 passes décisives) peuvent peser. Quel buteur ce soir ?"
   ]
 }
