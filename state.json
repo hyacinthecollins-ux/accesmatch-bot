@@ -4148,7 +4148,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T19:40:36Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "r560689": {
@@ -4162,7 +4162,8 @@
       "due": null,
       "created": "2026-12-12T19:50:28Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f560689": {
       "kind": "xr",
@@ -4174,7 +4175,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T19:50:28Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4519,11 +4520,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1922,
-  "llm_posts": 454,
+  "llm_calls": 1929,
+  "llm_posts": 455,
   "x_texts": [
-    "🔥 Lazio-Roma, demain à 12h30 (heure de Paris) en Serie A : Noslin (6 buts, 5 passes), Frattesi (5 buts) et Malen (13 buts, 3 passes) sont à surveiller. Alors, qui régale au derby ?",
-    "🚨 Atlético × Valencia : rendez-vous demain à 14h !",
     "🔥 Arsenal × Bournemouth demain à 15h !",
     "🔥 Lyon × OM demain à 20h45 !",
     "🔥 Napoli × AC Milan demain à 20h45 !",
@@ -4551,6 +4550,8 @@
     "⏱️ PSG 2-0 Paris FC ! Ton joueur du match ? 👇",
     "⏱️ PSG 2-0 Paris FC, victoire pour PSG ! La soirée se finit sans trembler. Qui a donné le ton selon toi ?",
     "⏱️ PSG 2-0 Paris FC : PSG signe une victoire nette, sans laisser Paris FC marquer. Le genre de soirée qui fait du bien. Qui t’a régalé ?",
-    "⏱️ Málaga 0-6 Barça. Barça a fait parler le tableau d’affichage : Málaga n’a pas trouvé la faille. Qui mérite les projecteurs ce soir ?"
+    "⏱️ Málaga 0-6 Barça. Barça a fait parler le tableau d’affichage : Málaga n’a pas trouvé la faille. Qui mérite les projecteurs ce soir ?",
+    "⏱️ Málaga 0-6 Barça ! Le coup de sifflet final tombe : Barça repart avec la victoire, et le tableau ne laisse aucun doute. Quel joueur retiens-tu ?",
+    "⏱️ Man City 3-3 Chelsea ! Ton joueur du match ? 👇"
   ]
 }
