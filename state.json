@@ -4123,6 +4123,32 @@
       "created": "2026-12-12T18:20:34Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r564779": {
+      "kind": "result",
+      "match_id": 564779,
+      "label": "MÁLAGA-BARÇA",
+      "kickoff": "2026-12-12T17:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r564779-20261212.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-12T19:40:36Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f564779": {
+      "kind": "xr",
+      "match_id": 564779,
+      "label": "MÁLAGA-BARÇA",
+      "kickoff": "2026-12-12T17:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr564779-20261212.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-12T19:40:36Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
