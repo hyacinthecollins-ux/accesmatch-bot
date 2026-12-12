@@ -4150,6 +4150,32 @@
       "created": "2026-12-12T19:40:36Z",
       "fails": 1,
       "design": "crests-v1"
+    },
+    "r560689": {
+      "kind": "result",
+      "match_id": 560689,
+      "label": "MAN CITY-CHELSEA",
+      "kickoff": "2026-12-12T17:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560689-20261212.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-12T19:50:28Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f560689": {
+      "kind": "xr",
+      "match_id": 560689,
+      "label": "MAN CITY-CHELSEA",
+      "kickoff": "2026-12-12T17:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr560689-20261212.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-12T19:50:28Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
