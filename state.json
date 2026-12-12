@@ -3867,7 +3867,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T00:00:45Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a564787": {
@@ -3880,7 +3880,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T00:00:45Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560688": {
@@ -3894,7 +3894,8 @@
       "due": null,
       "created": "2026-12-12T00:00:45Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560688": {
       "kind": "x24",
@@ -3906,7 +3907,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T00:00:45Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p565891": {
@@ -3920,7 +3921,8 @@
       "due": null,
       "created": "2026-12-12T00:00:45Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "p560683": {
       "kind": "preview",
@@ -3933,7 +3935,8 @@
       "due": null,
       "created": "2026-12-12T00:00:45Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "p559594": {
       "kind": "preview",
@@ -3946,7 +3949,8 @@
       "due": null,
       "created": "2026-12-12T00:00:45Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a559594": {
       "kind": "x24",
@@ -3958,7 +3962,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T00:00:45Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a558489": {
@@ -3971,7 +3975,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T00:00:45Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p564780": {
@@ -3985,7 +3989,8 @@
       "due": null,
       "created": "2026-12-12T00:00:45Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     }
   },
   "squads": {
@@ -4141,7 +4146,7 @@
       "stars": []
     },
     "110": {
-      "t": "2026-11-07T00:00:58Z",
+      "t": "2026-12-12T00:00:57Z",
       "stars": []
     },
     "354": {
@@ -4153,7 +4158,7 @@
       "stars": []
     },
     "98": {
-      "t": "2026-11-21T00:00:44Z",
+      "t": "2026-12-12T00:00:57Z",
       "stars": []
     },
     "546": {
@@ -4319,16 +4324,19 @@
     "84": {
       "t": "2026-12-11T00:00:46Z",
       "stars": []
+    },
+    "95": {
+      "t": "2026-12-12T00:00:57Z",
+      "stars": []
+    },
+    "1044": {
+      "t": "2026-12-12T00:00:57Z",
+      "stars": []
     }
   },
-  "llm_calls": 1808,
-  "llm_posts": 430,
+  "llm_calls": 1819,
+  "llm_posts": 435,
   "x_texts": [
-    "🔥 Dortmund reçoit Augsburg en Bundesliga demain à 15h30 : une affiche qui mérite toute la lumière. Felix Kalu Nmecha, 6 buts, et Michael Gregoritsch, 7, seront à surveiller. Qui l’emporte ?",
-    "🔥 Liverpool reçoit Leeds United demain à 16h (heure de Paris) en Premier League. Alexander Isak, 7 buts, et Dominic Calvert-Lewin, 7 buts et 2 passes décisives, sont attendus. Qui repartira avec les points ?",
-    "🔥 Paris FC débarque chez le PSG demain à 17h15 (heure de Paris), en Ligue 1 : Ferrán Torres (6 buts, 1 passe décisive) et Lassine Sinayoko (9 buts, 5 passes) seront à surveiller. Qui fera la différence ?",
-    "🔥 Málaga accueille le Barça demain à 18h30 (heure de Paris) en Liga : Adrián (7 buts, 1 passe décisive), Raphinha (21 buts, 2 passes) et Lamine Yamal (12 buts, 11 passes) sont à surveiller. Qui fera trembler les filets ?",
-    "🔥 Man City-Chelsea, demain à 18h30 (heure de Paris) en Premier League : duel XXL, chaque détail comptera. Haaland (12 buts), Cherki (5 buts, 2 passes) et João Pedro (5 buts, 3 passes) sont à suivre. Qui marque ?",
     "🚨 Dortmund × Augsburg : rendez-vous demain à 15h30 !",
     "⚽ Premier League : Liverpool × Leeds United demain à 16h !",
     "🔥 PSG × Paris FC demain à 17h15 !",
@@ -4353,6 +4361,11 @@
     "🔥 C'est bientôt : Man City × Chelsea dans 1 heure !",
     "🔥 C'est bientôt : Málaga × Barça dans 1 heure !",
     "🔥 C'est bientôt : Man City × Chelsea dans 1 heure !",
-    "🔥 C'est bientôt : Málaga × Barça dans 1 heure !"
+    "🔥 C'est bientôt : Málaga × Barça dans 1 heure !",
+    "🔥 Demain à 12h30 (heure de Paris), Lazio-Roma en Serie A : Tijjani Noslin, 6 buts et 5 passes décisives, face à Donyell Malen, 13 buts et 3 passes. Le derby, ça ne se joue pas en pantoufles… Qui fera la différence ?",
+    "🔥 Demain à 14h (heure de Paris), Atlético-Valencia en Liga : Álex Baena, 7 buts et 4 passes décisives, et Alejandro Grimaldo, 7 buts et 2 passes, seront à surveiller. Une affiche qui mérite le grand écran : qui l’emporte ?",
+    "🔥 Arsenal reçoit Bournemouth demain à 15h (heure de Paris) en Premier League. Kai Havertz (4 buts, 1 passe décisive) et Evanilson (6 buts, 5 passes) sont à surveiller. Qui repart avec le sourire ?",
+    "🔥 Lyon-OM, c’est le genre de rendez-vous où chaque duel compte. Demain à 20h45 (heure de Paris), en Ligue 1 : Ernest Nuamah (4 buts, 1 passe) et Amine Gouiri (9 buts, 4 passes) seront à surveiller. Qui fera la différence ?",
+    "🔥 Napoli reçoit AC Milan demain à 20h45 (heure de Paris) en Serie A : Kevin De Bruyne (4 buts, 1 passe décisive) et Rasmus Højlund (3 buts) sont attendus, face à Adrien Rabiot (6 buts, 6 passes). Qui fera la différence ?"
   ]
 }
