@@ -4108,7 +4108,8 @@
       "due": null,
       "created": "2026-12-12T18:20:34Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f559596": {
       "kind": "xr",
@@ -4120,7 +4121,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T18:20:34Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4465,10 +4466,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1909,
+  "llm_calls": 1912,
   "llm_posts": 451,
   "x_texts": [
-    "🚨 Atlético × Valencia : rendez-vous demain à 14h !",
     "🔥 Arsenal × Bournemouth demain à 15h !",
     "🔥 Lyon et l’OM se retrouvent demain à 20h45 (heure de Paris) en Ligue 1 : Ernest Nuamah (4 buts, 1 passe décisive) et Amine Gouiri (9 buts, 4 passes) sont attendus. Qui fera pencher ce choc ?",
     "🔥 Napoli × AC Milan demain à 20h45 !",
@@ -4497,6 +4497,7 @@
     "⏱️ Liverpool 0-0 Leeds United. Aucun but, aucun vainqueur : les deux équipes se neutralisent jusqu’au bout. Match fermé ou point bien pris ?",
     "⏰ Coup d'envoi dans 1 heure : Lyon × OM !",
     "🔥 C'est bientôt : Napoli × AC Milan dans 1 heure !",
-    "⏱️ Liverpool 0-0 Leeds United. Pas un but, pas de vainqueur : le verrou n’a jamais sauté. Quel joueur t’a le plus marqué ?"
+    "⏱️ Liverpool 0-0 Leeds United. Pas un but, pas de vainqueur : le verrou n’a jamais sauté. Quel joueur t’a le plus marqué ?",
+    "⏱️ PSG 2-0 Paris FC ! Ton joueur du match ? 👇"
   ]
 }
