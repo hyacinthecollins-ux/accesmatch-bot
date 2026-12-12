@@ -3991,6 +3991,19 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
+    },
+    "h558498": {
+      "kind": "x1",
+      "match_id": 558498,
+      "label": "LAZIO-ROMA",
+      "kickoff": "2026-12-13T11:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x558498-20261213.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-12T08:30:29Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
