@@ -4010,12 +4010,12 @@
       "match_id": 564787,
       "label": "ATLÉTICO-VALENCIA",
       "kickoff": "2026-12-13T13:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x564787-20261213.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-12T10:00:30Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4360,10 +4360,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1864,
-  "llm_posts": 440,
+  "llm_calls": 1868,
+  "llm_posts": 441,
   "x_texts": [
-    "🔥 C'est bientôt : Liverpool × Leeds United dans 1 heure !",
     "⏰ PSG-Paris FC en Ligue 1 : coup d’envoi dans 1 heure, à 17h15. Ferrán Torres (6 buts, 1 passe décisive) et Lassine Sinayoko (9 buts, 5 passes décisives) sont attendus. Qui gagne ?",
     "🔥 C'est bientôt : PSG × Paris FC dans 1 heure !",
     "🔥 C'est bientôt : PSG × Paris FC dans 1 heure !",
@@ -4392,6 +4391,7 @@
     "⏰ Le derby Lazio-Roma démarre dans 1 heure, à 12h30 ! Noslin (6 buts, 5 passes décisives) et Malen (13 buts, 3 passes) peuvent faire basculer la Serie A. Qui gagne ?",
     "🚨 Lazio × Roma dans 1 heure (Serie A) !",
     "⏰ Atlético-Valencia, coup d’envoi dans 1 heure à 14h ! Álex Baena et Alejandro Grimaldo sont à surveiller : 7 buts chacun en Liga, avec 4 passes pour Baena et 2 pour Grimaldo. Qui gagne ?",
-    "🔥 C'est bientôt : Atlético × Valencia dans 1 heure !"
+    "🔥 C'est bientôt : Atlético × Valencia dans 1 heure !",
+    "⏰ Atlético-Valencia, rendez-vous dans 1 heure à 14h en Liga ! Álex Baena (7 buts, 4 passes) et Alejandro Grimaldo (7 buts, 2 passes) sont attendus. Qui sortira le premier coup de pinceau ?"
   ]
 }
