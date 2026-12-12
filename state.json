@@ -3867,7 +3867,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T00:00:45Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a564787": {
@@ -3880,7 +3880,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T00:00:45Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p560688": {
@@ -3907,7 +3907,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T00:00:45Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p565891": {
@@ -3962,7 +3962,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T00:00:45Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a558489": {
@@ -3975,7 +3975,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T00:00:45Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p564780": {
@@ -4334,14 +4334,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1819,
-  "llm_posts": 435,
+  "llm_calls": 1835,
+  "llm_posts": 436,
   "x_texts": [
-    "🚨 Dortmund × Augsburg : rendez-vous demain à 15h30 !",
-    "⚽ Premier League : Liverpool × Leeds United demain à 16h !",
-    "🔥 PSG × Paris FC demain à 17h15 !",
-    "🚨 Málaga × Barça : rendez-vous demain à 18h30 !",
-    "🔥 Man City-Chelsea, demain à 18h30 en Premier League : deux grosses équipes, zéro place pour souffler. Haaland (12 buts cette saison) et João Pedro (5 buts) seront à suivre. Qui trouvera la faille ?",
     "🔥 Dortmund reçoit Augsburg demain à 15h30 en Bundesliga : le décor est planté pour un grand rendez-vous. Guirassy (4 buts, 2 passes décisives) et Gregoritsch (7 buts) peuvent peser. Qui fera la différence ?",
     "🔥 Liverpool-Leeds United en Premier League, demain à 16h (heure de Paris) : chaque ballon peut faire basculer l’affiche. Alexander Isak (7 buts) et Dominic Calvert-Lewin (7 buts, 2 passes décisives) à surveiller. Qui gagne ?",
     "🔥 PSG × Paris FC demain à 17h15 !",
@@ -4366,6 +4361,11 @@
     "🔥 Demain à 14h (heure de Paris), Atlético-Valencia en Liga : Álex Baena, 7 buts et 4 passes décisives, et Alejandro Grimaldo, 7 buts et 2 passes, seront à surveiller. Une affiche qui mérite le grand écran : qui l’emporte ?",
     "🔥 Arsenal reçoit Bournemouth demain à 15h (heure de Paris) en Premier League. Kai Havertz (4 buts, 1 passe décisive) et Evanilson (6 buts, 5 passes) sont à surveiller. Qui repart avec le sourire ?",
     "🔥 Lyon-OM, c’est le genre de rendez-vous où chaque duel compte. Demain à 20h45 (heure de Paris), en Ligue 1 : Ernest Nuamah (4 buts, 1 passe) et Amine Gouiri (9 buts, 4 passes) seront à surveiller. Qui fera la différence ?",
-    "🔥 Napoli reçoit AC Milan demain à 20h45 (heure de Paris) en Serie A : Kevin De Bruyne (4 buts, 1 passe décisive) et Rasmus Højlund (3 buts) sont attendus, face à Adrien Rabiot (6 buts, 6 passes). Qui fera la différence ?"
+    "🔥 Napoli reçoit AC Milan demain à 20h45 (heure de Paris) en Serie A : Kevin De Bruyne (4 buts, 1 passe décisive) et Rasmus Højlund (3 buts) sont attendus, face à Adrien Rabiot (6 buts, 6 passes). Qui fera la différence ?",
+    "⚽ Serie A : Lazio × Roma demain à 12h30 !",
+    "🚨 Atlético × Valencia : rendez-vous demain à 14h !",
+    "🔥 Arsenal × Bournemouth demain à 15h !",
+    "🔥 Lyon et l’OM se retrouvent demain à 20h45 (heure de Paris) en Ligue 1 : Ernest Nuamah (4 buts, 1 passe décisive) et Amine Gouiri (9 buts, 4 passes) sont attendus. Qui fera pencher ce choc ?",
+    "🔥 Napoli × AC Milan demain à 20h45 !"
   ]
 }
