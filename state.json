@@ -4036,12 +4036,12 @@
       "match_id": 565887,
       "label": "DORTMUND-AUGSBURG",
       "kickoff": "2026-12-12T14:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr565887-20261212.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-12T16:40:38Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h559594": {
@@ -4054,7 +4054,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T16:50:27Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h558489": {
@@ -4067,7 +4067,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T16:50:27Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "r560690": {
@@ -4081,7 +4081,8 @@
       "due": null,
       "created": "2026-12-12T17:00:29Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f560690": {
       "kind": "xr",
@@ -4093,7 +4094,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-12T17:00:29Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4438,13 +4439,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1888,
-  "llm_posts": 446,
+  "llm_calls": 1898,
+  "llm_posts": 449,
   "x_texts": [
-    "🔥 C'est bientôt : Man City × Chelsea dans 1 heure !",
-    "🔥 C'est bientôt : Málaga × Barça dans 1 heure !",
-    "🔥 Demain à 12h30 (heure de Paris), Lazio-Roma en Serie A : Tijjani Noslin, 6 buts et 5 passes décisives, face à Donyell Malen, 13 buts et 3 passes. Le derby, ça ne se joue pas en pantoufles… Qui fera la différence ?",
-    "🔥 Demain à 14h (heure de Paris), Atlético-Valencia en Liga : Álex Baena, 7 buts et 4 passes décisives, et Alejandro Grimaldo, 7 buts et 2 passes, seront à surveiller. Une affiche qui mérite le grand écran : qui l’emporte ?",
     "🔥 Arsenal reçoit Bournemouth demain à 15h (heure de Paris) en Premier League. Kai Havertz (4 buts, 1 passe décisive) et Evanilson (6 buts, 5 passes) sont à surveiller. Qui repart avec le sourire ?",
     "🔥 Lyon-OM, c’est le genre de rendez-vous où chaque duel compte. Demain à 20h45 (heure de Paris), en Ligue 1 : Ernest Nuamah (4 buts, 1 passe) et Amine Gouiri (9 buts, 4 passes) seront à surveiller. Qui fera la différence ?",
     "🔥 Napoli reçoit AC Milan demain à 20h45 (heure de Paris) en Serie A : Kevin De Bruyne (4 buts, 1 passe décisive) et Rasmus Højlund (3 buts) sont attendus, face à Adrien Rabiot (6 buts, 6 passes). Qui fera la différence ?",
@@ -4470,6 +4467,10 @@
     "⏱️ Dortmund 4-2 Augsburg, c’est terminé ! Dortmund s’offre une soirée de gala et fait parler la poudre. Quel moment du match t’a marqué ?",
     "⏱️ Dortmund 4-2 Augsburg : le score final d’une soirée de gala. Dortmund a transformé le match en feu d’artifice au tableau d’affichage. Quel joueur a marqué la rencontre ?",
     "⏰ Lyon-OM, choc de Ligue 1 : coup d’envoi dans 1 heure, à 20h45 ! Ernest Nuamah (4 buts, 1 passe décisive) et Amine Gouiri (9 buts, 4 passes décisives) à surveiller. Qui gagne ?",
-    "⏰ Napoli-AC Milan, choc de Serie A : rendez-vous dans 1 heure, à 20h45 ! Kevin De Bruyne (4 buts, 1 passe décisive) et Adrien Rabiot (6 buts, 6 passes décisives) peuvent peser. Quel buteur ce soir ?"
+    "⏰ Napoli-AC Milan, choc de Serie A : rendez-vous dans 1 heure, à 20h45 ! Kevin De Bruyne (4 buts, 1 passe décisive) et Adrien Rabiot (6 buts, 6 passes décisives) peuvent peser. Quel buteur ce soir ?",
+    "⏱️ Dortmund 4-2 Augsburg : quatre buts pour Dortmund, et une soirée qui avait des allures de grand rendez-vous. Le tableau parle fort ! Ton joueur du match ?",
+    "⏱️ Liverpool 0-0 Leeds United. Pas le moindre but, mais chaque occasion a pesé lourd. Un nul qui laisse les filets muets : qui t’a le plus convaincu ?",
+    "⏰ Coup d'envoi dans 1 heure : Lyon × OM !",
+    "⏰ Napoli-AC Milan, choc de Serie A : coup d’envoi dans 1 heure, à 20h45 ! Kevin De Bruyne (4 buts, 1 passe décisive), Rasmus Højlund (3 buts) et Adrien Rabiot (6 buts, 6 passes décisives) sont à surveiller. Qui gagne ?"
   ]
 }
