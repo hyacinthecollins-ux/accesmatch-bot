@@ -4275,12 +4275,12 @@
       "match_id": 560684,
       "label": "HULL CITY-TOTTENHAM",
       "kickoff": "2026-12-14T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560684-20261214.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-13T17:00:39Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4629,10 +4629,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1998,
+  "llm_calls": 2001,
   "llm_posts": 470,
   "x_texts": [
-    "⏱️ Liverpool 0-0 Leeds United. Pas un but, pas de vainqueur : le verrou n’a jamais sauté. Quel joueur t’a le plus marqué ?",
     "⏱️ PSG 2-0 Paris FC ! Ton joueur du match ? 👇",
     "⏱️ PSG 2-0 Paris FC, victoire pour PSG ! La soirée se finit sans trembler. Qui a donné le ton selon toi ?",
     "⏱️ PSG 2-0 Paris FC : PSG signe une victoire nette, sans laisser Paris FC marquer. Le genre de soirée qui fait du bien. Qui t’a régalé ?",
@@ -4661,6 +4660,7 @@
     "⏰ Juventus–Monza, le grand rendez-vous de Serie A approche : coup d’envoi dans 1 heure, à 20h45. Bremer et Nick Woltemade (3 buts chacun), Gustavo Varela (12) peuvent faire parler d’eux. Qui l’emporte ?",
     "⏰ Hull City–Tottenham, coup d’envoi dans 1 heure à 21h en Premier League ! McBurnie (6 buts, 3 passes), Belloumi (4 buts, 3 passes) et Maddison (3 buts) à surveiller. Qui gagne ?",
     "⏰ Juventus–Monza, une affiche de Serie A pour ouvrir la soirée : rendez-vous dans 1 heure, à 20h45. Bremer (3 buts) et Gustavo Varela (12) sont à surveiller. Qui gagne ?",
-    "⏰ Dans une heure, Hull City reçoit Tottenham en Premier League. Rendez-vous à 21h : Oliver McBurnie (6 buts, 3 passes), Mohamed Belloumi (4 buts, 3 passes) et James Maddison (3 buts) sont à surveiller. Qui l’emporte ?"
+    "⏰ Dans une heure, Hull City reçoit Tottenham en Premier League. Rendez-vous à 21h : Oliver McBurnie (6 buts, 3 passes), Mohamed Belloumi (4 buts, 3 passes) et James Maddison (3 buts) sont à surveiller. Qui l’emporte ?",
+    "🚨 Hull City × Tottenham dans 1 heure (Premier League) !"
   ]
 }
