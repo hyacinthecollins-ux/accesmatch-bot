@@ -4267,7 +4267,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-13T16:50:28Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h560684": {
@@ -4280,7 +4280,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-13T17:00:39Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4629,11 +4629,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1984,
-  "llm_posts": 466,
+  "llm_calls": 1991,
+  "llm_posts": 468,
   "x_texts": [
-    "⏰ Napoli-AC Milan, choc de Serie A : coup d’envoi dans 1 heure, à 20h45 ! Kevin De Bruyne (4 buts, 1 passe décisive), Rasmus Højlund (3 buts) et Adrien Rabiot (6 buts, 6 passes décisives) sont à surveiller. Qui gagne ?",
-    "⏱️ Liverpool 0-0 Leeds United. Aucun but, aucun vainqueur : les deux équipes se neutralisent jusqu’au bout. Match fermé ou point bien pris ?",
     "⏰ Coup d'envoi dans 1 heure : Lyon × OM !",
     "🔥 C'est bientôt : Napoli × AC Milan dans 1 heure !",
     "⏱️ Liverpool 0-0 Leeds United. Pas un but, pas de vainqueur : le verrou n’a jamais sauté. Quel joueur t’a le plus marqué ?",
@@ -4661,6 +4659,8 @@
     "⏱️ Arsenal 4-1 Bournemouth ! Arsenal signe une belle soirée, Bournemouth a trouvé la porte… mais pas la sortie. Qui t’a le plus convaincu ?",
     "⏱️ Arsenal 4-1 Bournemouth ! Ton joueur du match ? 👇",
     "⏱️ Arsenal 4-1 Bournemouth : Arsenal repart avec le sourire, Bournemouth avec un peu de lecture à faire au tableau. Qui a été le patron ?",
-    "⏰ Dans 1 heure, Juventus et Monza lancent leur duel de Serie A : coup d’envoi à 20h45. Bremer et Nick Woltemade (3 buts chacun) sont à surveiller, tout comme Gustavo Varela (12). Qui gagne ?"
+    "⏰ Dans 1 heure, Juventus et Monza lancent leur duel de Serie A : coup d’envoi à 20h45. Bremer et Nick Woltemade (3 buts chacun) sont à surveiller, tout comme Gustavo Varela (12). Qui gagne ?",
+    "⏰ Juventus–Monza, le grand rendez-vous de Serie A approche : coup d’envoi dans 1 heure, à 20h45. Bremer et Nick Woltemade (3 buts chacun), Gustavo Varela (12) peuvent faire parler d’eux. Qui l’emporte ?",
+    "⏰ Hull City–Tottenham, coup d’envoi dans 1 heure à 21h en Premier League ! McBurnie (6 buts, 3 passes), Belloumi (4 buts, 3 passes) et Maddison (3 buts) à surveiller. Qui gagne ?"
   ]
 }
