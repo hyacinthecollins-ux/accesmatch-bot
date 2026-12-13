@@ -4216,6 +4216,19 @@
       "created": "2026-12-13T13:40:27Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "f564787": {
+      "kind": "xr",
+      "match_id": 564787,
+      "label": "ATLÉTICO-VALENCIA",
+      "kickoff": "2026-12-13T13:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr564787-20261213.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-13T15:20:26Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
