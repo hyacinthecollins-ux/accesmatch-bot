@@ -4310,6 +4310,45 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
+    },
+    "r559594": {
+      "kind": "result",
+      "match_id": 559594,
+      "label": "LYON-OM",
+      "kickoff": "2026-12-13T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r559594-20261213.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-13T21:50:26Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f559594": {
+      "kind": "xr",
+      "match_id": 559594,
+      "label": "LYON-OM",
+      "kickoff": "2026-12-13T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr559594-20261213.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-13T21:50:26Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f558489": {
+      "kind": "xr",
+      "match_id": 558489,
+      "label": "NAPOLI-AC MILAN",
+      "kickoff": "2026-12-13T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr558489-20261213.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-13T21:50:26Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
