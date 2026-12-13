@@ -4350,6 +4350,19 @@
       "created": "2026-12-13T21:50:26Z",
       "fails": 1,
       "design": "crests-v1"
+    },
+    "r564780": {
+      "kind": "result",
+      "match_id": 564780,
+      "label": "REAL MADRID-OSASUNA",
+      "kickoff": "2026-12-13T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r564780-20261213.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-13T22:00:41Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
