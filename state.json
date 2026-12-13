@@ -4322,7 +4322,8 @@
       "due": null,
       "created": "2026-12-13T21:50:26Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f559594": {
       "kind": "xr",
@@ -4334,7 +4335,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-13T21:50:26Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "f558489": {
@@ -4347,7 +4348,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-13T21:50:26Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4696,11 +4697,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2001,
-  "llm_posts": 470,
+  "llm_calls": 2006,
+  "llm_posts": 472,
   "x_texts": [
-    "⏱️ PSG 2-0 Paris FC ! Ton joueur du match ? 👇",
-    "⏱️ PSG 2-0 Paris FC, victoire pour PSG ! La soirée se finit sans trembler. Qui a donné le ton selon toi ?",
     "⏱️ PSG 2-0 Paris FC : PSG signe une victoire nette, sans laisser Paris FC marquer. Le genre de soirée qui fait du bien. Qui t’a régalé ?",
     "⏱️ Málaga 0-6 Barça. Barça a fait parler le tableau d’affichage : Málaga n’a pas trouvé la faille. Qui mérite les projecteurs ce soir ?",
     "⏱️ Málaga 0-6 Barça ! Le coup de sifflet final tombe : Barça repart avec la victoire, et le tableau ne laisse aucun doute. Quel joueur retiens-tu ?",
@@ -4728,6 +4727,8 @@
     "⏰ Hull City–Tottenham, coup d’envoi dans 1 heure à 21h en Premier League ! McBurnie (6 buts, 3 passes), Belloumi (4 buts, 3 passes) et Maddison (3 buts) à surveiller. Qui gagne ?",
     "⏰ Juventus–Monza, une affiche de Serie A pour ouvrir la soirée : rendez-vous dans 1 heure, à 20h45. Bremer (3 buts) et Gustavo Varela (12) sont à surveiller. Qui gagne ?",
     "⏰ Dans une heure, Hull City reçoit Tottenham en Premier League. Rendez-vous à 21h : Oliver McBurnie (6 buts, 3 passes), Mohamed Belloumi (4 buts, 3 passes) et James Maddison (3 buts) sont à surveiller. Qui l’emporte ?",
-    "🚨 Hull City × Tottenham dans 1 heure (Premier League) !"
+    "🚨 Hull City × Tottenham dans 1 heure (Premier League) !",
+    "⏱️ Lyon 1-2 OM. L’OM repart avec la victoire, Lyon reste à quai : ce score va faire parler. Qui a fait basculer le match ?",
+    "⏱️ Napoli 1-1 AC Milan. Personne ne décroche l’autre au terme de ce duel : le partage des points est acté. Qui a le mieux résisté à la pression ?"
   ]
 }
