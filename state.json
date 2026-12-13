@@ -4296,6 +4296,19 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
+    },
+    "r560683": {
+      "kind": "result",
+      "match_id": 560683,
+      "label": "CRYSTAL PALACE-MAN UNITED",
+      "kickoff": "2026-12-13T19:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560683-20261213.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-13T21:00:31Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
