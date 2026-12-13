@@ -4282,6 +4282,19 @@
       "created": "2026-12-13T17:00:39Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r565891": {
+      "kind": "result",
+      "match_id": 565891,
+      "label": "HOFFENHEIM-BAYERN",
+      "kickoff": "2026-12-13T16:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r565891-20261213.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-13T18:40:42Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
