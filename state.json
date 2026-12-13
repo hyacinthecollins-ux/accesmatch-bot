@@ -4188,7 +4188,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-13T00:00:40Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a560684": {
@@ -4201,7 +4201,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-13T00:00:40Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4334,7 +4334,7 @@
       "stars": []
     },
     "73": {
-      "t": "2026-12-02T00:02:48Z",
+      "t": "2026-12-13T00:00:48Z",
       "stars": []
     },
     "15": {
@@ -4346,7 +4346,7 @@
       "stars": []
     },
     "322": {
-      "t": "2026-11-06T00:01:01Z",
+      "t": "2026-12-13T00:00:48Z",
       "stars": []
     },
     "531": {
@@ -4412,7 +4412,7 @@
       "stars": []
     },
     "109": {
-      "t": "2026-11-21T00:00:44Z",
+      "t": "2026-12-13T00:00:48Z",
       "stars": []
     },
     "454": {
@@ -4544,13 +4544,15 @@
     "1044": {
       "t": "2026-12-12T00:00:57Z",
       "stars": []
+    },
+    "5911": {
+      "t": "2026-12-13T00:00:48Z",
+      "stars": []
     }
   },
-  "llm_calls": 1938,
-  "llm_posts": 457,
+  "llm_calls": 1943,
+  "llm_posts": 459,
   "x_texts": [
-    "⏰ Lazio-Roma, coup d’envoi dans 1 heure à 12h30 ! Tijjani Noslin, 6 buts et 5 passes décisives, et Donyell Malen, 13 buts et 3 passes, sont à surveiller. Qui l’emporte ?",
-    "⏰ Le derby Lazio-Roma démarre dans 1 heure, à 12h30 ! Noslin (6 buts, 5 passes décisives) et Malen (13 buts, 3 passes) peuvent faire basculer la Serie A. Qui gagne ?",
     "🚨 Lazio × Roma dans 1 heure (Serie A) !",
     "⏰ Atlético-Valencia, coup d’envoi dans 1 heure à 14h ! Álex Baena et Alejandro Grimaldo sont à surveiller : 7 buts chacun en Liga, avec 4 passes pour Baena et 2 pour Grimaldo. Qui gagne ?",
     "🔥 C'est bientôt : Atlético × Valencia dans 1 heure !",
@@ -4578,6 +4580,8 @@
     "⏱️ Man City 3-3 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Málaga 0-6 Barça ! Ton joueur du match ? 👇",
     "⏱️ Man City 3-3 Chelsea. Les deux équipes se quittent dos à dos au terme d’un match sous haute tension. Qui t’a le plus convaincu ?",
-    "⏱️ Man City et Chelsea se quittent sur un match nul. Toute cette tension, et personne ne fait la différence : qui a le mieux tenu la pression ?"
+    "⏱️ Man City et Chelsea se quittent sur un match nul. Toute cette tension, et personne ne fait la différence : qui a le mieux tenu la pression ?",
+    "🔥 Demain à 20h45, heure de Paris, la Juventus reçoit Monza en Serie A : Bremer et Nick Woltemade, 3 buts chacun, sont attendus ; Gustavo Varela, lui, en compte 12. Qui fera trembler les filets ?",
+    "🔥 Demain à 21h (heure de Paris), Hull City reçoit Tottenham en Premier League. Oliver McBurnie (6 buts, 3 passes décisives), Mohamed Belloumi (4 buts, 3 passes) et James Maddison (3 buts) sont à surveiller. Qui l’emporte ?"
   ]
 }
