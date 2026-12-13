@@ -4256,6 +4256,19 @@
       "created": "2026-12-13T16:00:50Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h558496": {
+      "kind": "x1",
+      "match_id": 558496,
+      "label": "JUVENTUS-MONZA",
+      "kickoff": "2026-12-14T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x558496-20261214.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-13T16:50:28Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
