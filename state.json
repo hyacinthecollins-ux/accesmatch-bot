@@ -4308,7 +4308,8 @@
       "due": null,
       "created": "2026-12-13T21:00:31Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     }
   },
   "squads": {
