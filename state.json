@@ -4262,12 +4262,12 @@
       "match_id": 558496,
       "label": "JUVENTUS-MONZA",
       "kickoff": "2026-12-14T19:45:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x558496-20261214.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-13T16:50:28Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h560684": {
@@ -4280,7 +4280,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-13T17:00:39Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4629,11 +4629,9 @@
       "stars": []
     }
   },
-  "llm_calls": 1991,
-  "llm_posts": 468,
+  "llm_calls": 1998,
+  "llm_posts": 470,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Lyon × OM !",
-    "🔥 C'est bientôt : Napoli × AC Milan dans 1 heure !",
     "⏱️ Liverpool 0-0 Leeds United. Pas un but, pas de vainqueur : le verrou n’a jamais sauté. Quel joueur t’a le plus marqué ?",
     "⏱️ PSG 2-0 Paris FC ! Ton joueur du match ? 👇",
     "⏱️ PSG 2-0 Paris FC, victoire pour PSG ! La soirée se finit sans trembler. Qui a donné le ton selon toi ?",
@@ -4661,6 +4659,8 @@
     "⏱️ Arsenal 4-1 Bournemouth : Arsenal repart avec le sourire, Bournemouth avec un peu de lecture à faire au tableau. Qui a été le patron ?",
     "⏰ Dans 1 heure, Juventus et Monza lancent leur duel de Serie A : coup d’envoi à 20h45. Bremer et Nick Woltemade (3 buts chacun) sont à surveiller, tout comme Gustavo Varela (12). Qui gagne ?",
     "⏰ Juventus–Monza, le grand rendez-vous de Serie A approche : coup d’envoi dans 1 heure, à 20h45. Bremer et Nick Woltemade (3 buts chacun), Gustavo Varela (12) peuvent faire parler d’eux. Qui l’emporte ?",
-    "⏰ Hull City–Tottenham, coup d’envoi dans 1 heure à 21h en Premier League ! McBurnie (6 buts, 3 passes), Belloumi (4 buts, 3 passes) et Maddison (3 buts) à surveiller. Qui gagne ?"
+    "⏰ Hull City–Tottenham, coup d’envoi dans 1 heure à 21h en Premier League ! McBurnie (6 buts, 3 passes), Belloumi (4 buts, 3 passes) et Maddison (3 buts) à surveiller. Qui gagne ?",
+    "⏰ Juventus–Monza, une affiche de Serie A pour ouvrir la soirée : rendez-vous dans 1 heure, à 20h45. Bremer (3 buts) et Gustavo Varela (12) sont à surveiller. Qui gagne ?",
+    "⏰ Dans une heure, Hull City reçoit Tottenham en Premier League. Rendez-vous à 21h : Oliver McBurnie (6 buts, 3 passes), Mohamed Belloumi (4 buts, 3 passes) et James Maddison (3 buts) sont à surveiller. Qui l’emporte ?"
   ]
 }
