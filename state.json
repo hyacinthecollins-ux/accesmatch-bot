@@ -4330,12 +4330,12 @@
       "match_id": 559594,
       "label": "LYON-OM",
       "kickoff": "2026-12-13T19:45:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr559594-20261213.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-13T21:50:26Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "f558489": {
@@ -4343,12 +4343,12 @@
       "match_id": 558489,
       "label": "NAPOLI-AC MILAN",
       "kickoff": "2026-12-13T19:45:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr558489-20261213.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-13T21:50:26Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r564780": {
@@ -4711,11 +4711,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2011,
-  "llm_posts": 474,
+  "llm_calls": 2016,
+  "llm_posts": 476,
   "x_texts": [
-    "⏱️ Málaga 0-6 Barça ! Le coup de sifflet final tombe : Barça repart avec la victoire, et le tableau ne laisse aucun doute. Quel joueur retiens-tu ?",
-    "⏱️ Man City 3-3 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Málaga 0-6 Barça ! Ton joueur du match ? 👇",
     "⏱️ Man City 3-3 Chelsea. Les deux équipes se quittent dos à dos au terme d’un match sous haute tension. Qui t’a le plus convaincu ?",
     "⏱️ Man City et Chelsea se quittent sur un match nul. Toute cette tension, et personne ne fait la différence : qui a le mieux tenu la pression ?",
@@ -4743,6 +4741,8 @@
     "⏱️ Lyon 1-2 OM. L’OM repart avec la victoire, Lyon reste à quai : ce score va faire parler. Qui a fait basculer le match ?",
     "⏱️ Napoli 1-1 AC Milan. Personne ne décroche l’autre au terme de ce duel : le partage des points est acté. Qui a le mieux résisté à la pression ?",
     "⏱️ Lyon 1-2 OM : l’OM s’impose à Lyon et repart avec la victoire. Le score a tranché, mais qui a marqué les esprits ?",
-    "⏱️ Napoli 1-1 AC Milan. Le duel se referme sans vainqueur : personne n’a cédé jusqu’au bout. Quel joueur a le plus marqué la rencontre ?"
+    "⏱️ Napoli 1-1 AC Milan. Le duel se referme sans vainqueur : personne n’a cédé jusqu’au bout. Quel joueur a le plus marqué la rencontre ?",
+    "⏱️ Lyon 1-2 OM. OM prend le dessus, Lyon reste derrière au coup de sifflet final : ce score va laisser des débats. Qui mérite le titre de joueur du match ?",
+    "⏱️ Napoli 1-1 AC Milan. Le choc s’achève sans vainqueur, après une soirée sous tension. Qui t’a le plus convaincu ?"
   ]
 }
