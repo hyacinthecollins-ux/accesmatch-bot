@@ -4335,7 +4335,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-13T21:50:26Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "f558489": {
@@ -4348,7 +4348,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-13T21:50:26Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "r564780": {
@@ -4362,7 +4362,8 @@
       "due": null,
       "created": "2026-12-13T22:00:41Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     }
   },
   "squads": {
@@ -4710,11 +4711,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2006,
-  "llm_posts": 472,
+  "llm_calls": 2011,
+  "llm_posts": 474,
   "x_texts": [
-    "⏱️ PSG 2-0 Paris FC : PSG signe une victoire nette, sans laisser Paris FC marquer. Le genre de soirée qui fait du bien. Qui t’a régalé ?",
-    "⏱️ Málaga 0-6 Barça. Barça a fait parler le tableau d’affichage : Málaga n’a pas trouvé la faille. Qui mérite les projecteurs ce soir ?",
     "⏱️ Málaga 0-6 Barça ! Le coup de sifflet final tombe : Barça repart avec la victoire, et le tableau ne laisse aucun doute. Quel joueur retiens-tu ?",
     "⏱️ Man City 3-3 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Málaga 0-6 Barça ! Ton joueur du match ? 👇",
@@ -4742,6 +4741,8 @@
     "⏰ Dans une heure, Hull City reçoit Tottenham en Premier League. Rendez-vous à 21h : Oliver McBurnie (6 buts, 3 passes), Mohamed Belloumi (4 buts, 3 passes) et James Maddison (3 buts) sont à surveiller. Qui l’emporte ?",
     "🚨 Hull City × Tottenham dans 1 heure (Premier League) !",
     "⏱️ Lyon 1-2 OM. L’OM repart avec la victoire, Lyon reste à quai : ce score va faire parler. Qui a fait basculer le match ?",
-    "⏱️ Napoli 1-1 AC Milan. Personne ne décroche l’autre au terme de ce duel : le partage des points est acté. Qui a le mieux résisté à la pression ?"
+    "⏱️ Napoli 1-1 AC Milan. Personne ne décroche l’autre au terme de ce duel : le partage des points est acté. Qui a le mieux résisté à la pression ?",
+    "⏱️ Lyon 1-2 OM : l’OM s’impose à Lyon et repart avec la victoire. Le score a tranché, mais qui a marqué les esprits ?",
+    "⏱️ Napoli 1-1 AC Milan. Le duel se referme sans vainqueur : personne n’a cédé jusqu’au bout. Quel joueur a le plus marqué la rencontre ?"
   ]
 }
