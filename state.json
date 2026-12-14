@@ -4388,7 +4388,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-14T22:10:28Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4737,10 +4737,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2026,
+  "llm_calls": 2029,
   "llm_posts": 478,
   "x_texts": [
-    "🔥 Demain à 21h (heure de Paris), Hull City reçoit Tottenham en Premier League. Oliver McBurnie (6 buts, 3 passes décisives), Mohamed Belloumi (4 buts, 3 passes) et James Maddison (3 buts) sont à surveiller. Qui l’emporte ?",
     "🔥 Demain à 20h45 (heure de Paris), Juventus et Monza se retrouvent en Serie A. Bremer et Nick Woltemade comptent chacun 3 buts et 1 passe décisive ; Gustavo Varela en est à 12 buts. Qui trouvera la faille ?",
     "🚨 Hull City × Tottenham : rendez-vous demain à 21h !",
     "⚽ Serie A : Juventus × Monza demain à 20h45 !",
@@ -4769,6 +4768,7 @@
     "⏱️ Juventus 1-2 Monza : Monza repart avec la victoire, Juventus s’incline au terme d’un match qui ne lui a pas souri. Quel joueur du match ?",
     "⏱️ Juventus 1-2 Monza. Monza repart vainqueur, Juventus devra refaire le match dans les discussions : le coup de sifflet lance les débats. Quel joueur t’a marqué ?",
     "⏱️ Juventus 1-2 Monza ! Ton joueur du match ? 👇",
+    "⏱️ Hull City 2-0 Tottenham ! Ton joueur du match ? 👇",
     "⏱️ Hull City 2-0 Tottenham ! Ton joueur du match ? 👇"
   ]
 }
