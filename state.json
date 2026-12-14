@@ -4383,12 +4383,12 @@
       "match_id": 560684,
       "label": "HULL CITY-TOTTENHAM",
       "kickoff": "2026-12-14T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560684-20261214.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-14T22:10:28Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4737,10 +4737,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2029,
-  "llm_posts": 478,
+  "llm_calls": 2031,
+  "llm_posts": 479,
   "x_texts": [
-    "🔥 Demain à 20h45 (heure de Paris), Juventus et Monza se retrouvent en Serie A. Bremer et Nick Woltemade comptent chacun 3 buts et 1 passe décisive ; Gustavo Varela en est à 12 buts. Qui trouvera la faille ?",
     "🚨 Hull City × Tottenham : rendez-vous demain à 21h !",
     "⚽ Serie A : Juventus × Monza demain à 20h45 !",
     "🚨 Hull City × Tottenham : rendez-vous demain à 21h !",
@@ -4769,6 +4768,7 @@
     "⏱️ Juventus 1-2 Monza. Monza repart vainqueur, Juventus devra refaire le match dans les discussions : le coup de sifflet lance les débats. Quel joueur t’a marqué ?",
     "⏱️ Juventus 1-2 Monza ! Ton joueur du match ? 👇",
     "⏱️ Hull City 2-0 Tottenham ! Ton joueur du match ? 👇",
-    "⏱️ Hull City 2-0 Tottenham ! Ton joueur du match ? 👇"
+    "⏱️ Hull City 2-0 Tottenham ! Ton joueur du match ? 👇",
+    "⏱️ Hull City 2-0 Tottenham. Hull City transforme la tension en victoire, et Tottenham repart bredouille. Qui a le plus pesé dans ce match ?"
   ]
 }
