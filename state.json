@@ -4375,7 +4375,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-14T21:50:31Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4724,10 +4724,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2016,
-  "llm_posts": 476,
+  "llm_calls": 2018,
+  "llm_posts": 477,
   "x_texts": [
-    "⏱️ Málaga 0-6 Barça ! Ton joueur du match ? 👇",
     "⏱️ Man City 3-3 Chelsea. Les deux équipes se quittent dos à dos au terme d’un match sous haute tension. Qui t’a le plus convaincu ?",
     "⏱️ Man City et Chelsea se quittent sur un match nul. Toute cette tension, et personne ne fait la différence : qui a le mieux tenu la pression ?",
     "🔥 Demain à 20h45, heure de Paris, la Juventus reçoit Monza en Serie A : Bremer et Nick Woltemade, 3 buts chacun, sont attendus ; Gustavo Varela, lui, en compte 12. Qui fera trembler les filets ?",
@@ -4756,6 +4755,7 @@
     "⏱️ Lyon 1-2 OM : l’OM s’impose à Lyon et repart avec la victoire. Le score a tranché, mais qui a marqué les esprits ?",
     "⏱️ Napoli 1-1 AC Milan. Le duel se referme sans vainqueur : personne n’a cédé jusqu’au bout. Quel joueur a le plus marqué la rencontre ?",
     "⏱️ Lyon 1-2 OM. OM prend le dessus, Lyon reste derrière au coup de sifflet final : ce score va laisser des débats. Qui mérite le titre de joueur du match ?",
-    "⏱️ Napoli 1-1 AC Milan. Le choc s’achève sans vainqueur, après une soirée sous tension. Qui t’a le plus convaincu ?"
+    "⏱️ Napoli 1-1 AC Milan. Le choc s’achève sans vainqueur, après une soirée sous tension. Qui t’a le plus convaincu ?",
+    "⏱️ Juventus 1-2 Monza : Monza repart avec la victoire, Juventus s’incline au terme d’un match qui ne lui a pas souri. Quel joueur du match ?"
   ]
 }
