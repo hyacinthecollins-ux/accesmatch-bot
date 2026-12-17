@@ -4390,6 +4390,45 @@
       "created": "2026-12-14T22:10:28Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "p565894": {
+      "kind": "preview",
+      "match_id": 565894,
+      "label": "BAYERN-BREMEN",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/p565894-20261218.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-17T00:00:52Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "a565894": {
+      "kind": "x24",
+      "match_id": 565894,
+      "label": "BAYERN-BREMEN",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x565894-20261218.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-17T00:00:52Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "a558486": {
+      "kind": "x24",
+      "match_id": 558486,
+      "label": "LECCE-INTER",
+      "kickoff": "2026-12-18T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x558486-20261218.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-17T00:00:52Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
