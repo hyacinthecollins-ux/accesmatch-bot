@@ -4402,7 +4402,8 @@
       "due": null,
       "created": "2026-12-17T00:00:52Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a565894": {
       "kind": "x24",
@@ -4414,7 +4415,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-17T00:00:52Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a558486": {
@@ -4427,7 +4428,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-17T00:00:52Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4453,7 +4454,7 @@
       "stars": []
     },
     "5": {
-      "t": "2026-12-03T00:02:43Z",
+      "t": "2026-12-17T00:00:58Z",
       "stars": [
         "Jamal Musiala",
         "Harry Kane",
@@ -4664,7 +4665,7 @@
       "stars": []
     },
     "108": {
-      "t": "2026-12-04T00:02:44Z",
+      "t": "2026-12-17T00:00:58Z",
       "stars": []
     },
     "10": {
@@ -4774,13 +4775,21 @@
     "5911": {
       "t": "2026-12-13T00:00:48Z",
       "stars": []
+    },
+    "12": {
+      "t": "2026-12-17T00:00:58Z",
+      "stars": []
+    },
+    "5890": {
+      "t": "2026-12-17T00:00:58Z",
+      "stars": [
+        "Ali Dembele"
+      ]
     }
   },
-  "llm_calls": 2031,
-  "llm_posts": 479,
+  "llm_calls": 2035,
+  "llm_posts": 481,
   "x_texts": [
-    "🚨 Hull City × Tottenham : rendez-vous demain à 21h !",
-    "⚽ Serie A : Juventus × Monza demain à 20h45 !",
     "🚨 Hull City × Tottenham : rendez-vous demain à 21h !",
     "⏱️ Lazio s’impose 2-1 face à Roma. Dans ce derby, Lazio a eu le dernier mot ; Roma devra refaire le film. Qui mérite le titre d’homme du match ?",
     "⏱️ Lazio s’impose 2-1 face à Roma : le derby reste à la maison, le voisin repart avec le score en tête. Ton homme du match ?",
@@ -4808,6 +4817,8 @@
     "⏱️ Juventus 1-2 Monza ! Ton joueur du match ? 👇",
     "⏱️ Hull City 2-0 Tottenham ! Ton joueur du match ? 👇",
     "⏱️ Hull City 2-0 Tottenham ! Ton joueur du match ? 👇",
-    "⏱️ Hull City 2-0 Tottenham. Hull City transforme la tension en victoire, et Tottenham repart bredouille. Qui a le plus pesé dans ce match ?"
+    "⏱️ Hull City 2-0 Tottenham. Hull City transforme la tension en victoire, et Tottenham repart bredouille. Qui a le plus pesé dans ce match ?",
+    "🔥 Demain à 20h30, Bayern-Bremen en Bundesliga : chaque ballon comptera. Michael Olise (7 buts, 3 passes décisives) et Niclas Füllkrug (11 buts) à surveiller. Qui gagne ?",
+    "🔥 Lecce reçoit l’Inter demain à 20h45 en Serie A : Tiago Gabriel (2 buts, 1 passe décisive) et Marcus Thuram-Ulien (9 buts, 3 passes décisives) sont à surveiller. Qui fait la différence ?"
   ]
 }
