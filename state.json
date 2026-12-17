@@ -4454,7 +4454,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-17T16:50:41Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4813,10 +4813,9 @@
       ]
     }
   },
-  "llm_calls": 2058,
+  "llm_calls": 2061,
   "llm_posts": 485,
   "x_texts": [
-    "⏱️ Arsenal 4-1 Bournemouth ! Ton joueur du match ? 👇",
     "⏱️ Arsenal 4-1 Bournemouth : Arsenal repart avec le sourire, Bournemouth avec un peu de lecture à faire au tableau. Qui a été le patron ?",
     "⏰ Dans 1 heure, Juventus et Monza lancent leur duel de Serie A : coup d’envoi à 20h45. Bremer et Nick Woltemade (3 buts chacun) sont à surveiller, tout comme Gustavo Varela (12). Qui gagne ?",
     "⏰ Juventus–Monza, le grand rendez-vous de Serie A approche : coup d’envoi dans 1 heure, à 20h45. Bremer et Nick Woltemade (3 buts chacun), Gustavo Varela (12) peuvent faire parler d’eux. Qui l’emporte ?",
@@ -4845,6 +4844,7 @@
     "⏰ Plus qu’une heure avant Bayern-Bremen : coup d’envoi à 20h30 (heure de Paris) en Bundesliga. Olise (7 buts, 3 passes), Díaz (4 buts, 1 passe) et Füllkrug (11 buts, 1 passe) à surveiller. Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Bayern × Bremen !",
     "⏰ Coup d'envoi dans 1 heure : Bayern × Bremen !",
-    "⏰ Lecce reçoit l’Inter dans 1 heure, coup d’envoi à 20h45 à Paris en Serie A. Tiago Gabriel (2 buts, 1 passe) et Marcus Thuram-Ulien (9 buts, 3 passes) sont à suivre. Votre buteur ?"
+    "⏰ Lecce reçoit l’Inter dans 1 heure, coup d’envoi à 20h45 à Paris en Serie A. Tiago Gabriel (2 buts, 1 passe) et Marcus Thuram-Ulien (9 buts, 3 passes) sont à suivre. Votre buteur ?",
+    "🔥 C'est bientôt : Lecce × Inter dans 1 heure !"
   ]
 }
