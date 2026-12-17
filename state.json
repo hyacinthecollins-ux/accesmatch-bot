@@ -4430,6 +4430,19 @@
       "created": "2026-12-17T00:00:52Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h565894": {
+      "kind": "x1",
+      "match_id": 565894,
+      "label": "BAYERN-BREMEN",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x565894-20261218.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-17T16:30:54Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
