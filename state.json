@@ -4628,6 +4628,32 @@
       "created": "2026-12-18T16:50:41Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r565894": {
+      "kind": "result",
+      "match_id": 565894,
+      "label": "BAYERN-BREMEN",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r565894-20261218.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-18T21:30:45Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f565894": {
+      "kind": "xr",
+      "match_id": 565894,
+      "label": "BAYERN-BREMEN",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr565894-20261218.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-18T21:30:45Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
