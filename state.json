@@ -4582,12 +4582,12 @@
       "match_id": 560696,
       "label": "MAN CITY-HULL CITY",
       "kickoff": "2026-12-19T15:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560696-20261219.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-18T12:00:40Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4954,10 +4954,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2123,
-  "llm_posts": 496,
+  "llm_calls": 2127,
+  "llm_posts": 497,
   "x_texts": [
-    "🔥 Les nerfs seront mis à l’épreuve : Bayern reçoit Bremen demain à 20h30 (heure de Paris) en Bundesliga. Michael Olise (7 buts, 3 passes décisives) et Niclas Füllkrug (11 buts) à surveiller. Qui trouvera la faille ?",
     "🔥 Lecce × Inter demain à 20h45 !",
     "🔥 À Munich, Bayern et Bremen se retrouvent demain à 20h30 (heure de Paris) en Bundesliga. Michael Olise (7 buts, 3 passes décisives) et Niclas Füllkrug (11 buts) sont attendus. Qui repart avec la victoire ?",
     "🔥 Lecce × Inter demain à 20h45 !",
@@ -4986,6 +4985,7 @@
     "⏰ Coup d'envoi dans 1 heure : Leverkusen × Frankfurt !",
     "⏰ Coup d'envoi dans 1 heure : Leverkusen × Frankfurt !",
     "⏰ Man City-Hull City, grand rendez-vous de Premier League : coup d’envoi dans 1 heure, à 16h. Erling Haaland (13 buts) et Rayan Cherki (5 buts, 2 passes décisives) sont attendus. Qui gagne ?",
-    "🚨 Man City × Hull City dans 1 heure (Premier League) !"
+    "🚨 Man City × Hull City dans 1 heure (Premier League) !",
+    "⏰ Soirée de gala en Premier League : Man City reçoit Hull City dans 1 heure, à 16h. Haaland (13 buts) et Cherki (5 buts, 2 passes décisives) sont attendus, McBurnie aussi (7 buts, 3 passes décisives). Qui gagne ?"
   ]
 }
