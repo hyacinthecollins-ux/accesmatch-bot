@@ -4595,12 +4595,12 @@
       "match_id": 558479,
       "label": "AC MILAN-COMO 1907",
       "kickoff": "2026-12-19T17:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x558479-20261219.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-18T14:00:46Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4967,10 +4967,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2134,
+  "llm_calls": 2137,
   "llm_posts": 499,
   "x_texts": [
-    "🔥 Lecce × Inter demain à 20h45 !",
     "⏰ Plus qu’une heure avant Bayern-Bremen : coup d’envoi à 20h30 (heure de Paris) en Bundesliga. Olise (7 buts, 3 passes), Díaz (4 buts, 1 passe) et Füllkrug (11 buts, 1 passe) à surveiller. Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Bayern × Bremen !",
     "⏰ Coup d'envoi dans 1 heure : Bayern × Bremen !",
@@ -4999,6 +4998,7 @@
     "🚨 Man City × Hull City dans 1 heure (Premier League) !",
     "⏰ Soirée de gala en Premier League : Man City reçoit Hull City dans 1 heure, à 16h. Haaland (13 buts) et Cherki (5 buts, 2 passes décisives) sont attendus, McBurnie aussi (7 buts, 3 passes décisives). Qui gagne ?",
     "🚨 AC Milan reçoit Como 1907 : rendez-vous dans 1 heure, à 18h, en Serie A ! Rabiot (6 buts, 6 passes décisives) et Douvikas (7 buts, 1 passe décisive) sont attendus. Qui gagne ?",
-    "⏰ À 18h, AC Milan reçoit Como 1907 en Serie A : le coup d’envoi approche, plus qu’une heure. Cisse (6 buts), Rabiot (6 buts, 6 passes) et Douvikas (7 buts, 1 passe) sont à l’affiche. Qui gagne ?"
+    "⏰ À 18h, AC Milan reçoit Como 1907 en Serie A : le coup d’envoi approche, plus qu’une heure. Cisse (6 buts), Rabiot (6 buts, 6 passes) et Douvikas (7 buts, 1 passe) sont à l’affiche. Qui gagne ?",
+    "🔥 C'est bientôt : AC Milan × Como 1907 dans 1 heure !"
   ]
 }
