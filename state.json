@@ -4563,6 +4563,19 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
+    },
+    "h565896": {
+      "kind": "x1",
+      "match_id": 565896,
+      "label": "LEVERKUSEN-FRANKFURT",
+      "kickoff": "2026-12-19T14:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x565896-20261219.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-18T11:31:01Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
