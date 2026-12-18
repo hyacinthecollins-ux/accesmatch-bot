@@ -4467,7 +4467,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-18T00:00:56Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560696": {
@@ -4481,7 +4481,8 @@
       "due": null,
       "created": "2026-12-18T00:00:56Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560696": {
       "kind": "x24",
@@ -4493,7 +4494,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-18T00:00:56Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a558479": {
@@ -4506,7 +4507,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-18T00:00:56Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560700": {
@@ -4520,7 +4521,8 @@
       "due": null,
       "created": "2026-12-18T00:00:56Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560700": {
       "kind": "x24",
@@ -4532,7 +4534,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-18T00:00:56Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a558481": {
@@ -4545,7 +4547,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-18T00:00:56Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p564793": {
@@ -4559,7 +4561,8 @@
       "due": null,
       "created": "2026-12-18T00:00:56Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     }
   },
   "squads": {
@@ -4665,10 +4668,8 @@
       "stars": []
     },
     "100": {
-      "t": "2026-12-07T00:02:39Z",
-      "stars": [
-        "Anass Salah-Eddine"
-      ]
+      "t": "2026-12-18T00:01:07Z",
+      "stars": []
     },
     "1899": {
       "t": "2026-11-03T00:01:11Z",
@@ -4747,8 +4748,10 @@
       "stars": []
     },
     "3": {
-      "t": "2026-12-04T00:02:44Z",
-      "stars": []
+      "t": "2026-12-18T00:01:07Z",
+      "stars": [
+        "Guela Doué"
+      ]
     },
     "29": {
       "t": "2026-12-03T00:02:43Z",
@@ -4915,16 +4918,19 @@
       "stars": [
         "Ali Dembele"
       ]
+    },
+    "19": {
+      "t": "2026-12-18T00:01:07Z",
+      "stars": []
+    },
+    "7397": {
+      "t": "2026-12-18T00:01:07Z",
+      "stars": []
     }
   },
-  "llm_calls": 2064,
-  "llm_posts": 485,
+  "llm_calls": 2080,
+  "llm_posts": 490,
   "x_texts": [
-    "⏰ Dans 1 heure, Juventus et Monza lancent leur duel de Serie A : coup d’envoi à 20h45. Bremer et Nick Woltemade (3 buts chacun) sont à surveiller, tout comme Gustavo Varela (12). Qui gagne ?",
-    "⏰ Juventus–Monza, le grand rendez-vous de Serie A approche : coup d’envoi dans 1 heure, à 20h45. Bremer et Nick Woltemade (3 buts chacun), Gustavo Varela (12) peuvent faire parler d’eux. Qui l’emporte ?",
-    "⏰ Hull City–Tottenham, coup d’envoi dans 1 heure à 21h en Premier League ! McBurnie (6 buts, 3 passes), Belloumi (4 buts, 3 passes) et Maddison (3 buts) à surveiller. Qui gagne ?",
-    "⏰ Juventus–Monza, une affiche de Serie A pour ouvrir la soirée : rendez-vous dans 1 heure, à 20h45. Bremer (3 buts) et Gustavo Varela (12) sont à surveiller. Qui gagne ?",
-    "⏰ Dans une heure, Hull City reçoit Tottenham en Premier League. Rendez-vous à 21h : Oliver McBurnie (6 buts, 3 passes), Mohamed Belloumi (4 buts, 3 passes) et James Maddison (3 buts) sont à surveiller. Qui l’emporte ?",
     "🚨 Hull City × Tottenham dans 1 heure (Premier League) !",
     "⏱️ Lyon 1-2 OM. L’OM repart avec la victoire, Lyon reste à quai : ce score va faire parler. Qui a fait basculer le match ?",
     "⏱️ Napoli 1-1 AC Milan. Personne ne décroche l’autre au terme de ce duel : le partage des points est acté. Qui a le mieux résisté à la pression ?",
@@ -4949,6 +4955,11 @@
     "⏰ Coup d'envoi dans 1 heure : Bayern × Bremen !",
     "⏰ Lecce reçoit l’Inter dans 1 heure, coup d’envoi à 20h45 à Paris en Serie A. Tiago Gabriel (2 buts, 1 passe) et Marcus Thuram-Ulien (9 buts, 3 passes) sont à suivre. Votre buteur ?",
     "🔥 C'est bientôt : Lecce × Inter dans 1 heure !",
-    "🔥 C'est bientôt : Lecce × Inter dans 1 heure !"
+    "🔥 C'est bientôt : Lecce × Inter dans 1 heure !",
+    "🔥 Leverkusen reçoit Frankfurt demain à 15h30 (heure de Paris) en Bundesliga : Patrik Schick (13 buts, 2 passes) et Younes Ebnoutalib (8 buts, 2 passes) sont à surveiller. Qui l’emporte ?",
+    "🔥 Demain à 16h (heure de Paris), Man City reçoit Hull City en Premier League. Haaland (13 buts), Cherki (5 buts, 2 passes décisives) et McBurnie (7 buts, 3 passes décisives) sont à suivre. Vous voyez quel score ?",
+    "🔥 L’AC Milan et Como 1907 se retrouvent demain à 18h (heure de Paris) en Serie A. Alphadjo Cisse (6 buts) et Nico Paz (4 buts, 5 passes) seront à surveiller. Qui fera la différence ?",
+    "🔥 Liverpool reçoit Tottenham demain à 18h30 (heure de Paris) en Premier League. Alexander Isak (7 buts) et Dominik Szoboszlai (3 buts, 1 passe décisive) peuvent faire basculer ce choc. Qui prend les trois points ?",
+    "🔥 Demain à 20h45 (heure de Paris), Roma reçoit Juventus en Serie A : Malen (14 buts, 3 passes) et Soule (5 buts, 3 passes) attendus, Woltemade (4 buts, 1 passe) à surveiller. Qui fait pencher ce choc ?"
   ]
 }
