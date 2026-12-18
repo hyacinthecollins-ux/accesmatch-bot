@@ -4615,6 +4615,19 @@
       "created": "2026-12-18T14:30:56Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h558481": {
+      "kind": "x1",
+      "match_id": 558481,
+      "label": "ROMA-JUVENTUS",
+      "kickoff": "2026-12-19T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x558481-20261219.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-18T16:50:41Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
