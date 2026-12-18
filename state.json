@@ -4576,6 +4576,19 @@
       "created": "2026-12-18T11:31:01Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h560696": {
+      "kind": "x1",
+      "match_id": 560696,
+      "label": "MAN CITY-HULL CITY",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560696-20261219.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-18T12:00:40Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
