@@ -4602,6 +4602,19 @@
       "created": "2026-12-18T14:00:46Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h560700": {
+      "kind": "x1",
+      "match_id": 560700,
+      "label": "LIVERPOOL-TOTTENHAM",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560700-20261219.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-18T14:30:56Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
