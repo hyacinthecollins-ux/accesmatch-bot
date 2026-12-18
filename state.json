@@ -4574,7 +4574,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-18T11:31:01Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4941,10 +4941,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2109,
-  "llm_posts": 494,
+  "llm_calls": 2111,
+  "llm_posts": 495,
   "x_texts": [
-    "⏱️ Hull City 2-0 Tottenham ! Ton joueur du match ? 👇",
     "⏱️ Hull City 2-0 Tottenham ! Ton joueur du match ? 👇",
     "⏱️ Hull City 2-0 Tottenham. Hull City transforme la tension en victoire, et Tottenham repart bredouille. Qui a le plus pesé dans ce match ?",
     "🔥 Demain à 20h30, Bayern-Bremen en Bundesliga : chaque ballon comptera. Michael Olise (7 buts, 3 passes décisives) et Niclas Füllkrug (11 buts) à surveiller. Qui gagne ?",
@@ -4973,6 +4972,7 @@
     "🔥 Man City × Hull City demain à 16h !",
     "🔥 AC Milan × Como 1907 demain à 18h !",
     "🔥 Liverpool-Tottenham, demain à 18h30 : duel sous haute pression en Premier League ! Alexander Isak, 7 buts, et James Maddison, 3 buts, sont à surveiller. Qui repart avec la victoire ?",
-    "🔥 Roma-Juventus, demain à 20h45 (heure de Paris) : la Serie A nous sert un choc qui se joue aussi dans les détails. Donyell Malen, 14 buts, et Nick Woltemade, 4 buts, sont attendus. Qui fait la différence ?"
+    "🔥 Roma-Juventus, demain à 20h45 (heure de Paris) : la Serie A nous sert un choc qui se joue aussi dans les détails. Donyell Malen, 14 buts, et Nick Woltemade, 4 buts, sont attendus. Qui fait la différence ?",
+    "⏰ Leverkusen-F​​rankfurt, grand rendez-vous de Bundesliga : coup d’envoi dans 1 heure, à 15h30. Patrik Schick (13 buts), Younes Ebnoutalib (8) et Jonathan Burkardt (6) sont à surveiller. Qui gagne ?"
   ]
 }
