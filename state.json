@@ -4653,7 +4653,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-18T21:30:45Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -5020,10 +5020,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2154,
-  "llm_posts": 503,
+  "llm_calls": 2156,
+  "llm_posts": 504,
   "x_texts": [
-    "🔥 Demain à 16h (heure de Paris), Man City reçoit Hull City en Premier League. Haaland (13 buts), Cherki (5 buts, 2 passes décisives) et McBurnie (7 buts, 3 passes décisives) sont à suivre. Vous voyez quel score ?",
     "🔥 L’AC Milan et Como 1907 se retrouvent demain à 18h (heure de Paris) en Serie A. Alphadjo Cisse (6 buts) et Nico Paz (4 buts, 5 passes) seront à surveiller. Qui fera la différence ?",
     "🔥 Liverpool reçoit Tottenham demain à 18h30 (heure de Paris) en Premier League. Alexander Isak (7 buts) et Dominik Szoboszlai (3 buts, 1 passe décisive) peuvent faire basculer ce choc. Qui prend les trois points ?",
     "🔥 Demain à 20h45 (heure de Paris), Roma reçoit Juventus en Serie A : Malen (14 buts, 3 passes) et Soule (5 buts, 3 passes) attendus, Woltemade (4 buts, 1 passe) à surveiller. Qui fait pencher ce choc ?",
@@ -5052,6 +5051,7 @@
     "⏰ Roma-Juventus, grand rendez-vous de Serie A : coup d’envoi dans 1 heure, à 20h45 ! Donyell Malen (14 buts, 3 passes décisives) et Nick Woltemade (4 buts, 1 passe décisive) à surveiller. Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Roma × Juventus !",
     "⏰ Coup d'envoi dans 1 heure : Roma × Juventus !",
-    "⏱️ Bayern s’impose 2-0 face à Bremen au terme d’un match sous tension. Une victoire nette pour Bayern, qui a su faire parler son sang-froid. Qui mérite le titre d’homme du match ?"
+    "⏱️ Bayern s’impose 2-0 face à Bremen au terme d’un match sous tension. Une victoire nette pour Bayern, qui a su faire parler son sang-froid. Qui mérite le titre d’homme du match ?",
+    "⏱️ Bayern l’emporte 2-0 face à Bremen. Le tableau d’affichage a tranché, la soirée tourne au calme pour les Bavarois. Qui t’a le plus marqué ?"
   ]
 }
