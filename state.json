@@ -4833,12 +4833,12 @@
       "match_id": 560696,
       "label": "MAN CITY-HULL CITY",
       "kickoff": "2026-12-19T15:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560696-20261219.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-19T17:23:40Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -5217,10 +5217,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2247,
+  "llm_calls": 2251,
   "llm_posts": 526,
   "x_texts": [
-    "⏱️ Lecce s’incline 1-5 face à Inter. Inter a imposé son tempo, et Lecce a vécu une soirée à oublier. Qui t’a régalé dans ce match ?",
     "🔥 Demain à 16h15, heure de Paris : Celta-Atlético en Liga. Ferran Jutglà et Pablo Duran (3 buts chacun) face à Álex Baena (7 buts, 4 passes décisives). Qui fera basculer l’affiche ?",
     "🔥 Arsenal-Man United, c’est demain à 17h30 (heure de Paris) en Premier League : deux géants face à face. Kai Havertz (5 buts, 1 passe décisive) et Bruno Fernandes (5 buts, 4 passes) à surveiller. Qui fera la différence ?",
     "🔥 Atalanta-Napoli, demain à 20h45 (heure de Paris) en Serie A : Nikola Krstović (10 buts, 2 passes) et Eljif Elmas (4 buts, 1 passe) face à Kevin De Bruyne (4 buts, 2 passes). Qui sortira le grand jeu ?",
@@ -5249,6 +5248,7 @@
     "⏰ Coup d'envoi dans 1 heure : Deportivo × Real Madrid !",
     "⏰ Coup d'envoi dans 1 heure : Deportivo × Real Madrid !",
     "⏱️ Man City s’impose 2-1 face à Hull City. Un succès au bout du compte, les supporters peuvent souffler ! Qui t’a le plus convaincu ?",
-    "⏱️ Man City et Hull City se quittent sur un match nul. Deux équipes dos à dos, personne ne prend le dessus. Ton joueur du match ?"
+    "⏱️ Man City et Hull City se quittent sur un match nul. Deux équipes dos à dos, personne ne prend le dessus. Ton joueur du match ?",
+    "⏱️ Man City 2-1 Hull City ! Ton joueur du match ? 👇"
   ]
 }
