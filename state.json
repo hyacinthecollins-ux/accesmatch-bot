@@ -4851,7 +4851,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-19T19:11:00Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -5230,10 +5230,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2254,
-  "llm_posts": 527,
+  "llm_calls": 2256,
+  "llm_posts": 528,
   "x_texts": [
-    "🔥 Arsenal-Man United, c’est demain à 17h30 (heure de Paris) en Premier League : deux géants face à face. Kai Havertz (5 buts, 1 passe décisive) et Bruno Fernandes (5 buts, 4 passes) à surveiller. Qui fera la différence ?",
     "🔥 Atalanta-Napoli, demain à 20h45 (heure de Paris) en Serie A : Nikola Krstović (10 buts, 2 passes) et Eljif Elmas (4 buts, 1 passe) face à Kevin De Bruyne (4 buts, 2 passes). Qui sortira le grand jeu ?",
     "🔥 Le Deportivo reçoit le Real Madrid demain à 21h (heure de Paris) en Liga. Aubameyang (7 buts, 2 passes décisives) et Mbappé (15 buts, 3 passes décisives) à surveiller. Qui fera trembler les filets ?",
     "⚽ Liga : Celta × Atlético demain à 16h15 !",
@@ -5262,6 +5261,7 @@
     "⏱️ Man City s’impose 2-1 face à Hull City. Un succès au bout du compte, les supporters peuvent souffler ! Qui t’a le plus convaincu ?",
     "⏱️ Man City et Hull City se quittent sur un match nul. Deux équipes dos à dos, personne ne prend le dessus. Ton joueur du match ?",
     "⏱️ Man City 2-1 Hull City ! Ton joueur du match ? 👇",
-    "⏱️ AC Milan 1-1 Como 1907 : personne ne lâche, les deux équipes se partagent les points. Le débat reste ouvert : qui t’a convaincu ?"
+    "⏱️ AC Milan 1-1 Como 1907 : personne ne lâche, les deux équipes se partagent les points. Le débat reste ouvert : qui t’a convaincu ?",
+    "⏱️ AC Milan 1-1 Como 1907 : le partage des points laisse la tension intacte jusqu’au bout. Qui a le mieux tenu sous pression ?"
   ]
 }
