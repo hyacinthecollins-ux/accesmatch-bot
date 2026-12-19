@@ -4767,12 +4767,12 @@
       "match_id": 560699,
       "label": "ARSENAL-MAN UNITED",
       "kickoff": "2026-12-20T16:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560699-20261220.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-19T13:30:39Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -5151,10 +5151,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2215,
+  "llm_calls": 2218,
   "llm_posts": 518,
   "x_texts": [
-    "🔥 C'est bientôt : AC Milan × Como 1907 dans 1 heure !",
     "⏰ Liverpool reçoit Tottenham dans 1 heure, à 18h30, en Premier League ! Alexander Isak (7 buts), Szoboszlai (3 buts, 1 passe décisive) et Maddison (3 buts) à surveiller. Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Liverpool × Tottenham !",
     "🚨 À 18h30, Liverpool accueille Tottenham en Premier League. Plus qu’une heure avant le choc : Alexander Isak (7 buts) et Dominik Szoboszlai (3 buts, 1 passe décisive) seront à surveiller. Qui l’emporte ?",
@@ -5183,6 +5182,7 @@
     "🔥 C'est bientôt : Celta × Atlético dans 1 heure !",
     "⏰ Dans 1 heure, Celta-Atlético démarre en Liga : rendez-vous à 16h15 (heure de Paris). Ferran Jutglà (3 buts) et Alejandro Grimaldo (8 buts, 2 passes décisives) peuvent peser. Qui l’emporte ?",
     "⏰ Arsenal-Man United, choc de Premier League : coup d’envoi dans 1 heure, à 17h30. Kai Havertz et Martin Ødegaard (5 buts chacun, 1 passe décisive) face à Bruno Fernandes (5 buts, 4 passes). Qui gagne ?",
+    "⏰ Coup d'envoi dans 1 heure : Arsenal × Man United !",
     "⏰ Coup d'envoi dans 1 heure : Arsenal × Man United !"
   ]
 }
