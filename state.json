@@ -4748,6 +4748,19 @@
       "created": "2026-12-19T00:00:41Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h564794": {
+      "kind": "x1",
+      "match_id": 564794,
+      "label": "CELTA-ATLÉTICO",
+      "kickoff": "2026-12-20T15:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x564794-20261220.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-19T12:20:47Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
