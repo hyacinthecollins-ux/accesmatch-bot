@@ -4800,6 +4800,19 @@
       "created": "2026-12-19T16:50:38Z",
       "fails": 1,
       "design": "crests-v1"
+    },
+    "h564796": {
+      "kind": "x1",
+      "match_id": 564796,
+      "label": "DEPORTIVO-REAL MADRID",
+      "kickoff": "2026-12-20T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x564796-20261220.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-19T17:00:46Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
