@@ -4840,6 +4840,19 @@
       "created": "2026-12-19T17:23:40Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "f558479": {
+      "kind": "xr",
+      "match_id": 558479,
+      "label": "AC MILAN-COMO 1907",
+      "kickoff": "2026-12-19T17:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr558479-20261219.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-19T19:11:00Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
