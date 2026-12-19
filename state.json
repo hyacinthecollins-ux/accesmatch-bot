@@ -4679,7 +4679,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-19T00:00:41Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p560699": {
@@ -4706,7 +4706,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-19T00:00:41Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "a558483": {
@@ -4719,7 +4719,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-19T00:00:41Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p564796": {
@@ -4746,7 +4746,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-19T00:00:41Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -5125,13 +5125,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2177,
-  "llm_posts": 511,
+  "llm_calls": 2187,
+  "llm_posts": 513,
   "x_texts": [
-    "🚨 Leverkusen × Frankfurt : rendez-vous demain à 15h30 !",
-    "🔥 Man City × Hull City demain à 16h !",
-    "🔥 AC Milan × Como 1907 demain à 18h !",
-    "🔥 Liverpool-Tottenham, demain à 18h30 : duel sous haute pression en Premier League ! Alexander Isak, 7 buts, et James Maddison, 3 buts, sont à surveiller. Qui repart avec la victoire ?",
     "🔥 Roma-Juventus, demain à 20h45 (heure de Paris) : la Serie A nous sert un choc qui se joue aussi dans les détails. Donyell Malen, 14 buts, et Nick Woltemade, 4 buts, sont attendus. Qui fait la différence ?",
     "⏰ Leverkusen-F​​rankfurt, grand rendez-vous de Bundesliga : coup d’envoi dans 1 heure, à 15h30. Patrik Schick (13 buts), Younes Ebnoutalib (8) et Jonathan Burkardt (6) sont à surveiller. Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Leverkusen × Frankfurt !",
@@ -5157,6 +5153,10 @@
     "🔥 Demain à 16h15, heure de Paris : Celta-Atlético en Liga. Ferran Jutglà et Pablo Duran (3 buts chacun) face à Álex Baena (7 buts, 4 passes décisives). Qui fera basculer l’affiche ?",
     "🔥 Arsenal-Man United, c’est demain à 17h30 (heure de Paris) en Premier League : deux géants face à face. Kai Havertz (5 buts, 1 passe décisive) et Bruno Fernandes (5 buts, 4 passes) à surveiller. Qui fera la différence ?",
     "🔥 Atalanta-Napoli, demain à 20h45 (heure de Paris) en Serie A : Nikola Krstović (10 buts, 2 passes) et Eljif Elmas (4 buts, 1 passe) face à Kevin De Bruyne (4 buts, 2 passes). Qui sortira le grand jeu ?",
-    "🔥 Le Deportivo reçoit le Real Madrid demain à 21h (heure de Paris) en Liga. Aubameyang (7 buts, 2 passes décisives) et Mbappé (15 buts, 3 passes décisives) à surveiller. Qui fera trembler les filets ?"
+    "🔥 Le Deportivo reçoit le Real Madrid demain à 21h (heure de Paris) en Liga. Aubameyang (7 buts, 2 passes décisives) et Mbappé (15 buts, 3 passes décisives) à surveiller. Qui fera trembler les filets ?",
+    "⚽ Liga : Celta × Atlético demain à 16h15 !",
+    "⚽ Premier League : Arsenal × Man United demain à 17h30 !",
+    "🔥 Atalanta reçoit Napoli demain à 20h45 (heure de Paris) en Serie A : Krstović (10 buts, 2 passes) et Elmas (4 buts, 1 passe) sont attendus, De Bruyne (4 buts, 2 passes) aussi. Qui aura le dernier mot ?",
+    "🔥 Une affiche à ne pas rater : Deportivo-Real Madrid, demain à 21h (heure de Paris) en Liga. Aubameyang (7 buts, 2 passes décisives) et Mbappé (15 buts, 3 passes) sont attendus. Qui repartira avec la victoire ?"
   ]
 }
