@@ -4787,6 +4787,19 @@
       "created": "2026-12-19T16:40:37Z",
       "fails": 1,
       "design": "crests-v1"
+    },
+    "h558483": {
+      "kind": "x1",
+      "match_id": 558483,
+      "label": "ATALANTA-NAPOLI",
+      "kickoff": "2026-12-20T19:45:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x558483-20261220.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-19T16:50:38Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
