@@ -4806,12 +4806,12 @@
       "match_id": 564796,
       "label": "DEPORTIVO-REAL MADRID",
       "kickoff": "2026-12-20T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x564796-20261220.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-19T17:00:46Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -5190,10 +5190,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2238,
+  "llm_calls": 2241,
   "llm_posts": 524,
   "x_texts": [
-    "⏱️ Bayern s’impose 2-0 face à Bremen. Le coup de sifflet final fait retomber la tension : Bayern a tenu le choc. Quel joueur t’a le plus convaincu ?",
     "⏱️ Lecce s’incline 1-5 face à Inter. Le score laisse peu de place au débat, Inter a fait parler son efficacité. Quel joueur t’a marqué ?",
     "⏱️ Lecce None-None Inter ! Ton joueur du match ? 👇",
     "⏱️ Lecce s’incline 1-5 face à Inter. Inter a imposé son tempo, et Lecce a vécu une soirée à oublier. Qui t’a régalé dans ce match ?",
@@ -5222,6 +5221,7 @@
     "⏰ Dans 1 heure, Atalanta reçoit Napoli en Serie A : coup d’envoi à 20h45. Krstović (10 buts, 2 passes décisives) et De Bruyne (4 buts, 2 passes décisives) seront à surveiller. Qui l’emporte ?",
     "⏰ Deportivo reçoit le Real Madrid en Liga : coup d’envoi dans 1 heure, à 21h. Aubameyang (7 buts, 2 passes décisives), Mbappé (15 buts, 3 passes) et Bellingham (5 buts, 6 passes) sont à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Atalanta × Napoli dans 1 heure !",
+    "⏰ Coup d'envoi dans 1 heure : Deportivo × Real Madrid !",
     "⏰ Coup d'envoi dans 1 heure : Deportivo × Real Madrid !"
   ]
 }
