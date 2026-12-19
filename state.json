@@ -4886,12 +4886,12 @@
       "match_id": 558481,
       "label": "ROMA-JUVENTUS",
       "kickoff": "2026-12-19T19:45:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr558481-20261219.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-19T21:51:00Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r564793": {
@@ -4905,7 +4905,8 @@
       "due": null,
       "created": "2026-12-19T22:10:39Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     }
   },
   "squads": {
@@ -5283,10 +5284,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2279,
-  "llm_posts": 533,
+  "llm_calls": 2282,
+  "llm_posts": 534,
   "x_texts": [
-    "🔥 Celta–Atlético, demain à 16h15 (heure de Paris) en Liga : chaque duel comptera. Ferran Jutglà (3 buts) et Alejandro Grimaldo (8 buts, 2 passes) à surveiller. Qui l’emporte ?",
     "⚽ Premier League : Arsenal × Man United demain à 17h30 !",
     "🔥 Atalanta et Napoli se retrouvent demain à 20h45 (heure de Paris) en Serie A : Krstović (10 buts, 2 passes décisives) et De Bruyne (4 buts, 2 passes) seront à surveiller. Qui fera parler les filets ?",
     "⚽ Liga : Deportivo × Real Madrid demain à 21h !",
@@ -5315,6 +5315,7 @@
     "⏱️ Liverpool 2-1 Tottenham ! Liverpool s’impose au bout d’un match sous tension. Quel moment t’a fait vibrer ?",
     "⏱️ Liverpool 2-1 Tottenham ! Ton joueur du match ? 👇",
     "⏱️ Roma 0-3 Juventus : Juventus repart avec la victoire, mais aucun buteur n’est indiqué dans les faits. Le tableau d’affichage a parlé sans détour. Ton avis sur le match ?",
-    "⏱️ Roma 0-3 Juventus. Juventus s’impose, et le score ne laisse pas beaucoup de place au débat. Quelle image tu gardes de ce match ?"
+    "⏱️ Roma 0-3 Juventus. Juventus s’impose, et le score ne laisse pas beaucoup de place au débat. Quelle image tu gardes de ce match ?",
+    "⏱️ Roma 0-3 Juventus. Juventus repart avec les trois points, Roma n’a pas trouvé la faille. Quel moment résume le mieux ce match ?"
   ]
 }
