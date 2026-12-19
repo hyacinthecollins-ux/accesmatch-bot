@@ -4780,12 +4780,12 @@
       "match_id": 565896,
       "label": "LEVERKUSEN-FRANKFURT",
       "kickoff": "2026-12-19T14:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr565896-20261219.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-19T16:40:37Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h558483": {
@@ -4798,7 +4798,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-19T16:50:38Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h564796": {
@@ -4811,7 +4811,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-19T17:00:46Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -5190,12 +5190,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2224,
-  "llm_posts": 521,
+  "llm_calls": 2232,
+  "llm_posts": 524,
   "x_texts": [
-    "⏰ Roma-Juventus, grand rendez-vous de Serie A : coup d’envoi dans 1 heure, à 20h45 ! Donyell Malen (14 buts, 3 passes décisives) et Nick Woltemade (4 buts, 1 passe décisive) à surveiller. Qui gagne ?",
-    "⏰ Coup d'envoi dans 1 heure : Roma × Juventus !",
-    "⏰ Coup d'envoi dans 1 heure : Roma × Juventus !",
     "⏱️ Bayern s’impose 2-0 face à Bremen au terme d’un match sous tension. Une victoire nette pour Bayern, qui a su faire parler son sang-froid. Qui mérite le titre d’homme du match ?",
     "⏱️ Bayern l’emporte 2-0 face à Bremen. Le tableau d’affichage a tranché, la soirée tourne au calme pour les Bavarois. Qui t’a le plus marqué ?",
     "⏱️ Bayern s’impose 2-0 face à Bremen. Le coup de sifflet final fait retomber la tension : Bayern a tenu le choc. Quel joueur t’a le plus convaincu ?",
@@ -5222,6 +5219,9 @@
     "⏰ Coup d'envoi dans 1 heure : Arsenal × Man United !",
     "⏱️ Leverkusen s’impose 4-1 face à Frankfurt. Le tableau d’affichage raconte une soirée bien maîtrisée par Leverkusen. Votre avis sur ce succès ?",
     "⏱️ Leverkusen bat Frankfurt 4-1 : soirée à sens unique au tableau, et Leverkusen repart avec le sourire. Votre joueur du match ?",
-    "⏰ Dans 1 heure, Atalanta-Napoli lance son duel de Serie A : coup d’envoi à 20h45. Nikola Krstović, 10 buts, et Kevin De Bruyne, 4 buts et 2 passes décisives, sont attendus. Qui gagne ?"
+    "⏰ Dans 1 heure, Atalanta-Napoli lance son duel de Serie A : coup d’envoi à 20h45. Nikola Krstović, 10 buts, et Kevin De Bruyne, 4 buts et 2 passes décisives, sont attendus. Qui gagne ?",
+    "⏱️ Leverkusen s’impose 4-1 contre Frankfurt : les supporters peuvent savourer, le tableau est plutôt convaincant. Quel joueur t’a le plus marqué ?",
+    "⏰ Dans 1 heure, Atalanta reçoit Napoli en Serie A : coup d’envoi à 20h45. Krstović (10 buts, 2 passes décisives) et De Bruyne (4 buts, 2 passes décisives) seront à surveiller. Qui l’emporte ?",
+    "⏰ Deportivo reçoit le Real Madrid en Liga : coup d’envoi dans 1 heure, à 21h. Aubameyang (7 buts, 2 passes décisives), Mbappé (15 buts, 3 passes) et Bellingham (5 buts, 6 passes) sont à surveiller. Qui gagne ?"
   ]
 }
