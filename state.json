@@ -4825,7 +4825,8 @@
       "due": null,
       "created": "2026-12-19T17:23:40Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f560696": {
       "kind": "xr",
@@ -4837,7 +4838,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-19T17:23:40Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -5216,10 +5217,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2241,
-  "llm_posts": 524,
+  "llm_calls": 2243,
+  "llm_posts": 525,
   "x_texts": [
-    "⏱️ Lecce s’incline 1-5 face à Inter. Le score laisse peu de place au débat, Inter a fait parler son efficacité. Quel joueur t’a marqué ?",
     "⏱️ Lecce None-None Inter ! Ton joueur du match ? 👇",
     "⏱️ Lecce s’incline 1-5 face à Inter. Inter a imposé son tempo, et Lecce a vécu une soirée à oublier. Qui t’a régalé dans ce match ?",
     "🔥 Demain à 16h15, heure de Paris : Celta-Atlético en Liga. Ferran Jutglà et Pablo Duran (3 buts chacun) face à Álex Baena (7 buts, 4 passes décisives). Qui fera basculer l’affiche ?",
@@ -5248,6 +5248,7 @@
     "⏰ Deportivo reçoit le Real Madrid en Liga : coup d’envoi dans 1 heure, à 21h. Aubameyang (7 buts, 2 passes décisives), Mbappé (15 buts, 3 passes) et Bellingham (5 buts, 6 passes) sont à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Atalanta × Napoli dans 1 heure !",
     "⏰ Coup d'envoi dans 1 heure : Deportivo × Real Madrid !",
-    "⏰ Coup d'envoi dans 1 heure : Deportivo × Real Madrid !"
+    "⏰ Coup d'envoi dans 1 heure : Deportivo × Real Madrid !",
+    "⏱️ Man City s’impose 2-1 face à Hull City. Un succès au bout du compte, les supporters peuvent souffler ! Qui t’a le plus convaincu ?"
   ]
 }
