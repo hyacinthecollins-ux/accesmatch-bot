@@ -4878,7 +4878,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-19T19:30:37Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -5257,10 +5257,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2264,
-  "llm_posts": 530,
+  "llm_calls": 2268,
+  "llm_posts": 531,
   "x_texts": [
-    "⚽ Liga : Celta × Atlético demain à 16h15 !",
     "⚽ Premier League : Arsenal × Man United demain à 17h30 !",
     "🔥 Atalanta reçoit Napoli demain à 20h45 (heure de Paris) en Serie A : Krstović (10 buts, 2 passes) et Elmas (4 buts, 1 passe) sont attendus, De Bruyne (4 buts, 2 passes) aussi. Qui aura le dernier mot ?",
     "🔥 Une affiche à ne pas rater : Deportivo-Real Madrid, demain à 21h (heure de Paris) en Liga. Aubameyang (7 buts, 2 passes décisives) et Mbappé (15 buts, 3 passes) sont attendus. Qui repartira avec la victoire ?",
@@ -5289,6 +5288,7 @@
     "⏱️ AC Milan 1-1 Como 1907 : personne ne lâche, les deux équipes se partagent les points. Le débat reste ouvert : qui t’a convaincu ?",
     "⏱️ AC Milan 1-1 Como 1907 : le partage des points laisse la tension intacte jusqu’au bout. Qui a le mieux tenu sous pression ?",
     "⏱️ AC Milan 1-1 Como 1907 : le nul laisse la tension monter jusqu’au dernier instant, sans départager les deux équipes. Quel joueur sort du lot ?",
-    "⏱️ Liverpool 2-1 Tottenham ! Liverpool s’impose et rafle la mise. Qui a fait basculer le match ?"
+    "⏱️ Liverpool 2-1 Tottenham ! Liverpool s’impose et rafle la mise. Qui a fait basculer le match ?",
+    "⏱️ Liverpool 2-1 Tottenham ! Liverpool s’impose au bout d’un match sous tension. Quel moment t’a fait vibrer ?"
   ]
 }
