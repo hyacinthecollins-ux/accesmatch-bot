@@ -4785,7 +4785,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-19T16:40:37Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -5164,10 +5164,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2218,
-  "llm_posts": 518,
+  "llm_calls": 2220,
+  "llm_posts": 519,
   "x_texts": [
-    "⏰ Liverpool reçoit Tottenham dans 1 heure, à 18h30, en Premier League ! Alexander Isak (7 buts), Szoboszlai (3 buts, 1 passe décisive) et Maddison (3 buts) à surveiller. Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Liverpool × Tottenham !",
     "🚨 À 18h30, Liverpool accueille Tottenham en Premier League. Plus qu’une heure avant le choc : Alexander Isak (7 buts) et Dominik Szoboszlai (3 buts, 1 passe décisive) seront à surveiller. Qui l’emporte ?",
     "⏰ Roma-Juventus, grand rendez-vous de Serie A : coup d’envoi dans 1 heure, à 20h45 ! Donyell Malen (14 buts, 3 passes décisives) et Nick Woltemade (4 buts, 1 passe décisive) à surveiller. Qui gagne ?",
@@ -5196,6 +5195,7 @@
     "⏰ Dans 1 heure, Celta-Atlético démarre en Liga : rendez-vous à 16h15 (heure de Paris). Ferran Jutglà (3 buts) et Alejandro Grimaldo (8 buts, 2 passes décisives) peuvent peser. Qui l’emporte ?",
     "⏰ Arsenal-Man United, choc de Premier League : coup d’envoi dans 1 heure, à 17h30. Kai Havertz et Martin Ødegaard (5 buts chacun, 1 passe décisive) face à Bruno Fernandes (5 buts, 4 passes). Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Arsenal × Man United !",
-    "⏰ Coup d'envoi dans 1 heure : Arsenal × Man United !"
+    "⏰ Coup d'envoi dans 1 heure : Arsenal × Man United !",
+    "⏱️ Leverkusen s’impose 4-1 face à Frankfurt. Le tableau d’affichage raconte une soirée bien maîtrisée par Leverkusen. Votre avis sur ce succès ?"
   ]
 }
