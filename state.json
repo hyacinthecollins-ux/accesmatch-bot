@@ -4931,7 +4931,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-20T21:50:57Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -5310,10 +5310,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2317,
-  "llm_posts": 541,
+  "llm_calls": 2320,
+  "llm_posts": 542,
   "x_texts": [
-    "⏱️ Leverkusen s’impose 4-1 contre Frankfurt : les supporters peuvent savourer, le tableau est plutôt convaincant. Quel joueur t’a le plus marqué ?",
     "⏰ Dans 1 heure, Atalanta reçoit Napoli en Serie A : coup d’envoi à 20h45. Krstović (10 buts, 2 passes décisives) et De Bruyne (4 buts, 2 passes décisives) seront à surveiller. Qui l’emporte ?",
     "⏰ Deportivo reçoit le Real Madrid en Liga : coup d’envoi dans 1 heure, à 21h. Aubameyang (7 buts, 2 passes décisives), Mbappé (15 buts, 3 passes) et Bellingham (5 buts, 6 passes) sont à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Atalanta × Napoli dans 1 heure !",
@@ -5342,6 +5341,7 @@
     "⏱️ Celta 0-2 Atlético ! Ton joueur du match ? 👇",
     "⏱️ Arsenal 3-2 Man United ! Arsenal s’impose au terme d’un match serré jusqu’au bout. Quelle fin de rencontre : qui t’a le plus marqué ?",
     "⏱️ Arsenal 3-2 Man United : Arsenal l’emporte avec un seul but d’avance. Ce score laisse peu de répit ! Qui mérite le titre d’homme du match ?",
-    "⏱️ Arsenal 3-2 Man United ! Au bout de cette affiche sous tension, Arsenal repart avec la victoire. Qui a le plus pesé dans ce match ?"
+    "⏱️ Arsenal 3-2 Man United ! Au bout de cette affiche sous tension, Arsenal repart avec la victoire. Qui a le plus pesé dans ce match ?",
+    "⏱️ Atalanta 2-2 Napoli ! Partage des points, les deux équipes gardent la monnaie. Quel joueur t’a le plus convaincu ?"
   ]
 }
