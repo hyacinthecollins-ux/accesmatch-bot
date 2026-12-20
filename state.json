@@ -4919,7 +4919,8 @@
       "due": null,
       "created": "2026-12-20T00:01:10Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560701": {
       "kind": "x24",
@@ -4931,7 +4932,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-20T00:01:10Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -5018,7 +5019,7 @@
       "stars": []
     },
     "58": {
-      "t": "2026-12-07T00:02:39Z",
+      "t": "2026-12-20T00:01:16Z",
       "stars": []
     },
     "94": {
@@ -5310,10 +5311,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2282,
-  "llm_posts": 534,
+  "llm_calls": 2284,
+  "llm_posts": 535,
   "x_texts": [
-    "⚽ Premier League : Arsenal × Man United demain à 17h30 !",
     "🔥 Atalanta et Napoli se retrouvent demain à 20h45 (heure de Paris) en Serie A : Krstović (10 buts, 2 passes décisives) et De Bruyne (4 buts, 2 passes) seront à surveiller. Qui fera parler les filets ?",
     "⚽ Liga : Deportivo × Real Madrid demain à 21h !",
     "⏰ À 16h15 (heure de Paris), Celta et Atlético se retrouvent en Liga : coup d’envoi dans 1 heure. Ferran Jutglà (3 buts) et Alejandro Grimaldo (8 buts, 2 passes décisives) sont à surveiller. Qui frappe en premier ?",
@@ -5342,6 +5342,7 @@
     "⏱️ Liverpool 2-1 Tottenham ! Ton joueur du match ? 👇",
     "⏱️ Roma 0-3 Juventus : Juventus repart avec la victoire, mais aucun buteur n’est indiqué dans les faits. Le tableau d’affichage a parlé sans détour. Ton avis sur le match ?",
     "⏱️ Roma 0-3 Juventus. Juventus s’impose, et le score ne laisse pas beaucoup de place au débat. Quelle image tu gardes de ce match ?",
-    "⏱️ Roma 0-3 Juventus. Juventus repart avec les trois points, Roma n’a pas trouvé la faille. Quel moment résume le mieux ce match ?"
+    "⏱️ Roma 0-3 Juventus. Juventus repart avec les trois points, Roma n’a pas trouvé la faille. Quel moment résume le mieux ce match ?",
+    "🔥 Demain à 21h (heure de Paris), Chelsea reçoit Aston Villa en Premier League : Morgan Rogers (6 buts, 2 passes décisives) et Nicolas Jackson (9 buts, 1 passe décisive) seront à surveiller. Qui fait la différence ?"
   ]
 }
