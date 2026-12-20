@@ -4931,7 +4931,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-20T21:50:57Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "r564796": {
@@ -4945,7 +4945,8 @@
       "due": null,
       "created": "2026-12-20T22:01:03Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f564796": {
       "kind": "xr",
@@ -4957,7 +4958,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-20T22:01:03Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -5336,11 +5337,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2320,
-  "llm_posts": 542,
+  "llm_calls": 2327,
+  "llm_posts": 544,
   "x_texts": [
-    "⏰ Dans 1 heure, Atalanta reçoit Napoli en Serie A : coup d’envoi à 20h45. Krstović (10 buts, 2 passes décisives) et De Bruyne (4 buts, 2 passes décisives) seront à surveiller. Qui l’emporte ?",
-    "⏰ Deportivo reçoit le Real Madrid en Liga : coup d’envoi dans 1 heure, à 21h. Aubameyang (7 buts, 2 passes décisives), Mbappé (15 buts, 3 passes) et Bellingham (5 buts, 6 passes) sont à surveiller. Qui gagne ?",
     "🔥 C'est bientôt : Atalanta × Napoli dans 1 heure !",
     "⏰ Coup d'envoi dans 1 heure : Deportivo × Real Madrid !",
     "⏰ Coup d'envoi dans 1 heure : Deportivo × Real Madrid !",
@@ -5368,6 +5367,8 @@
     "⏱️ Arsenal 3-2 Man United ! Arsenal s’impose au terme d’un match serré jusqu’au bout. Quelle fin de rencontre : qui t’a le plus marqué ?",
     "⏱️ Arsenal 3-2 Man United : Arsenal l’emporte avec un seul but d’avance. Ce score laisse peu de répit ! Qui mérite le titre d’homme du match ?",
     "⏱️ Arsenal 3-2 Man United ! Au bout de cette affiche sous tension, Arsenal repart avec la victoire. Qui a le plus pesé dans ce match ?",
-    "⏱️ Atalanta 2-2 Napoli ! Partage des points, les deux équipes gardent la monnaie. Quel joueur t’a le plus convaincu ?"
+    "⏱️ Atalanta 2-2 Napoli ! Partage des points, les deux équipes gardent la monnaie. Quel joueur t’a le plus convaincu ?",
+    "⏱️ Atalanta 2-2 Napoli : les deux équipes se quittent dos à dos, sans réussir à se départager. Le tableau a coupé la poire en deux ! Ton verdict ?",
+    "⏱️ Deportivo 0-3 Real Madrid : le Real repart avec la victoire, sans encaisser. Une soirée propre, et le tableau d’affichage n’a pas tremblé ! Ton joueur du match ?"
   ]
 }
