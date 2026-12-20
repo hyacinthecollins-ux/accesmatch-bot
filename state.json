@@ -4933,6 +4933,32 @@
       "created": "2026-12-20T21:50:57Z",
       "fails": 1,
       "design": "crests-v1"
+    },
+    "r564796": {
+      "kind": "result",
+      "match_id": 564796,
+      "label": "DEPORTIVO-REAL MADRID",
+      "kickoff": "2026-12-20T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r564796-20261220.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-20T22:01:03Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f564796": {
+      "kind": "xr",
+      "match_id": 564796,
+      "label": "DEPORTIVO-REAL MADRID",
+      "kickoff": "2026-12-20T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr564796-20261220.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-20T22:01:03Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
