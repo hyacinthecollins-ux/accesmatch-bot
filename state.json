@@ -4953,12 +4953,12 @@
       "match_id": 564796,
       "label": "DEPORTIVO-REAL MADRID",
       "kickoff": "2026-12-20T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr564796-20261220.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-20T22:01:03Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -5337,10 +5337,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2334,
-  "llm_posts": 546,
+  "llm_calls": 2337,
+  "llm_posts": 547,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Deportivo × Real Madrid !",
     "⏱️ Man City s’impose 2-1 face à Hull City. Un succès au bout du compte, les supporters peuvent souffler ! Qui t’a le plus convaincu ?",
     "⏱️ Man City et Hull City se quittent sur un match nul. Deux équipes dos à dos, personne ne prend le dessus. Ton joueur du match ?",
     "⏱️ Man City 2-1 Hull City ! Ton joueur du match ? 👇",
@@ -5369,6 +5368,7 @@
     "⏱️ Atalanta 2-2 Napoli : les deux équipes se quittent dos à dos, sans réussir à se départager. Le tableau a coupé la poire en deux ! Ton verdict ?",
     "⏱️ Deportivo 0-3 Real Madrid : le Real repart avec la victoire, sans encaisser. Une soirée propre, et le tableau d’affichage n’a pas tremblé ! Ton joueur du match ?",
     "⏱️ Atalanta 2-2 Napoli ! Le tableau a remis tout le monde à égalité, pas moyen de voler la vedette au score. Quel nom retiens-tu ?",
-    "⏱️ Deportivo 0-3 Real Madrid : le Real Madrid repart avec la victoire, et le score parle de lui-même. Quelle action t’a marqué ?"
+    "⏱️ Deportivo 0-3 Real Madrid : le Real Madrid repart avec la victoire, et le score parle de lui-même. Quelle action t’a marqué ?",
+    "⏱️ Deportivo et Real Madrid se quittent sur un match nul en Liga. Le tableau n’a pas départagé les deux équipes : quel joueur t’a convaincu ?"
   ]
 }
