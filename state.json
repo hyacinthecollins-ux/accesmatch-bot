@@ -4945,7 +4945,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-20T17:01:01Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "f564794": {
@@ -4958,7 +4958,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-20T17:20:37Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -5337,11 +5337,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2294,
-  "llm_posts": 536,
+  "llm_calls": 2299,
+  "llm_posts": 537,
   "x_texts": [
-    "🔥 C'est bientôt : Celta × Atlético dans 1 heure !",
-    "⏰ Dans 1 heure, Celta-Atlético démarre en Liga : rendez-vous à 16h15 (heure de Paris). Ferran Jutglà (3 buts) et Alejandro Grimaldo (8 buts, 2 passes décisives) peuvent peser. Qui l’emporte ?",
     "⏰ Arsenal-Man United, choc de Premier League : coup d’envoi dans 1 heure, à 17h30. Kai Havertz et Martin Ødegaard (5 buts chacun, 1 passe décisive) face à Bruno Fernandes (5 buts, 4 passes). Qui gagne ?",
     "⏰ Coup d'envoi dans 1 heure : Arsenal × Man United !",
     "⏰ Coup d'envoi dans 1 heure : Arsenal × Man United !",
@@ -5369,6 +5367,8 @@
     "🔥 Demain à 21h (heure de Paris), Chelsea reçoit Aston Villa en Premier League : Morgan Rogers (6 buts, 2 passes décisives) et Nicolas Jackson (9 buts, 1 passe décisive) seront à surveiller. Qui fait la différence ?",
     "🔥 Chelsea × Aston Villa demain à 21h !",
     "🔥 Les débats vont vite s’animer : demain à 21h (heure de Paris), Chelsea défie Aston Villa en Premier League. João Pedro (5 buts, 3 passes décisives) et Alysson (6 buts) à surveiller. Qui repart avec les points ?",
+    "🔥 C'est bientôt : Chelsea × Aston Villa dans 1 heure !",
+    "⏱️ Celta 0-2 Atlético. Le Celta reste muet, Atlético repart avec la victoire : le score est limpide. Ton joueur du match ?",
     "🔥 C'est bientôt : Chelsea × Aston Villa dans 1 heure !"
   ]
 }
