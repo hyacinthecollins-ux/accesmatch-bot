@@ -4650,7 +4650,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-21T22:20:39Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -5029,10 +5029,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2340,
-  "llm_posts": 548,
+  "llm_calls": 2342,
+  "llm_posts": 549,
   "x_texts": [
-    "⏱️ Man City et Hull City se quittent sur un match nul. Deux équipes dos à dos, personne ne prend le dessus. Ton joueur du match ?",
     "⏱️ Man City 2-1 Hull City ! Ton joueur du match ? 👇",
     "⏱️ AC Milan 1-1 Como 1907 : personne ne lâche, les deux équipes se partagent les points. Le débat reste ouvert : qui t’a convaincu ?",
     "⏱️ AC Milan 1-1 Como 1907 : le partage des points laisse la tension intacte jusqu’au bout. Qui a le mieux tenu sous pression ?",
@@ -5061,6 +5060,7 @@
     "⏱️ Atalanta 2-2 Napoli ! Le tableau a remis tout le monde à égalité, pas moyen de voler la vedette au score. Quel nom retiens-tu ?",
     "⏱️ Deportivo 0-3 Real Madrid : le Real Madrid repart avec la victoire, et le score parle de lui-même. Quelle action t’a marqué ?",
     "⏱️ Deportivo et Real Madrid se quittent sur un match nul en Liga. Le tableau n’a pas départagé les deux équipes : quel joueur t’a convaincu ?",
-    "⏱️ Chelsea 0-2 Aston Villa : Aston Villa s’impose sans encaisser. Chelsea n’a pas trouvé la faille, et le tableau est resté bien sage. Qui as-tu envie de distinguer ?"
+    "⏱️ Chelsea 0-2 Aston Villa : Aston Villa s’impose sans encaisser. Chelsea n’a pas trouvé la faille, et le tableau est resté bien sage. Qui as-tu envie de distinguer ?",
+    "⏱️ Chelsea 0-2 Aston Villa : Aston Villa repart avec la victoire, Chelsea sans but. Le tableau a tranché, pas besoin d’en rajouter. Qui mérite ton coup de cœur ?"
   ]
 }
