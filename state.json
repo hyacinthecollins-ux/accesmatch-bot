@@ -4625,6 +4625,32 @@
       "created": "2026-12-20T22:01:03Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r560701": {
+      "kind": "result",
+      "match_id": 560701,
+      "label": "CHELSEA-ASTON VILLA",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560701-20261221.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-21T22:20:39Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f560701": {
+      "kind": "xr",
+      "match_id": 560701,
+      "label": "CHELSEA-ASTON VILLA",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr560701-20261221.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-21T22:20:39Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
