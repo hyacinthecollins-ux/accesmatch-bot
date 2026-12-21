@@ -1,32 +1,5 @@
 {
   "items": {
-    "p560643": {
-      "kind": "preview",
-      "match_id": 560643,
-      "label": "MAN CITY-FULHAM",
-      "kickoff": "2026-11-21T12:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p560643-20261121.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-20T00:00:28Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a560643": {
-      "kind": "x24",
-      "match_id": 560643,
-      "label": "MAN CITY-FULHAM",
-      "kickoff": "2026-11-21T12:30:00Z",
-      "status": "failed",
-      "poster": "posters/x560643-20261121.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-20T00:00:28Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "a565862": {
       "kind": "x24",
       "match_id": 565862,
@@ -134,19 +107,6 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
-    },
-    "h560643": {
-      "kind": "x1",
-      "match_id": 560643,
-      "label": "MAN CITY-FULHAM",
-      "kickoff": "2026-11-21T12:30:00Z",
-      "status": "failed",
-      "poster": "posters/x560643-20261121.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-20T09:30:33Z",
-      "fails": 3,
-      "design": "crests-v1"
     },
     "h565862": {
       "kind": "x1",
@@ -356,33 +316,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-21T14:00:35Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "r560643": {
-      "kind": "result",
-      "match_id": 560643,
-      "label": "MAN CITY-FULHAM",
-      "kickoff": "2026-11-21T12:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r560643-20261121.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T14:30:26Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f560643": {
-      "kind": "xr",
-      "match_id": 560643,
-      "label": "MAN CITY-FULHAM",
-      "kickoff": "2026-11-21T12:30:00Z",
-      "status": "failed",
-      "poster": "posters/xr560643-20261121.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T14:30:26Z",
       "fails": 3,
       "design": "crests-v1"
     },
