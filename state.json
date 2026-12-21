@@ -1,18 +1,5 @@
 {
   "items": {
-    "a559624": {
-      "kind": "x24",
-      "match_id": 559624,
-      "label": "LILLE-LYON",
-      "kickoff": "2026-11-21T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/x559624-20261121.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-20T00:00:28Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "p564754": {
       "kind": "preview",
       "match_id": 564754,
@@ -26,19 +13,6 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
-    },
-    "h559624": {
-      "kind": "x1",
-      "match_id": 559624,
-      "label": "LILLE-LYON",
-      "kickoff": "2026-11-21T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/x559624-20261121.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-20T16:50:44Z",
-      "fails": 3,
-      "design": "crests-v1"
     },
     "a558521": {
       "kind": "x24",
@@ -209,19 +183,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-21T16:50:39Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "f559624": {
-      "kind": "xr",
-      "match_id": 559624,
-      "label": "LILLE-LYON",
-      "kickoff": "2026-11-21T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/xr559624-20261121.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T21:50:25Z",
       "fails": 3,
       "design": "crests-v1"
     },
