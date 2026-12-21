@@ -1,19 +1,5 @@
 {
   "items": {
-    "p560651": {
-      "kind": "preview",
-      "match_id": 560651,
-      "label": "NEWCASTLE-ARSENAL",
-      "kickoff": "2026-11-21T17:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p560651-20261121.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-20T00:00:28Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
     "a559624": {
       "kind": "x24",
       "match_id": 559624,
@@ -225,20 +211,6 @@
       "created": "2026-11-21T16:50:39Z",
       "fails": 3,
       "design": "crests-v1"
-    },
-    "r560651": {
-      "kind": "result",
-      "match_id": 560651,
-      "label": "NEWCASTLE-ARSENAL",
-      "kickoff": "2026-11-21T17:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r560651-20261121.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T19:40:28Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
     },
     "f559624": {
       "kind": "xr",
