@@ -1,32 +1,5 @@
 {
   "items": {
-    "p560645": {
-      "kind": "preview",
-      "match_id": 560645,
-      "label": "LIVERPOOL-MAN UNITED",
-      "kickoff": "2026-11-22T16:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p560645-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T00:00:31Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a560645": {
-      "kind": "x24",
-      "match_id": 560645,
-      "label": "LIVERPOOL-MAN UNITED",
-      "kickoff": "2026-11-22T16:30:00Z",
-      "status": "failed",
-      "poster": "posters/x560645-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T00:00:31Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "a558523": {
       "kind": "x24",
       "match_id": 558523,
@@ -67,19 +40,6 @@
       "fails": 3,
       "design": "crests-v1"
     },
-    "h560645": {
-      "kind": "x1",
-      "match_id": 560645,
-      "label": "LIVERPOOL-MAN UNITED",
-      "kickoff": "2026-11-22T16:30:00Z",
-      "status": "failed",
-      "poster": "posters/x560645-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T13:30:38Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "h558523": {
       "kind": "x1",
       "match_id": 558523,
@@ -103,33 +63,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-21T16:50:39Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "r560645": {
-      "kind": "result",
-      "match_id": 560645,
-      "label": "LIVERPOOL-MAN UNITED",
-      "kickoff": "2026-11-22T16:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r560645-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-22T18:31:00Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f560645": {
-      "kind": "xr",
-      "match_id": 560645,
-      "label": "LIVERPOOL-MAN UNITED",
-      "kickoff": "2026-11-22T16:30:00Z",
-      "status": "failed",
-      "poster": "posters/xr560645-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-22T18:31:00Z",
       "fails": 3,
       "design": "crests-v1"
     },
