@@ -1,32 +1,5 @@
 {
   "items": {
-    "p564749": {
-      "kind": "preview",
-      "match_id": 564749,
-      "label": "BARÇA-VILLARREAL",
-      "kickoff": "2026-11-22T13:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p564749-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T00:00:31Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a564749": {
-      "kind": "x24",
-      "match_id": 564749,
-      "label": "BARÇA-VILLARREAL",
-      "kickoff": "2026-11-22T13:00:00Z",
-      "status": "failed",
-      "poster": "posters/x564749-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T00:00:31Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "p560645": {
       "kind": "preview",
       "match_id": 560645,
@@ -94,19 +67,6 @@
       "fails": 3,
       "design": "crests-v1"
     },
-    "h564749": {
-      "kind": "x1",
-      "match_id": 564749,
-      "label": "BARÇA-VILLARREAL",
-      "kickoff": "2026-11-22T13:00:00Z",
-      "status": "failed",
-      "poster": "posters/x564749-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T10:00:42Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "h560645": {
       "kind": "x1",
       "match_id": 560645,
@@ -143,33 +103,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-21T16:50:39Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "r564749": {
-      "kind": "result",
-      "match_id": 564749,
-      "label": "BARÇA-VILLARREAL",
-      "kickoff": "2026-11-22T13:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r564749-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-22T15:10:29Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f564749": {
-      "kind": "xr",
-      "match_id": 564749,
-      "label": "BARÇA-VILLARREAL",
-      "kickoff": "2026-11-22T13:00:00Z",
-      "status": "failed",
-      "poster": "posters/xr564749-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-22T15:10:29Z",
       "fails": 3,
       "design": "crests-v1"
     },
