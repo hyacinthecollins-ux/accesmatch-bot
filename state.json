@@ -1,18 +1,5 @@
 {
   "items": {
-    "a558523": {
-      "kind": "x24",
-      "match_id": 558523,
-      "label": "AC MILAN-FROSINONE",
-      "kickoff": "2026-11-22T17:00:00Z",
-      "status": "failed",
-      "poster": "posters/x558523-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T00:00:31Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "p559629": {
       "kind": "preview",
       "match_id": 559629,
@@ -40,19 +27,6 @@
       "fails": 3,
       "design": "crests-v1"
     },
-    "h558523": {
-      "kind": "x1",
-      "match_id": 558523,
-      "label": "AC MILAN-FROSINONE",
-      "kickoff": "2026-11-22T17:00:00Z",
-      "status": "failed",
-      "poster": "posters/x558523-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T14:00:35Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "h559629": {
       "kind": "x1",
       "match_id": 559629,
@@ -63,19 +37,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-21T16:50:39Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "f558523": {
-      "kind": "xr",
-      "match_id": 558523,
-      "label": "AC MILAN-FROSINONE",
-      "kickoff": "2026-11-22T17:00:00Z",
-      "status": "failed",
-      "poster": "posters/xr558523-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-22T19:00:44Z",
       "fails": 3,
       "design": "crests-v1"
     },
