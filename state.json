@@ -1,18 +1,5 @@
 {
   "items": {
-    "a558521": {
-      "kind": "x24",
-      "match_id": 558521,
-      "label": "JUVENTUS-VENEZIA FC",
-      "kickoff": "2026-11-22T11:30:00Z",
-      "status": "failed",
-      "poster": "posters/x558521-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T00:00:31Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "p564749": {
       "kind": "preview",
       "match_id": 564749,
@@ -107,19 +94,6 @@
       "fails": 3,
       "design": "crests-v1"
     },
-    "h558521": {
-      "kind": "x1",
-      "match_id": 558521,
-      "label": "JUVENTUS-VENEZIA FC",
-      "kickoff": "2026-11-22T11:30:00Z",
-      "status": "failed",
-      "poster": "posters/x558521-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-21T08:30:28Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "h564749": {
       "kind": "x1",
       "match_id": 564749,
@@ -169,19 +143,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-21T16:50:39Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "f558521": {
-      "kind": "xr",
-      "match_id": 558521,
-      "label": "JUVENTUS-VENEZIA FC",
-      "kickoff": "2026-11-22T11:30:00Z",
-      "status": "failed",
-      "poster": "posters/xr558521-20261122.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-22T13:30:27Z",
       "fails": 3,
       "design": "crests-v1"
     },
