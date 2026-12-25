@@ -4265,6 +4265,19 @@
       "created": "2026-12-25T14:32:42Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h560707": {
+      "kind": "x1",
+      "match_id": 560707,
+      "label": "NEWCASTLE-MAN CITY",
+      "kickoff": "2026-12-26T20:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560707-20261226.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-25T17:02:44Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
