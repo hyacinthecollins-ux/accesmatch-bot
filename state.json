@@ -4239,6 +4239,19 @@
       "created": "2026-12-25T00:01:02Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h560709": {
+      "kind": "x1",
+      "match_id": 560709,
+      "label": "TOTTENHAM-BOURNEMOUTH",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560709-20261226.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-25T12:01:03Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
