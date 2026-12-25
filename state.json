@@ -1,32 +1,5 @@
 {
   "items": {
-    "p575404": {
-      "kind": "preview",
-      "match_id": 575404,
-      "label": "SABAH FK-BARÇA",
-      "kickoff": "2026-11-25T17:45:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p575404-20261125.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-24T00:00:43Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a575404": {
-      "kind": "x24",
-      "match_id": 575404,
-      "label": "SABAH FK-BARÇA",
-      "kickoff": "2026-11-25T17:45:00Z",
-      "status": "failed",
-      "poster": "posters/x575404-20261125.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-24T00:00:43Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "p575408": {
       "kind": "preview",
       "match_id": 575408,
@@ -135,19 +108,6 @@
       "design": "crests-v1",
       "tg": "sent"
     },
-    "h575404": {
-      "kind": "x1",
-      "match_id": 575404,
-      "label": "SABAH FK-BARÇA",
-      "kickoff": "2026-11-25T17:45:00Z",
-      "status": "failed",
-      "poster": "posters/x575404-20261125.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-24T14:50:45Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "h575410": {
       "kind": "x1",
       "match_id": 575410,
@@ -197,33 +157,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-24T17:00:42Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "r575404": {
-      "kind": "result",
-      "match_id": 575404,
-      "label": "SABAH FK-BARÇA",
-      "kickoff": "2026-11-25T17:45:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r575404-20261125.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-25T19:50:29Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f575404": {
-      "kind": "xr",
-      "match_id": 575404,
-      "label": "SABAH FK-BARÇA",
-      "kickoff": "2026-11-25T17:45:00Z",
-      "status": "failed",
-      "poster": "posters/xr575404-20261125.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-25T19:50:29Z",
       "fails": 3,
       "design": "crests-v1"
     },
