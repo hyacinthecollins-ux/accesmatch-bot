@@ -4178,12 +4178,12 @@
       "match_id": 560709,
       "label": "TOTTENHAM-BOURNEMOUTH",
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560709-20261226.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-25T00:01:02Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560710": {
@@ -4205,12 +4205,12 @@
       "match_id": 560710,
       "label": "HULL CITY-LIVERPOOL",
       "kickoff": "2026-12-26T17:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560710-20261226.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-25T00:01:02Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560707": {
@@ -4232,12 +4232,12 @@
       "match_id": 560707,
       "label": "NEWCASTLE-MAN CITY",
       "kickoff": "2026-12-26T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560707-20261226.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-25T00:01:02Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4620,12 +4620,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2363,
-  "llm_posts": 553,
+  "llm_calls": 2372,
+  "llm_posts": 556,
   "x_texts": [
-    "⏱️ Roma 0-3 Juventus : Juventus repart avec la victoire, mais aucun buteur n’est indiqué dans les faits. Le tableau d’affichage a parlé sans détour. Ton avis sur le match ?",
-    "⏱️ Roma 0-3 Juventus. Juventus s’impose, et le score ne laisse pas beaucoup de place au débat. Quelle image tu gardes de ce match ?",
-    "⏱️ Roma 0-3 Juventus. Juventus repart avec les trois points, Roma n’a pas trouvé la faille. Quel moment résume le mieux ce match ?",
     "🔥 Demain à 21h (heure de Paris), Chelsea reçoit Aston Villa en Premier League : Morgan Rogers (6 buts, 2 passes décisives) et Nicolas Jackson (9 buts, 1 passe décisive) seront à surveiller. Qui fait la différence ?",
     "🔥 Chelsea × Aston Villa demain à 21h !",
     "🔥 Les débats vont vite s’animer : demain à 21h (heure de Paris), Chelsea défie Aston Villa en Premier League. João Pedro (5 buts, 3 passes décisives) et Alysson (6 buts) à surveiller. Qui repart avec les points ?",
@@ -4652,6 +4649,9 @@
     "🔥 Newcastle–Man City, demain à 21h (heure de Paris) en Premier League : Harvey Barnes (8 buts, 3 passes décisives) et Erling Haaland (15 buts) sous les projecteurs. Qui frappe le premier ?",
     "🔥 Tottenham et Bournemouth se défient demain à 16h (heure de Paris) en Premier League : James Maddison, Marcus Tavernier et Evanilson sont à surveiller. Qui repart avec la victoire ?",
     "🔥 Hull City × Liverpool demain à 18h30 !",
-    "🚨 Newcastle × Man City : rendez-vous demain à 21h !"
+    "🚨 Newcastle × Man City : rendez-vous demain à 21h !",
+    "🔥 Chaque ballon pèsera : Tottenham-Bournemouth, demain à 16h (heure de Paris) en Premier League. James Maddison (4 buts), Marcus Tavernier (6 buts, 1 passe) et Evanilson (6 buts, 5 passes) à surveiller. Qui marquera ?",
+    "🔥 Hull City et Liverpool se retrouvent demain à 18h30 (heure de Paris) en Premier League. McBurnie (7 buts, 3 passes) et Isak (7 buts) seront à surveiller. Qui fera la différence ?",
+    "🔥 Newcastle–Man City, affiche de gala en Premier League : demain à 21h (heure de Paris). Harvey Barnes (8 buts, 3 passes) et Erling Haaland (15 buts) sont à surveiller. Qui fera trembler les filets ?"
   ]
 }
