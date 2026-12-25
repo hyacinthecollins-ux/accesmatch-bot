@@ -4183,7 +4183,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-25T00:01:02Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p560710": {
@@ -4210,7 +4210,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-25T00:01:02Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p560707": {
@@ -4237,7 +4237,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-25T00:01:02Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4620,12 +4620,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2353,
-  "llm_posts": 552,
+  "llm_calls": 2363,
+  "llm_posts": 553,
   "x_texts": [
-    "⏱️ Liverpool 2-1 Tottenham ! Liverpool s’impose et rafle la mise. Qui a fait basculer le match ?",
-    "⏱️ Liverpool 2-1 Tottenham ! Liverpool s’impose au bout d’un match sous tension. Quel moment t’a fait vibrer ?",
-    "⏱️ Liverpool 2-1 Tottenham ! Ton joueur du match ? 👇",
     "⏱️ Roma 0-3 Juventus : Juventus repart avec la victoire, mais aucun buteur n’est indiqué dans les faits. Le tableau d’affichage a parlé sans détour. Ton avis sur le match ?",
     "⏱️ Roma 0-3 Juventus. Juventus s’impose, et le score ne laisse pas beaucoup de place au débat. Quelle image tu gardes de ce match ?",
     "⏱️ Roma 0-3 Juventus. Juventus repart avec les trois points, Roma n’a pas trouvé la faille. Quel moment résume le mieux ce match ?",
@@ -4652,6 +4649,9 @@
     "⏱️ Chelsea 0-2 Aston Villa ! Ton joueur du match ? 👇",
     "🔥 Tottenham et Bournemouth se retrouvent demain à 16h (heure de Paris) en Premier League. James Maddison, 4 buts, face à Marcus Tavernier et Evanilson, 6 buts chacun : qui fait trembler les filets ?",
     "🔥 Hull City reçoit Liverpool demain à 18h30 (heure de Paris) en Premier League. Oliver McBurnie, 7 buts et 3 passes, face à Alexander Isak, 7 buts. Qui trouve le chemin des filets ?",
-    "🔥 Newcastle–Man City, demain à 21h (heure de Paris) en Premier League : Harvey Barnes (8 buts, 3 passes décisives) et Erling Haaland (15 buts) sous les projecteurs. Qui frappe le premier ?"
+    "🔥 Newcastle–Man City, demain à 21h (heure de Paris) en Premier League : Harvey Barnes (8 buts, 3 passes décisives) et Erling Haaland (15 buts) sous les projecteurs. Qui frappe le premier ?",
+    "🔥 Tottenham et Bournemouth se défient demain à 16h (heure de Paris) en Premier League : James Maddison, Marcus Tavernier et Evanilson sont à surveiller. Qui repart avec la victoire ?",
+    "🔥 Hull City × Liverpool demain à 18h30 !",
+    "🚨 Newcastle × Man City : rendez-vous demain à 21h !"
   ]
 }
