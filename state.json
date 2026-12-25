@@ -4252,6 +4252,19 @@
       "created": "2026-12-25T12:01:03Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h560710": {
+      "kind": "x1",
+      "match_id": 560710,
+      "label": "HULL CITY-LIVERPOOL",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560710-20261226.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-25T14:32:42Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
