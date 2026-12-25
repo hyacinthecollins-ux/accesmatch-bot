@@ -4276,7 +4276,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-25T17:02:44Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4659,10 +4659,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2392,
-  "llm_posts": 560,
+  "llm_calls": 2395,
+  "llm_posts": 561,
   "x_texts": [
-    "⏰ Chelsea reçoit Aston Villa dans 1 heure, à 21h : la Premier League nous sert une affiche de gala. Morgan Rogers (6 buts, 2 passes décisives) et Nicolas Jackson (9 buts) sont à surveiller. Qui gagne ?",
     "⏱️ Celta 0-2 Atlético ! Ton joueur du match ? 👇",
     "⏱️ Arsenal 3-2 Man United ! Arsenal s’impose au terme d’un match serré jusqu’au bout. Quelle fin de rencontre : qui t’a le plus marqué ?",
     "⏱️ Arsenal 3-2 Man United : Arsenal l’emporte avec un seul but d’avance. Ce score laisse peu de répit ! Qui mérite le titre d’homme du match ?",
@@ -4691,6 +4690,7 @@
     "⏰ Hull City retrouve Liverpool en Premier League : rendez-vous à 18h30, le coup d’envoi est dans 1 heure ! Oliver McBurnie (7 buts, 3 passes) et Florian Wirtz sont à surveiller. Vous voyez qui gagner ?",
     "⏰ À 18h30, Hull City accueille Liverpool en Premier League : plus qu’une heure avant le coup d’envoi ! McBurnie (7 buts, 3 passes) et Isak (7 buts) seront à surveiller. Votre buteur ?",
     "🔥 C'est bientôt : Hull City × Liverpool dans 1 heure !",
-    "⏰ Newcastle-Man City, c’est dans 1 heure, à 21h ! Barnes (8 buts, 3 passes), Haaland (15) et Cherki (5 buts, 2 passes) sont à surveiller. Les filets vont-ils tenir jusqu’au coup d’envoi ? Ton buteur ?"
+    "⏰ Newcastle-Man City, c’est dans 1 heure, à 21h ! Barnes (8 buts, 3 passes), Haaland (15) et Cherki (5 buts, 2 passes) sont à surveiller. Les filets vont-ils tenir jusqu’au coup d’envoi ? Ton buteur ?",
+    "⏰ Newcastle reçoit Man City en Premier League : coup d’envoi dans 1 heure, à 21h ! Harvey Barnes (8 buts, 3 passes), Haaland (15 buts) et Cherki (5 buts, 2 passes) à surveiller. Alors, qui gagne ?"
   ]
 }
