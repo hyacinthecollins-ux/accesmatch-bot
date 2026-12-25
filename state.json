@@ -4250,7 +4250,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-25T12:01:03Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4633,10 +4633,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2372,
-  "llm_posts": 556,
+  "llm_calls": 2375,
+  "llm_posts": 557,
   "x_texts": [
-    "🔥 Demain à 21h (heure de Paris), Chelsea reçoit Aston Villa en Premier League : Morgan Rogers (6 buts, 2 passes décisives) et Nicolas Jackson (9 buts, 1 passe décisive) seront à surveiller. Qui fait la différence ?",
     "🔥 Chelsea × Aston Villa demain à 21h !",
     "🔥 Les débats vont vite s’animer : demain à 21h (heure de Paris), Chelsea défie Aston Villa en Premier League. João Pedro (5 buts, 3 passes décisives) et Alysson (6 buts) à surveiller. Qui repart avec les points ?",
     "🔥 C'est bientôt : Chelsea × Aston Villa dans 1 heure !",
@@ -4665,6 +4664,7 @@
     "🚨 Newcastle × Man City : rendez-vous demain à 21h !",
     "🔥 Chaque ballon pèsera : Tottenham-Bournemouth, demain à 16h (heure de Paris) en Premier League. James Maddison (4 buts), Marcus Tavernier (6 buts, 1 passe) et Evanilson (6 buts, 5 passes) à surveiller. Qui marquera ?",
     "🔥 Hull City et Liverpool se retrouvent demain à 18h30 (heure de Paris) en Premier League. McBurnie (7 buts, 3 passes) et Isak (7 buts) seront à surveiller. Qui fera la différence ?",
-    "🔥 Newcastle–Man City, affiche de gala en Premier League : demain à 21h (heure de Paris). Harvey Barnes (8 buts, 3 passes) et Erling Haaland (15 buts) sont à surveiller. Qui fera trembler les filets ?"
+    "🔥 Newcastle–Man City, affiche de gala en Premier League : demain à 21h (heure de Paris). Harvey Barnes (8 buts, 3 passes) et Erling Haaland (15 buts) sont à surveiller. Qui fera trembler les filets ?",
+    "⏰ Dans une heure, Tottenham reçoit Bournemouth en Premier League : coup d’envoi à 16h, heure de Paris. Maddison (4 buts), Tavernier (6 buts, 1 passe) et Evanilson (6 buts, 5 passes) à surveiller. Qui gagne ?"
   ]
 }
