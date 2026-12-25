@@ -4183,7 +4183,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-25T00:01:02Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560710": {
@@ -4197,7 +4197,8 @@
       "due": null,
       "created": "2026-12-25T00:01:02Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560710": {
       "kind": "x24",
@@ -4209,7 +4210,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-25T00:01:02Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560707": {
@@ -4223,7 +4224,8 @@
       "due": null,
       "created": "2026-12-25T00:01:02Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560707": {
       "kind": "x24",
@@ -4235,7 +4237,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-25T00:01:02Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4249,7 +4251,7 @@
       "stars": []
     },
     "65": {
-      "t": "2026-12-11T00:30:38Z",
+      "t": "2026-12-25T00:01:09Z",
       "stars": [
         "Phil Foden",
         "Rayan Cherki",
@@ -4301,7 +4303,7 @@
       ]
     },
     "64": {
-      "t": "2026-12-11T00:30:38Z",
+      "t": "2026-12-25T00:01:09Z",
       "stars": [
         "Florian Wirtz",
         "Bradley Barcola"
@@ -4366,7 +4368,7 @@
       "stars": []
     },
     "73": {
-      "t": "2026-12-13T00:00:48Z",
+      "t": "2026-12-25T00:01:09Z",
       "stars": []
     },
     "15": {
@@ -4378,7 +4380,7 @@
       "stars": []
     },
     "322": {
-      "t": "2026-12-13T00:00:48Z",
+      "t": "2026-12-25T00:01:09Z",
       "stars": []
     },
     "531": {
@@ -4576,7 +4578,7 @@
       "stars": []
     },
     "1044": {
-      "t": "2026-12-12T00:00:57Z",
+      "t": "2026-12-25T00:01:09Z",
       "stars": []
     },
     "5911": {
@@ -4612,14 +4614,15 @@
     "560": {
       "t": "2026-12-19T00:00:49Z",
       "stars": []
+    },
+    "67": {
+      "t": "2026-12-25T00:01:09Z",
+      "stars": []
     }
   },
-  "llm_calls": 2346,
-  "llm_posts": 549,
+  "llm_calls": 2353,
+  "llm_posts": 552,
   "x_texts": [
-    "⏱️ AC Milan 1-1 Como 1907 : personne ne lâche, les deux équipes se partagent les points. Le débat reste ouvert : qui t’a convaincu ?",
-    "⏱️ AC Milan 1-1 Como 1907 : le partage des points laisse la tension intacte jusqu’au bout. Qui a le mieux tenu sous pression ?",
-    "⏱️ AC Milan 1-1 Como 1907 : le nul laisse la tension monter jusqu’au dernier instant, sans départager les deux équipes. Quel joueur sort du lot ?",
     "⏱️ Liverpool 2-1 Tottenham ! Liverpool s’impose et rafle la mise. Qui a fait basculer le match ?",
     "⏱️ Liverpool 2-1 Tottenham ! Liverpool s’impose au bout d’un match sous tension. Quel moment t’a fait vibrer ?",
     "⏱️ Liverpool 2-1 Tottenham ! Ton joueur du match ? 👇",
@@ -4646,6 +4649,9 @@
     "⏱️ Deportivo et Real Madrid se quittent sur un match nul en Liga. Le tableau n’a pas départagé les deux équipes : quel joueur t’a convaincu ?",
     "⏱️ Chelsea 0-2 Aston Villa : Aston Villa s’impose sans encaisser. Chelsea n’a pas trouvé la faille, et le tableau est resté bien sage. Qui as-tu envie de distinguer ?",
     "⏱️ Chelsea 0-2 Aston Villa : Aston Villa repart avec la victoire, Chelsea sans but. Le tableau a tranché, pas besoin d’en rajouter. Qui mérite ton coup de cœur ?",
-    "⏱️ Chelsea 0-2 Aston Villa ! Ton joueur du match ? 👇"
+    "⏱️ Chelsea 0-2 Aston Villa ! Ton joueur du match ? 👇",
+    "🔥 Tottenham et Bournemouth se retrouvent demain à 16h (heure de Paris) en Premier League. James Maddison, 4 buts, face à Marcus Tavernier et Evanilson, 6 buts chacun : qui fait trembler les filets ?",
+    "🔥 Hull City reçoit Liverpool demain à 18h30 (heure de Paris) en Premier League. Oliver McBurnie, 7 buts et 3 passes, face à Alexander Isak, 7 buts. Qui trouve le chemin des filets ?",
+    "🔥 Newcastle–Man City, demain à 21h (heure de Paris) en Premier League : Harvey Barnes (8 buts, 3 passes décisives) et Erling Haaland (15 buts) sous les projecteurs. Qui frappe le premier ?"
   ]
 }
