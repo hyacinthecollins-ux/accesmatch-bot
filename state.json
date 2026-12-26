@@ -3955,7 +3955,8 @@
       "due": null,
       "created": "2026-12-26T00:02:41Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560706": {
       "kind": "x24",
@@ -3967,7 +3968,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-26T00:02:41Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560703": {
@@ -3981,7 +3982,8 @@
       "due": null,
       "created": "2026-12-26T00:02:41Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560703": {
       "kind": "x24",
@@ -3993,7 +3995,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-26T00:02:41Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560704": {
@@ -4007,7 +4009,8 @@
       "due": null,
       "created": "2026-12-26T00:02:41Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560704": {
       "kind": "x24",
@@ -4019,13 +4022,13 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-26T00:02:41Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
   "squads": {
     "61": {
-      "t": "2026-12-11T00:00:46Z",
+      "t": "2026-12-26T00:02:47Z",
       "stars": []
     },
     "66": {
@@ -4178,7 +4181,7 @@
       "stars": []
     },
     "354": {
-      "t": "2026-12-01T00:02:38Z",
+      "t": "2026-12-26T00:02:47Z",
       "stars": []
     },
     "107": {
@@ -4268,7 +4271,7 @@
       "stars": []
     },
     "351": {
-      "t": "2026-11-26T00:00:34Z",
+      "t": "2026-12-26T00:02:47Z",
       "stars": []
     },
     "7": {
@@ -4320,7 +4323,7 @@
       "stars": []
     },
     "1076": {
-      "t": "2026-12-04T00:02:44Z",
+      "t": "2026-12-26T00:02:47Z",
       "stars": []
     },
     "6": {
@@ -4402,12 +4405,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2398,
-  "llm_posts": 562,
+  "llm_calls": 2408,
+  "llm_posts": 565,
   "x_texts": [
-    "⏱️ Arsenal 3-2 Man United ! Arsenal s’impose au terme d’un match serré jusqu’au bout. Quelle fin de rencontre : qui t’a le plus marqué ?",
-    "⏱️ Arsenal 3-2 Man United : Arsenal l’emporte avec un seul but d’avance. Ce score laisse peu de répit ! Qui mérite le titre d’homme du match ?",
-    "⏱️ Arsenal 3-2 Man United ! Au bout de cette affiche sous tension, Arsenal repart avec la victoire. Qui a le plus pesé dans ce match ?",
     "⏱️ Atalanta 2-2 Napoli ! Partage des points, les deux équipes gardent la monnaie. Quel joueur t’a le plus convaincu ?",
     "⏱️ Atalanta 2-2 Napoli : les deux équipes se quittent dos à dos, sans réussir à se départager. Le tableau a coupé la poire en deux ! Ton verdict ?",
     "⏱️ Deportivo 0-3 Real Madrid : le Real repart avec la victoire, sans encaisser. Une soirée propre, et le tableau d’affichage n’a pas tremblé ! Ton joueur du match ?",
@@ -4434,6 +4434,9 @@
     "🔥 C'est bientôt : Hull City × Liverpool dans 1 heure !",
     "⏰ Newcastle-Man City, c’est dans 1 heure, à 21h ! Barnes (8 buts, 3 passes), Haaland (15) et Cherki (5 buts, 2 passes) sont à surveiller. Les filets vont-ils tenir jusqu’au coup d’envoi ? Ton buteur ?",
     "⏰ Newcastle reçoit Man City en Premier League : coup d’envoi dans 1 heure, à 21h ! Harvey Barnes (8 buts, 3 passes), Haaland (15 buts) et Cherki (5 buts, 2 passes) à surveiller. Alors, qui gagne ?",
-    "⏰ Newcastle reçoit Man City en Premier League : rendez-vous à 21h, dans 1 heure ! Barnes (8 buts, 3 passes), Fernandez-Pardo (3) et Haaland (15) sont attendus. Les filets vont-ils survivre ? Qui gagne ?"
+    "⏰ Newcastle reçoit Man City en Premier League : rendez-vous à 21h, dans 1 heure ! Barnes (8 buts, 3 passes), Fernandez-Pardo (3) et Haaland (15) sont attendus. Les filets vont-ils survivre ? Qui gagne ?",
+    "🔥 Le rendez-vous est pris : demain à 15h (heure de Paris), Coventry City reçoit Chelsea en Premier League. Rudoni (4 buts, 3 passes) et Morgan Rogers (6 buts, 2 passes) sont à surveiller. Qui repart avec le sourire ?",
+    "🔥 Man United reçoit Nottingham en Premier League demain à 17h30 (heure de Paris) : Bruno Fernandes (7 buts, 4 passes) et Bryan Mbeumo (5 buts, 1 passe) face à Liam Delap (5 buts). Qui fera parler les filets ?",
+    "🔥 Crystal Palace reçoit Arsenal en Premier League demain à 20h (heure de Paris) : Mateta (5 buts) et Havertz (6 buts, 1 passe) sont à surveiller, Saka aussi. Qui repart avec les points ?"
   ]
 }
