@@ -3963,12 +3963,12 @@
       "match_id": 560706,
       "label": "COVENTRY CITY-CHELSEA",
       "kickoff": "2026-12-27T14:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560706-20261227.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-26T00:02:41Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560703": {
@@ -3990,12 +3990,12 @@
       "match_id": 560703,
       "label": "MAN UNITED-NOTTINGHAM",
       "kickoff": "2026-12-27T16:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560703-20261227.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-26T00:02:41Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "p560704": {
@@ -4017,12 +4017,12 @@
       "match_id": 560704,
       "label": "CRYSTAL PALACE-ARSENAL",
       "kickoff": "2026-12-27T19:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560704-20261227.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-26T00:02:41Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4405,12 +4405,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2417,
-  "llm_posts": 567,
+  "llm_calls": 2425,
+  "llm_posts": 568,
   "x_texts": [
-    "⏱️ Atalanta 2-2 Napoli ! Le tableau a remis tout le monde à égalité, pas moyen de voler la vedette au score. Quel nom retiens-tu ?",
-    "⏱️ Deportivo 0-3 Real Madrid : le Real Madrid repart avec la victoire, et le score parle de lui-même. Quelle action t’a marqué ?",
-    "⏱️ Deportivo et Real Madrid se quittent sur un match nul en Liga. Le tableau n’a pas départagé les deux équipes : quel joueur t’a convaincu ?",
     "⏱️ Chelsea 0-2 Aston Villa : Aston Villa s’impose sans encaisser. Chelsea n’a pas trouvé la faille, et le tableau est resté bien sage. Qui as-tu envie de distinguer ?",
     "⏱️ Chelsea 0-2 Aston Villa : Aston Villa repart avec la victoire, Chelsea sans but. Le tableau a tranché, pas besoin d’en rajouter. Qui mérite ton coup de cœur ?",
     "⏱️ Chelsea 0-2 Aston Villa ! Ton joueur du match ? 👇",
@@ -4437,6 +4434,9 @@
     "🔥 Crystal Palace reçoit Arsenal en Premier League demain à 20h (heure de Paris) : Mateta (5 buts) et Havertz (6 buts, 1 passe) sont à surveiller, Saka aussi. Qui repart avec les points ?",
     "🚨 Coventry City × Chelsea : rendez-vous demain à 15h !",
     "🔥 Pas besoin de sortir la calculette : Man United reçoit Nottingham en Premier League demain à 17h30 (heure de Paris). Bruno Fernandes (7 buts, 4 passes) et Liam Delap (5 buts) sont à surveiller. Qui trouve la faille ?",
-    "🔥 Deux camps, un même objectif : faire plier l’autre. Crystal Palace reçoit Arsenal en Premier League demain à 20h (heure de Paris). Mateta (5 buts), Havertz (6 buts, 1 passe) et Saka à surveiller. Qui marquera ?"
+    "🔥 Deux camps, un même objectif : faire plier l’autre. Crystal Palace reçoit Arsenal en Premier League demain à 20h (heure de Paris). Mateta (5 buts), Havertz (6 buts, 1 passe) et Saka à surveiller. Qui marquera ?",
+    "🔥 Coventry City et Chelsea se retrouvent en Premier League demain à 15h (heure de Paris) : Jack Rudoni (4 buts, 3 passes décisives) et Morgan Rogers (6 buts, 2 passes décisives) à surveiller. Qui fera la différence ?",
+    "⚽ Premier League : Man United × Nottingham demain à 17h30 !",
+    "⚽ Premier League : Crystal Palace × Arsenal demain à 20h !"
   ]
 }
