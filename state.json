@@ -4096,12 +4096,12 @@
       "match_id": 560710,
       "label": "HULL CITY-LIVERPOOL",
       "kickoff": "2026-12-26T17:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560710-20261226.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-26T19:32:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4484,10 +4484,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2468,
-  "llm_posts": 577,
+  "llm_calls": 2471,
+  "llm_posts": 578,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Tottenham × Bournemouth !",
     "⏰ Hull City retrouve Liverpool en Premier League : rendez-vous à 18h30, le coup d’envoi est dans 1 heure ! Oliver McBurnie (7 buts, 3 passes) et Florian Wirtz sont à surveiller. Vous voyez qui gagner ?",
     "⏰ À 18h30, Hull City accueille Liverpool en Premier League : plus qu’une heure avant le coup d’envoi ! McBurnie (7 buts, 3 passes) et Isak (7 buts) seront à surveiller. Votre buteur ?",
     "🔥 C'est bientôt : Hull City × Liverpool dans 1 heure !",
@@ -4516,6 +4515,7 @@
     "⏱️ Tottenham 1-0 Bournemouth ! Ton joueur du match ? 👇",
     "⏱️ Tottenham 1-0 Bournemouth : Tottenham prend le match, Bournemouth reste à zéro. Une marge minuscule, mais elle suffit. Qui t’a convaincu ?",
     "⏱️ Hull City 1-1 Liverpool. Personne ne prend le dessus, le partage est acté. Qui a livré la prestation la plus marquante ?",
-    "⏱️ Hull City 1-1 Liverpool. Personne ne décroche le dernier mot, les points sont partagés. Qui a le plus pesé dans ce match ?"
+    "⏱️ Hull City 1-1 Liverpool. Personne ne décroche le dernier mot, les points sont partagés. Qui a le plus pesé dans ce match ?",
+    "⏱️ Hull City 1-1 Liverpool ! Le nul est acté, impossible de départager les deux équipes. Qui a marqué les esprits ?"
   ]
 }
