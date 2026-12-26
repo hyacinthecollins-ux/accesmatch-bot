@@ -4076,6 +4076,32 @@
       "created": "2026-12-26T17:02:47Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r560710": {
+      "kind": "result",
+      "match_id": 560710,
+      "label": "HULL CITY-LIVERPOOL",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560710-20261226.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-26T19:32:36Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f560710": {
+      "kind": "xr",
+      "match_id": 560710,
+      "label": "HULL CITY-LIVERPOOL",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr560710-20261226.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-26T19:32:36Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
