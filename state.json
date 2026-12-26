@@ -4128,7 +4128,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-26T22:12:38Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4511,10 +4511,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2473,
+  "llm_calls": 2476,
   "llm_posts": 579,
   "x_texts": [
-    "⏰ À 18h30, Hull City accueille Liverpool en Premier League : plus qu’une heure avant le coup d’envoi ! McBurnie (7 buts, 3 passes) et Isak (7 buts) seront à surveiller. Votre buteur ?",
     "🔥 C'est bientôt : Hull City × Liverpool dans 1 heure !",
     "⏰ Newcastle-Man City, c’est dans 1 heure, à 21h ! Barnes (8 buts, 3 passes), Haaland (15) et Cherki (5 buts, 2 passes) sont à surveiller. Les filets vont-ils tenir jusqu’au coup d’envoi ? Ton buteur ?",
     "⏰ Newcastle reçoit Man City en Premier League : coup d’envoi dans 1 heure, à 21h ! Harvey Barnes (8 buts, 3 passes), Haaland (15 buts) et Cherki (5 buts, 2 passes) à surveiller. Alors, qui gagne ?",
@@ -4543,6 +4542,7 @@
     "⏱️ Hull City 1-1 Liverpool. Personne ne prend le dessus, le partage est acté. Qui a livré la prestation la plus marquante ?",
     "⏱️ Hull City 1-1 Liverpool. Personne ne décroche le dernier mot, les points sont partagés. Qui a le plus pesé dans ce match ?",
     "⏱️ Hull City 1-1 Liverpool ! Le nul est acté, impossible de départager les deux équipes. Qui a marqué les esprits ?",
-    "⏱️ Newcastle 1-2 Man City. Man City repart avec la victoire : le tableau d’affichage tranche. Qui mérite le titre de joueur du match ?"
+    "⏱️ Newcastle 1-2 Man City. Man City repart avec la victoire : le tableau d’affichage tranche. Qui mérite le titre de joueur du match ?",
+    "⏱️ Newcastle 1-2 Man City ! Ton joueur du match ? 👇"
   ]
 }
