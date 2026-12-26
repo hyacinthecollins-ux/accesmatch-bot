@@ -4035,7 +4035,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-26T11:02:38Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4418,10 +4418,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2425,
-  "llm_posts": 568,
+  "llm_calls": 2429,
+  "llm_posts": 569,
   "x_texts": [
-    "⏱️ Chelsea 0-2 Aston Villa : Aston Villa s’impose sans encaisser. Chelsea n’a pas trouvé la faille, et le tableau est resté bien sage. Qui as-tu envie de distinguer ?",
     "⏱️ Chelsea 0-2 Aston Villa : Aston Villa repart avec la victoire, Chelsea sans but. Le tableau a tranché, pas besoin d’en rajouter. Qui mérite ton coup de cœur ?",
     "⏱️ Chelsea 0-2 Aston Villa ! Ton joueur du match ? 👇",
     "🔥 Tottenham et Bournemouth se retrouvent demain à 16h (heure de Paris) en Premier League. James Maddison, 4 buts, face à Marcus Tavernier et Evanilson, 6 buts chacun : qui fait trembler les filets ?",
@@ -4450,6 +4449,7 @@
     "🔥 Deux camps, un même objectif : faire plier l’autre. Crystal Palace reçoit Arsenal en Premier League demain à 20h (heure de Paris). Mateta (5 buts), Havertz (6 buts, 1 passe) et Saka à surveiller. Qui marquera ?",
     "🔥 Coventry City et Chelsea se retrouvent en Premier League demain à 15h (heure de Paris) : Jack Rudoni (4 buts, 3 passes décisives) et Morgan Rogers (6 buts, 2 passes décisives) à surveiller. Qui fera la différence ?",
     "⚽ Premier League : Man United × Nottingham demain à 17h30 !",
-    "⚽ Premier League : Crystal Palace × Arsenal demain à 20h !"
+    "⚽ Premier League : Crystal Palace × Arsenal demain à 20h !",
+    "⏰ Dans une heure, Coventry City accueille Chelsea en Premier League, coup d’envoi à 15h (heure de Paris). Jack Rudoni (4 buts, 3 passes) et João Pedro (5 buts, 3 passes) à surveiller. Qui gagne ?"
   ]
 }
