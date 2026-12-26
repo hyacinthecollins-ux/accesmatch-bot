@@ -4030,12 +4030,12 @@
       "match_id": 560706,
       "label": "COVENTRY CITY-CHELSEA",
       "kickoff": "2026-12-27T14:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560706-20261227.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-26T11:02:38Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4418,10 +4418,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2433,
+  "llm_calls": 2436,
   "llm_posts": 570,
   "x_texts": [
-    "⏱️ Chelsea 0-2 Aston Villa ! Ton joueur du match ? 👇",
     "🔥 Tottenham et Bournemouth se retrouvent demain à 16h (heure de Paris) en Premier League. James Maddison, 4 buts, face à Marcus Tavernier et Evanilson, 6 buts chacun : qui fait trembler les filets ?",
     "🔥 Hull City reçoit Liverpool demain à 18h30 (heure de Paris) en Premier League. Oliver McBurnie, 7 buts et 3 passes, face à Alexander Isak, 7 buts. Qui trouve le chemin des filets ?",
     "🔥 Newcastle–Man City, demain à 21h (heure de Paris) en Premier League : Harvey Barnes (8 buts, 3 passes décisives) et Erling Haaland (15 buts) sous les projecteurs. Qui frappe le premier ?",
@@ -4450,6 +4449,7 @@
     "⚽ Premier League : Man United × Nottingham demain à 17h30 !",
     "⚽ Premier League : Crystal Palace × Arsenal demain à 20h !",
     "⏰ Dans une heure, Coventry City accueille Chelsea en Premier League, coup d’envoi à 15h (heure de Paris). Jack Rudoni (4 buts, 3 passes) et João Pedro (5 buts, 3 passes) à surveiller. Qui gagne ?",
-    "⏰ Coventry City et Chelsea ouvrent leur duel de Premier League dans une heure, à 15h (heure de Paris). Jack Rudoni (4 buts, 3 passes décisives) et Morgan Rogers (6 buts, 2 passes) sont attendus. Qui l’emporte ?"
+    "⏰ Coventry City et Chelsea ouvrent leur duel de Premier League dans une heure, à 15h (heure de Paris). Jack Rudoni (4 buts, 3 passes décisives) et Morgan Rogers (6 buts, 2 passes) sont attendus. Qui l’emporte ?",
+    "⏰ Coup d'envoi dans 1 heure : Coventry City × Chelsea !"
   ]
 }
