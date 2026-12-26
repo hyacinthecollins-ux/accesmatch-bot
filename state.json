@@ -4037,6 +4037,19 @@
       "created": "2026-12-26T11:02:38Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h560703": {
+      "kind": "x1",
+      "match_id": 560703,
+      "label": "MAN UNITED-NOTTINGHAM",
+      "kickoff": "2026-12-27T16:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560703-20261227.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-26T13:32:39Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
