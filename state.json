@@ -4123,12 +4123,12 @@
       "match_id": 560707,
       "label": "NEWCASTLE-MAN CITY",
       "kickoff": "2026-12-26T20:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560707-20261226.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-26T22:12:38Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4511,10 +4511,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2476,
-  "llm_posts": 579,
+  "llm_calls": 2478,
+  "llm_posts": 580,
   "x_texts": [
-    "🔥 C'est bientôt : Hull City × Liverpool dans 1 heure !",
     "⏰ Newcastle-Man City, c’est dans 1 heure, à 21h ! Barnes (8 buts, 3 passes), Haaland (15) et Cherki (5 buts, 2 passes) sont à surveiller. Les filets vont-ils tenir jusqu’au coup d’envoi ? Ton buteur ?",
     "⏰ Newcastle reçoit Man City en Premier League : coup d’envoi dans 1 heure, à 21h ! Harvey Barnes (8 buts, 3 passes), Haaland (15 buts) et Cherki (5 buts, 2 passes) à surveiller. Alors, qui gagne ?",
     "⏰ Newcastle reçoit Man City en Premier League : rendez-vous à 21h, dans 1 heure ! Barnes (8 buts, 3 passes), Fernandez-Pardo (3) et Haaland (15) sont attendus. Les filets vont-ils survivre ? Qui gagne ?",
@@ -4543,6 +4542,7 @@
     "⏱️ Hull City 1-1 Liverpool. Personne ne décroche le dernier mot, les points sont partagés. Qui a le plus pesé dans ce match ?",
     "⏱️ Hull City 1-1 Liverpool ! Le nul est acté, impossible de départager les deux équipes. Qui a marqué les esprits ?",
     "⏱️ Newcastle 1-2 Man City. Man City repart avec la victoire : le tableau d’affichage tranche. Qui mérite le titre de joueur du match ?",
-    "⏱️ Newcastle 1-2 Man City ! Ton joueur du match ? 👇"
+    "⏱️ Newcastle 1-2 Man City ! Ton joueur du match ? 👇",
+    "⏱️ Newcastle et Man City se quittent sur un match nul. Deux poids lourds se neutralisent, sans céder le dernier mot. Qui a le plus marqué la rencontre ?"
   ]
 }
