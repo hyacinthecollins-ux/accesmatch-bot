@@ -4169,7 +4169,8 @@
       "due": null,
       "created": "2026-12-27T18:32:37Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f560703": {
       "kind": "xr",
@@ -4181,7 +4182,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-27T18:32:37Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4564,10 +4565,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2489,
+  "llm_calls": 2493,
   "llm_posts": 581,
   "x_texts": [
-    "🔥 Le rendez-vous est pris : demain à 15h (heure de Paris), Coventry City reçoit Chelsea en Premier League. Rudoni (4 buts, 3 passes) et Morgan Rogers (6 buts, 2 passes) sont à surveiller. Qui repart avec le sourire ?",
     "🔥 Man United reçoit Nottingham en Premier League demain à 17h30 (heure de Paris) : Bruno Fernandes (7 buts, 4 passes) et Bryan Mbeumo (5 buts, 1 passe) face à Liam Delap (5 buts). Qui fera parler les filets ?",
     "🔥 Crystal Palace reçoit Arsenal en Premier League demain à 20h (heure de Paris) : Mateta (5 buts) et Havertz (6 buts, 1 passe) sont à surveiller, Saka aussi. Qui repart avec les points ?",
     "🚨 Coventry City × Chelsea : rendez-vous demain à 15h !",
@@ -4596,6 +4596,7 @@
     "⏱️ Newcastle et Man City se quittent sur un match nul. Deux poids lourds se neutralisent, sans céder le dernier mot. Qui a le plus marqué la rencontre ?",
     "⏱️ Coventry City 1-3 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Coventry City 1-3 Chelsea ! Ton joueur du match ? 👇",
-    "⏱️ Coventry City 1-3 Chelsea : Chelsea repart avec la victoire, et le score ne laisse pas de place au partage. Qui t’a convaincu dans ce match ?"
+    "⏱️ Coventry City 1-3 Chelsea : Chelsea repart avec la victoire, et le score ne laisse pas de place au partage. Qui t’a convaincu dans ce match ?",
+    "⏱️ Man United 2-0 Nottingham ! Ton joueur du match ? 👇"
   ]
 }
