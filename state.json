@@ -4129,7 +4129,8 @@
       "due": null,
       "created": "2026-12-27T21:15:47Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f560704": {
       "kind": "xr",
@@ -4141,7 +4142,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-27T21:15:47Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4524,10 +4525,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2497,
-  "llm_posts": 583,
+  "llm_calls": 2500,
+  "llm_posts": 584,
   "x_texts": [
-    "🚨 Coventry City × Chelsea : rendez-vous demain à 15h !",
     "🔥 Pas besoin de sortir la calculette : Man United reçoit Nottingham en Premier League demain à 17h30 (heure de Paris). Bruno Fernandes (7 buts, 4 passes) et Liam Delap (5 buts) sont à surveiller. Qui trouve la faille ?",
     "🔥 Deux camps, un même objectif : faire plier l’autre. Crystal Palace reçoit Arsenal en Premier League demain à 20h (heure de Paris). Mateta (5 buts), Havertz (6 buts, 1 passe) et Saka à surveiller. Qui marquera ?",
     "🔥 Coventry City et Chelsea se retrouvent en Premier League demain à 15h (heure de Paris) : Jack Rudoni (4 buts, 3 passes décisives) et Morgan Rogers (6 buts, 2 passes décisives) à surveiller. Qui fera la différence ?",
@@ -4556,6 +4556,7 @@
     "⏱️ Coventry City 1-3 Chelsea : Chelsea repart avec la victoire, et le score ne laisse pas de place au partage. Qui t’a convaincu dans ce match ?",
     "⏱️ Man United 2-0 Nottingham ! Ton joueur du match ? 👇",
     "⏱️ Man United s’impose 2-0 face à Nottingham : soirée bien rangée, Nottingham n’a pas trouvé la clé. Qui mérite les lauriers ?",
-    "⏱️ Man United 2-0 Nottingham : victoire nette, Nottingham repart bredouille et Man United peut ranger le cadenas. Qui t’a le plus convaincu ?"
+    "⏱️ Man United 2-0 Nottingham : victoire nette, Nottingham repart bredouille et Man United peut ranger le cadenas. Qui t’a le plus convaincu ?",
+    "⏱️ Crystal Palace 1-1 Arsenal : le match se termine sur un partage des points. Quel est ton regard sur ce nul ?"
   ]
 }
