@@ -4157,6 +4157,32 @@
       "created": "2026-12-27T16:03:04Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r560703": {
+      "kind": "result",
+      "match_id": 560703,
+      "label": "MAN UNITED-NOTTINGHAM",
+      "kickoff": "2026-12-27T16:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560703-20261227.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-27T18:32:37Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f560703": {
+      "kind": "xr",
+      "match_id": 560703,
+      "label": "MAN UNITED-NOTTINGHAM",
+      "kickoff": "2026-12-27T16:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr560703-20261227.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-27T18:32:37Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
