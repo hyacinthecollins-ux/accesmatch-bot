@@ -4182,7 +4182,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-27T18:32:37Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4565,10 +4565,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2493,
-  "llm_posts": 581,
+  "llm_calls": 2495,
+  "llm_posts": 582,
   "x_texts": [
-    "🔥 Man United reçoit Nottingham en Premier League demain à 17h30 (heure de Paris) : Bruno Fernandes (7 buts, 4 passes) et Bryan Mbeumo (5 buts, 1 passe) face à Liam Delap (5 buts). Qui fera parler les filets ?",
     "🔥 Crystal Palace reçoit Arsenal en Premier League demain à 20h (heure de Paris) : Mateta (5 buts) et Havertz (6 buts, 1 passe) sont à surveiller, Saka aussi. Qui repart avec les points ?",
     "🚨 Coventry City × Chelsea : rendez-vous demain à 15h !",
     "🔥 Pas besoin de sortir la calculette : Man United reçoit Nottingham en Premier League demain à 17h30 (heure de Paris). Bruno Fernandes (7 buts, 4 passes) et Liam Delap (5 buts) sont à surveiller. Qui trouve la faille ?",
@@ -4597,6 +4596,7 @@
     "⏱️ Coventry City 1-3 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Coventry City 1-3 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Coventry City 1-3 Chelsea : Chelsea repart avec la victoire, et le score ne laisse pas de place au partage. Qui t’a convaincu dans ce match ?",
-    "⏱️ Man United 2-0 Nottingham ! Ton joueur du match ? 👇"
+    "⏱️ Man United 2-0 Nottingham ! Ton joueur du match ? 👇",
+    "⏱️ Man United s’impose 2-0 face à Nottingham : soirée bien rangée, Nottingham n’a pas trouvé la clé. Qui mérite les lauriers ?"
   ]
 }
