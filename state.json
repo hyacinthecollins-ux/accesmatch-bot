@@ -4144,6 +4144,45 @@
       "created": "2026-12-27T21:15:47Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "a560719": {
+      "kind": "x24",
+      "match_id": 560719,
+      "label": "TOTTENHAM-BRIGHTON HOVE",
+      "kickoff": "2026-12-29T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560719-20261229.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-28T00:02:41Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "p560720": {
+      "kind": "preview",
+      "match_id": 560720,
+      "label": "EVERTON-MAN CITY",
+      "kickoff": "2026-12-29T20:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/p560720-20261229.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-28T00:02:41Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "a560720": {
+      "kind": "x24",
+      "match_id": 560720,
+      "label": "EVERTON-MAN CITY",
+      "kickoff": "2026-12-29T20:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560720-20261229.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-28T00:02:41Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
