@@ -1,45 +1,5 @@
 {
   "items": {
-    "a559617": {
-      "kind": "x24",
-      "match_id": 559617,
-      "label": "LE MANS-LILLE",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/x559617-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T00:02:39Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "p559614": {
-      "kind": "preview",
-      "match_id": 559614,
-      "label": "PSG-LORIENT",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p559614-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T00:02:39Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a559614": {
-      "kind": "x24",
-      "match_id": 559614,
-      "label": "PSG-LORIENT",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/x559614-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T00:02:39Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "p564762": {
       "kind": "preview",
       "match_id": 564762,
@@ -53,32 +13,6 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
-    },
-    "h559617": {
-      "kind": "x1",
-      "match_id": 559617,
-      "label": "LE MANS-LILLE",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/x559617-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T16:52:34Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "h559614": {
-      "kind": "x1",
-      "match_id": 559614,
-      "label": "PSG-LORIENT",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/x559614-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T16:52:34Z",
-      "fails": 3,
-      "design": "crests-v1"
     },
     "p560656": {
       "kind": "preview",
@@ -263,46 +197,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-28T16:52:29Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "r559614": {
-      "kind": "result",
-      "match_id": 559614,
-      "label": "PSG-LORIENT",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r559614-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T21:42:30Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f559614": {
-      "kind": "xr",
-      "match_id": 559614,
-      "label": "PSG-LORIENT",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/xr559614-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T21:42:30Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "f559617": {
-      "kind": "xr",
-      "match_id": 559617,
-      "label": "LE MANS-LILLE",
-      "kickoff": "2026-11-28T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/xr559617-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T21:52:29Z",
       "fails": 3,
       "design": "crests-v1"
     },
