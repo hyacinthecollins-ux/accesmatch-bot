@@ -4155,7 +4155,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-28T00:02:41Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560720": {
@@ -4169,7 +4169,8 @@
       "due": null,
       "created": "2026-12-28T00:02:41Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560720": {
       "kind": "x24",
@@ -4181,7 +4182,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-28T00:02:41Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4203,7 +4204,7 @@
       ]
     },
     "397": {
-      "t": "2026-10-31T02:58:16Z",
+      "t": "2026-12-28T00:02:49Z",
       "stars": []
     },
     "5": {
@@ -4450,7 +4451,7 @@
       "stars": []
     },
     "62": {
-      "t": "2026-11-28T00:02:40Z",
+      "t": "2026-12-28T00:02:49Z",
       "stars": []
     },
     "519": {
@@ -4564,11 +4565,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2507,
-  "llm_posts": 586,
+  "llm_calls": 2511,
+  "llm_posts": 588,
   "x_texts": [
-    "🔥 Coventry City et Chelsea se retrouvent en Premier League demain à 15h (heure de Paris) : Jack Rudoni (4 buts, 3 passes décisives) et Morgan Rogers (6 buts, 2 passes décisives) à surveiller. Qui fera la différence ?",
-    "⚽ Premier League : Man United × Nottingham demain à 17h30 !",
     "⚽ Premier League : Crystal Palace × Arsenal demain à 20h !",
     "⏰ Dans une heure, Coventry City accueille Chelsea en Premier League, coup d’envoi à 15h (heure de Paris). Jack Rudoni (4 buts, 3 passes) et João Pedro (5 buts, 3 passes) à surveiller. Qui gagne ?",
     "⏰ Coventry City et Chelsea ouvrent leur duel de Premier League dans une heure, à 15h (heure de Paris). Jack Rudoni (4 buts, 3 passes décisives) et Morgan Rogers (6 buts, 2 passes) sont attendus. Qui l’emporte ?",
@@ -4596,6 +4595,8 @@
     "⏱️ Man United 2-0 Nottingham : victoire nette, Nottingham repart bredouille et Man United peut ranger le cadenas. Qui t’a le plus convaincu ?",
     "⏱️ Crystal Palace 1-1 Arsenal : le match se termine sur un partage des points. Quel est ton regard sur ce nul ?",
     "⏱️ Crystal Palace 1-1 Arsenal : le coup de sifflet final laisse les deux équipes à égalité. Dans cette ambiance électrique, personne n’a cédé. Qui t’a marqué dans ce match ?",
-    "⏱️ Crystal Palace 1-1 Arsenal, le rideau tombe sans départager les deux équipes. La tension n’a pas trouvé de vainqueur : quel joueur retiens-tu ?"
+    "⏱️ Crystal Palace 1-1 Arsenal, le rideau tombe sans départager les deux équipes. La tension n’a pas trouvé de vainqueur : quel joueur retiens-tu ?",
+    "🔥 Demain à 20h30 (heure de Paris), Tottenham reçoit Brighton Hove en Premier League : James Maddison, 5 buts, face à Pascal Groß, 6 buts et 4 passes décisives. Qui fera la différence ?",
+    "🔥 Everton reçoit Man City demain à 21h15 (heure de Paris) en Premier League. Thierno Barry, 7 buts, et Erling Haaland, 16, seront à surveiller. Qui fera trembler les filets ?"
   ]
 }
