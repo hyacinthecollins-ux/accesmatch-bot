@@ -1,19 +1,5 @@
 {
   "items": {
-    "p564762": {
-      "kind": "preview",
-      "match_id": 564762,
-      "label": "REAL MADRID-ALAVÉS",
-      "kickoff": "2026-11-28T20:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p564762-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T00:02:39Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
     "p560656": {
       "kind": "preview",
       "match_id": 560656,
@@ -199,20 +185,6 @@
       "created": "2026-11-28T16:52:29Z",
       "fails": 3,
       "design": "crests-v1"
-    },
-    "r564762": {
-      "kind": "result",
-      "match_id": 564762,
-      "label": "REAL MADRID-ALAVÉS",
-      "kickoff": "2026-11-28T20:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r564762-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T22:02:28Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
     },
     "a558510": {
       "kind": "x24",
