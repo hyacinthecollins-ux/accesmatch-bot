@@ -4155,7 +4155,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-28T00:02:41Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "p560720": {
@@ -4182,7 +4182,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-28T00:02:41Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4565,11 +4565,9 @@
       "stars": []
     }
   },
-  "llm_calls": 2511,
-  "llm_posts": 588,
+  "llm_calls": 2516,
+  "llm_posts": 589,
   "x_texts": [
-    "⚽ Premier League : Crystal Palace × Arsenal demain à 20h !",
-    "⏰ Dans une heure, Coventry City accueille Chelsea en Premier League, coup d’envoi à 15h (heure de Paris). Jack Rudoni (4 buts, 3 passes) et João Pedro (5 buts, 3 passes) à surveiller. Qui gagne ?",
     "⏰ Coventry City et Chelsea ouvrent leur duel de Premier League dans une heure, à 15h (heure de Paris). Jack Rudoni (4 buts, 3 passes décisives) et Morgan Rogers (6 buts, 2 passes) sont attendus. Qui l’emporte ?",
     "⏰ Coup d'envoi dans 1 heure : Coventry City × Chelsea !",
     "🚨 Man United × Nottingham dans 1 heure (Premier League) !",
@@ -4597,6 +4595,8 @@
     "⏱️ Crystal Palace 1-1 Arsenal : le coup de sifflet final laisse les deux équipes à égalité. Dans cette ambiance électrique, personne n’a cédé. Qui t’a marqué dans ce match ?",
     "⏱️ Crystal Palace 1-1 Arsenal, le rideau tombe sans départager les deux équipes. La tension n’a pas trouvé de vainqueur : quel joueur retiens-tu ?",
     "🔥 Demain à 20h30 (heure de Paris), Tottenham reçoit Brighton Hove en Premier League : James Maddison, 5 buts, face à Pascal Groß, 6 buts et 4 passes décisives. Qui fera la différence ?",
-    "🔥 Everton reçoit Man City demain à 21h15 (heure de Paris) en Premier League. Thierno Barry, 7 buts, et Erling Haaland, 16, seront à surveiller. Qui fera trembler les filets ?"
+    "🔥 Everton reçoit Man City demain à 21h15 (heure de Paris) en Premier League. Thierno Barry, 7 buts, et Erling Haaland, 16, seront à surveiller. Qui fera trembler les filets ?",
+    "⚽ Premier League : Tottenham × Brighton Hove demain à 20h30 !",
+    "🔥 Everton-Man City, chaque duel comptera ! Demain à 21h15 (heure de Paris), en Premier League : Thierno Barry, 7 buts, face à Erling Haaland, 16. Qui prendra le dessus ?"
   ]
 }
