@@ -1,32 +1,5 @@
 {
   "items": {
-    "p565874": {
-      "kind": "preview",
-      "match_id": 565874,
-      "label": "HSV-BAYERN",
-      "kickoff": "2026-11-28T14:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p565874-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T00:02:39Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a565874": {
-      "kind": "x24",
-      "match_id": 565874,
-      "label": "HSV-BAYERN",
-      "kickoff": "2026-11-28T14:30:00Z",
-      "status": "failed",
-      "poster": "posters/x565874-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T00:02:39Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "p560655": {
       "kind": "preview",
       "match_id": 560655,
@@ -120,19 +93,6 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
-    },
-    "h565874": {
-      "kind": "x1",
-      "match_id": 565874,
-      "label": "HSV-BAYERN",
-      "kickoff": "2026-11-28T14:30:00Z",
-      "status": "failed",
-      "poster": "posters/x565874-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T11:32:13Z",
-      "fails": 3,
-      "design": "crests-v1"
     },
     "h560655": {
       "kind": "x1",
@@ -356,33 +316,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-28T15:32:27Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "r565874": {
-      "kind": "result",
-      "match_id": 565874,
-      "label": "HSV-BAYERN",
-      "kickoff": "2026-11-28T14:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r565874-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T16:32:38Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f565874": {
-      "kind": "xr",
-      "match_id": 565874,
-      "label": "HSV-BAYERN",
-      "kickoff": "2026-11-28T14:30:00Z",
-      "status": "failed",
-      "poster": "posters/xr565874-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T16:32:38Z",
       "fails": 3,
       "design": "crests-v1"
     },
