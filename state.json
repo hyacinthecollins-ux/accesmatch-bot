@@ -1,32 +1,5 @@
 {
   "items": {
-    "p560655": {
-      "kind": "preview",
-      "match_id": 560655,
-      "label": "MAN UNITED-BRENTFORD",
-      "kickoff": "2026-11-28T15:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p560655-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T00:02:39Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a560655": {
-      "kind": "x24",
-      "match_id": 560655,
-      "label": "MAN UNITED-BRENTFORD",
-      "kickoff": "2026-11-28T15:00:00Z",
-      "status": "failed",
-      "poster": "posters/x560655-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T00:02:39Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "a564759": {
       "kind": "x24",
       "match_id": 564759,
@@ -93,19 +66,6 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
-    },
-    "h560655": {
-      "kind": "x1",
-      "match_id": 560655,
-      "label": "MAN UNITED-BRENTFORD",
-      "kickoff": "2026-11-28T15:00:00Z",
-      "status": "failed",
-      "poster": "posters/x560655-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-27T12:02:29Z",
-      "fails": 3,
-      "design": "crests-v1"
     },
     "h564759": {
       "kind": "x1",
@@ -329,33 +289,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-28T16:52:29Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "r560655": {
-      "kind": "result",
-      "match_id": 560655,
-      "label": "MAN UNITED-BRENTFORD",
-      "kickoff": "2026-11-28T15:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r560655-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T17:02:37Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f560655": {
-      "kind": "xr",
-      "match_id": 560655,
-      "label": "MAN UNITED-BRENTFORD",
-      "kickoff": "2026-11-28T15:00:00Z",
-      "status": "failed",
-      "poster": "posters/xr560655-20261128.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T17:02:37Z",
       "fails": 3,
       "design": "crests-v1"
     },
