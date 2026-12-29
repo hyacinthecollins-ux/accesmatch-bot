@@ -3793,7 +3793,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-29T16:32:48Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h560717": {
@@ -3806,7 +3806,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-29T16:32:48Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4196,8 +4196,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏱️ Man United 2-0 Nottingham : victoire nette, Nottingham repart bredouille et Man United peut ranger le cadenas. Qui t’a le plus convaincu ?",
-    "⏱️ Crystal Palace 1-1 Arsenal : le match se termine sur un partage des points. Quel est ton regard sur ce nul ?",
     "⏱️ Crystal Palace 1-1 Arsenal : le coup de sifflet final laisse les deux équipes à égalité. Dans cette ambiance électrique, personne n’a cédé. Qui t’a marqué dans ce match ?",
     "⏱️ Crystal Palace 1-1 Arsenal, le rideau tombe sans départager les deux équipes. La tension n’a pas trouvé de vainqueur : quel joueur retiens-tu ?",
     "🔥 Demain à 20h30 (heure de Paris), Tottenham reçoit Brighton Hove en Premier League : James Maddison, 5 buts, face à Pascal Groß, 6 buts et 4 passes décisives. Qui fera la différence ?",
@@ -4224,6 +4222,8 @@
     "⚽ Premier League : Man United × Sunderland demain à 20h30 !",
     "🚨 Ipswich Town × Chelsea : rendez-vous demain à 21h15 !",
     "🚨 Aston Villa × Liverpool : rendez-vous demain à 21h15 !",
+    "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
+    "🚨 Man United × Sunderland dans 1 heure (Premier League) !",
     "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
     "🚨 Man United × Sunderland dans 1 heure (Premier League) !"
   ]
