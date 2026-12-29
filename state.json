@@ -3756,6 +3756,19 @@
       "created": "2026-12-29T17:23:22Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "f560719": {
+      "kind": "xr",
+      "match_id": 560719,
+      "label": "TOTTENHAM-BRIGHTON HOVE",
+      "kickoff": "2026-12-29T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr560719-20261229.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-29T21:32:41Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
