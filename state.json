@@ -1,32 +1,5 @@
 {
   "items": {
-    "p560654": {
-      "kind": "preview",
-      "match_id": 560654,
-      "label": "ARSENAL-MAN CITY",
-      "kickoff": "2026-11-29T16:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p560654-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T00:02:28Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a560654": {
-      "kind": "x24",
-      "match_id": 560654,
-      "label": "ARSENAL-MAN CITY",
-      "kickoff": "2026-11-29T16:30:00Z",
-      "status": "failed",
-      "poster": "posters/x560654-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T00:02:28Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "a565872": {
       "kind": "x24",
       "match_id": 565872,
@@ -50,19 +23,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-28T00:02:28Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "h560654": {
-      "kind": "x1",
-      "match_id": 560654,
-      "label": "ARSENAL-MAN CITY",
-      "kickoff": "2026-11-29T16:30:00Z",
-      "status": "failed",
-      "poster": "posters/x560654-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T13:32:28Z",
       "fails": 3,
       "design": "crests-v1"
     },
@@ -115,33 +75,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-29T16:52:31Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "r560654": {
-      "kind": "result",
-      "match_id": 560654,
-      "label": "ARSENAL-MAN CITY",
-      "kickoff": "2026-11-29T16:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r560654-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-29T18:42:39Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f560654": {
-      "kind": "xr",
-      "match_id": 560654,
-      "label": "ARSENAL-MAN CITY",
-      "kickoff": "2026-11-29T16:30:00Z",
-      "status": "failed",
-      "poster": "posters/xr560654-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-29T18:42:39Z",
       "fails": 3,
       "design": "crests-v1"
     },
@@ -3860,7 +3793,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-29T16:32:48Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h560717": {
@@ -3873,7 +3806,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-29T16:32:48Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4263,8 +4196,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏱️ Man United 2-0 Nottingham ! Ton joueur du match ? 👇",
-    "⏱️ Man United s’impose 2-0 face à Nottingham : soirée bien rangée, Nottingham n’a pas trouvé la clé. Qui mérite les lauriers ?",
     "⏱️ Man United 2-0 Nottingham : victoire nette, Nottingham repart bredouille et Man United peut ranger le cadenas. Qui t’a le plus convaincu ?",
     "⏱️ Crystal Palace 1-1 Arsenal : le match se termine sur un partage des points. Quel est ton regard sur ce nul ?",
     "⏱️ Crystal Palace 1-1 Arsenal : le coup de sifflet final laisse les deux équipes à égalité. Dans cette ambiance électrique, personne n’a cédé. Qui t’a marqué dans ce match ?",
@@ -4292,6 +4223,8 @@
     "🔥 Fulham et Arsenal se donnent rendez-vous demain à 20h30 (heure de Paris) en Premier League : Rodrigo Muniz, Kai Havertz et Martin Ødegaard, attendus dans ce choc. Qui fera mouche ?",
     "⚽ Premier League : Man United × Sunderland demain à 20h30 !",
     "🚨 Ipswich Town × Chelsea : rendez-vous demain à 21h15 !",
-    "🚨 Aston Villa × Liverpool : rendez-vous demain à 21h15 !"
+    "🚨 Aston Villa × Liverpool : rendez-vous demain à 21h15 !",
+    "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
+    "🚨 Man United × Sunderland dans 1 heure (Premier League) !"
   ]
 }
