@@ -3767,7 +3767,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-29T21:32:41Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4157,7 +4157,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏰ Tottenham reçoit Brighton Hove en Premier League : coup d’envoi dans 1 heure, à 20h30 (heure de Paris). Maddison, 5 buts, face à Groß, 6 buts et 4 passes décisives ; Hinshelwood, 5 buts, peut aussi compter. Qui gagne ?",
     "🔥 C'est bientôt : Tottenham × Brighton Hove dans 1 heure !",
     "⏰ Dans 1 heure, Everton reçoit Man City en Premier League : coup d’envoi à 21h15, heure de Paris. Phil Foden, Rayan Cherki et Erling Haaland sont à surveiller. Qui gagne ?",
     "⏰ Le rendez-vous approche : Everton-Man City, dans 1 heure, à 21h15 en Premier League. Thierno Barry (7 buts, 2 passes décisives) et Erling Haaland (16 buts, 1 passe décisive) sont à surveiller. Qui fait la différence ?",
@@ -4186,6 +4185,7 @@
     "🔥 C'est bientôt : Ipswich Town × Chelsea dans 1 heure !",
     "⏰ Coup d'envoi dans 1 heure : Aston Villa × Liverpool !",
     "🔥 C'est bientôt : Ipswich Town × Chelsea dans 1 heure !",
+    "⏱️ Tottenham 1-1 Brighton Hove ! Ton joueur du match ? 👇",
     "⏱️ Tottenham 1-1 Brighton Hove ! Ton joueur du match ? 👇"
   ]
 }
