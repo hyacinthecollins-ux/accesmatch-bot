@@ -3788,12 +3788,12 @@
       "match_id": 560712,
       "label": "FULHAM-ARSENAL",
       "kickoff": "2026-12-30T19:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560712-20261230.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-29T16:32:48Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h560717": {
@@ -3801,12 +3801,12 @@
       "match_id": 560717,
       "label": "MAN UNITED-SUNDERLAND",
       "kickoff": "2026-12-30T19:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560717-20261230.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-29T16:32:48Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4196,8 +4196,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏱️ Crystal Palace 1-1 Arsenal : le coup de sifflet final laisse les deux équipes à égalité. Dans cette ambiance électrique, personne n’a cédé. Qui t’a marqué dans ce match ?",
-    "⏱️ Crystal Palace 1-1 Arsenal, le rideau tombe sans départager les deux équipes. La tension n’a pas trouvé de vainqueur : quel joueur retiens-tu ?",
     "🔥 Demain à 20h30 (heure de Paris), Tottenham reçoit Brighton Hove en Premier League : James Maddison, 5 buts, face à Pascal Groß, 6 buts et 4 passes décisives. Qui fera la différence ?",
     "🔥 Everton reçoit Man City demain à 21h15 (heure de Paris) en Premier League. Thierno Barry, 7 buts, et Erling Haaland, 16, seront à surveiller. Qui fera trembler les filets ?",
     "⚽ Premier League : Tottenham × Brighton Hove demain à 20h30 !",
@@ -4222,6 +4220,8 @@
     "⚽ Premier League : Man United × Sunderland demain à 20h30 !",
     "🚨 Ipswich Town × Chelsea : rendez-vous demain à 21h15 !",
     "🚨 Aston Villa × Liverpool : rendez-vous demain à 21h15 !",
+    "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
+    "🚨 Man United × Sunderland dans 1 heure (Premier League) !",
     "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
     "🚨 Man United × Sunderland dans 1 heure (Premier League) !",
     "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
