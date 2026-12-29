@@ -1,31 +1,5 @@
 {
   "items": {
-    "a559615": {
-      "kind": "x24",
-      "match_id": 559615,
-      "label": "LYON-MONACO",
-      "kickoff": "2026-11-29T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/x559615-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T00:02:28Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "h559615": {
-      "kind": "x1",
-      "match_id": 559615,
-      "label": "LYON-MONACO",
-      "kickoff": "2026-11-29T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/x559615-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T16:52:29Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "a558510": {
       "kind": "x24",
       "match_id": 558510,
@@ -49,19 +23,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-29T16:52:31Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "f559615": {
-      "kind": "xr",
-      "match_id": 559615,
-      "label": "LYON-MONACO",
-      "kickoff": "2026-11-29T19:45:00Z",
-      "status": "failed",
-      "poster": "posters/xr559615-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-29T21:52:30Z",
       "fails": 3,
       "design": "crests-v1"
     },
