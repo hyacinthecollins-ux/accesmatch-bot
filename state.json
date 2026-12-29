@@ -1,18 +1,5 @@
 {
   "items": {
-    "a565872": {
-      "kind": "x24",
-      "match_id": 565872,
-      "label": "DORTMUND-LEVERKUSEN",
-      "kickoff": "2026-11-29T18:30:00Z",
-      "status": "failed",
-      "poster": "posters/x565872-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T00:02:28Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "a559615": {
       "kind": "x24",
       "match_id": 559615,
@@ -23,19 +10,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-28T00:02:28Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "h565872": {
-      "kind": "x1",
-      "match_id": 565872,
-      "label": "DORTMUND-LEVERKUSEN",
-      "kickoff": "2026-11-29T18:30:00Z",
-      "status": "failed",
-      "poster": "posters/x565872-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-28T15:32:27Z",
       "fails": 3,
       "design": "crests-v1"
     },
@@ -75,19 +49,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-11-29T16:52:31Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "f565872": {
-      "kind": "xr",
-      "match_id": 565872,
-      "label": "DORTMUND-LEVERKUSEN",
-      "kickoff": "2026-11-29T18:30:00Z",
-      "status": "failed",
-      "poster": "posters/xr565872-20261129.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-11-29T20:32:34Z",
       "fails": 3,
       "design": "crests-v1"
     },
