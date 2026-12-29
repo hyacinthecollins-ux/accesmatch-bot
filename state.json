@@ -3819,7 +3819,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-29T17:23:22Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h560718": {
@@ -3832,7 +3832,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-29T17:23:22Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4222,8 +4222,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "🔥 Demain à 20h30 (heure de Paris), Tottenham reçoit Brighton Hove en Premier League : James Maddison, 5 buts, face à Pascal Groß, 6 buts et 4 passes décisives. Qui fera la différence ?",
-    "🔥 Everton reçoit Man City demain à 21h15 (heure de Paris) en Premier League. Thierno Barry, 7 buts, et Erling Haaland, 16, seront à surveiller. Qui fera trembler les filets ?",
     "⚽ Premier League : Tottenham × Brighton Hove demain à 20h30 !",
     "🔥 Everton-Man City, chaque duel comptera ! Demain à 21h15 (heure de Paris), en Premier League : Thierno Barry, 7 buts, face à Erling Haaland, 16. Qui prendra le dessus ?",
     "⚽ Premier League : Tottenham × Brighton Hove demain à 20h30 !",
@@ -4251,6 +4249,8 @@
     "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
     "🚨 Man United × Sunderland dans 1 heure (Premier League) !",
     "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
-    "🚨 Man United × Sunderland dans 1 heure (Premier League) !"
+    "🚨 Man United × Sunderland dans 1 heure (Premier League) !",
+    "⏰ Coup d'envoi dans 1 heure : Aston Villa × Liverpool !",
+    "🔥 C'est bientôt : Ipswich Town × Chelsea dans 1 heure !"
   ]
 }
