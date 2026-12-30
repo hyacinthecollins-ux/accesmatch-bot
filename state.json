@@ -3858,12 +3858,12 @@
       "match_id": 560714,
       "label": "ASTON VILLA-LIVERPOOL",
       "kickoff": "2026-12-30T20:15:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560714-20261230.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-30T22:32:37Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4253,7 +4253,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "🚨 Aston Villa × Liverpool : rendez-vous demain à 21h15 !",
     "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
     "🚨 Man United × Sunderland dans 1 heure (Premier League) !",
     "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
@@ -4282,6 +4281,7 @@
     "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇",
     "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
+    "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇",
     "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇"
   ]
 }
