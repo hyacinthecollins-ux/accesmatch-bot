@@ -3777,12 +3777,12 @@
       "match_id": 560712,
       "label": "FULHAM-ARSENAL",
       "kickoff": "2026-12-30T19:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560712-20261230.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-30T21:32:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "r560717": {
@@ -3804,12 +3804,12 @@
       "match_id": 560717,
       "label": "MAN UNITED-SUNDERLAND",
       "kickoff": "2026-12-30T19:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/xr560717-20261230.jpg",
       "post_id": null,
       "due": null,
       "created": "2026-12-30T21:32:36Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4199,8 +4199,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⚽ Premier League : Fulham × Arsenal demain à 20h30 !",
-    "⚽ Premier League : Man United × Sunderland demain à 20h30 !",
     "🚨 Ipswich Town × Chelsea : rendez-vous demain à 21h15 !",
     "🔥 Aston Villa et Liverpool se retrouvent demain à 21h15, heure de Paris, en Premier League : Nicolas Jackson, 10 buts et 1 passe décisive, et Alexander Isak, 7 buts, seront attendus. Qui fera trembler les filets ?",
     "🔥 Fulham et Arsenal se donnent rendez-vous demain à 20h30 (heure de Paris) en Premier League : Rodrigo Muniz, Kai Havertz et Martin Ødegaard, attendus dans ce choc. Qui fera mouche ?",
@@ -4225,6 +4223,8 @@
     "⏱️ Everton 0-0 Man City ! Ton joueur du match ? 👇",
     "⏱️ Everton 0-0 Man City ! Ton joueur du match ? 👇",
     "⏱️ Everton 0-0 Man City ! Ton joueur du match ? 👇",
+    "⏱️ Fulham 1-2 Arsenal ! Ton joueur du match ? 👇",
+    "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
     "⏱️ Fulham 1-2 Arsenal ! Ton joueur du match ? 👇",
     "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
     "⏱️ Fulham 1-2 Arsenal ! Ton joueur du match ? 👇",
