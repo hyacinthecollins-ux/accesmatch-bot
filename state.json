@@ -3838,6 +3838,32 @@
       "created": "2026-12-30T22:22:40Z",
       "fails": 1,
       "design": "crests-v1"
+    },
+    "r560714": {
+      "kind": "result",
+      "match_id": 560714,
+      "label": "ASTON VILLA-LIVERPOOL",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560714-20261230.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-30T22:32:37Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f560714": {
+      "kind": "xr",
+      "match_id": 560714,
+      "label": "ASTON VILLA-LIVERPOOL",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr560714-20261230.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-30T22:32:37Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
