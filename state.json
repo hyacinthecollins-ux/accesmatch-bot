@@ -3836,7 +3836,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-30T22:22:40Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "r560714": {
@@ -3850,7 +3850,8 @@
       "due": null,
       "created": "2026-12-30T22:32:37Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "f560714": {
       "kind": "xr",
@@ -3862,7 +3863,7 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-30T22:32:37Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4252,8 +4253,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "🔥 Aston Villa et Liverpool se retrouvent demain à 21h15, heure de Paris, en Premier League : Nicolas Jackson, 10 buts et 1 passe décisive, et Alexander Isak, 7 buts, seront attendus. Qui fera trembler les filets ?",
-    "🔥 Fulham et Arsenal se donnent rendez-vous demain à 20h30 (heure de Paris) en Premier League : Rodrigo Muniz, Kai Havertz et Martin Ødegaard, attendus dans ce choc. Qui fera mouche ?",
     "⚽ Premier League : Man United × Sunderland demain à 20h30 !",
     "🚨 Ipswich Town × Chelsea : rendez-vous demain à 21h15 !",
     "🚨 Aston Villa × Liverpool : rendez-vous demain à 21h15 !",
@@ -4281,6 +4280,8 @@
     "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
     "⏱️ Fulham 1-2 Arsenal ! Ton joueur du match ? 👇",
     "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
-    "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇"
+    "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
+    "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
+    "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇"
   ]
 }
