@@ -3757,6 +3757,58 @@
       "created": "2026-12-29T22:23:04Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "r560712": {
+      "kind": "result",
+      "match_id": 560712,
+      "label": "FULHAM-ARSENAL",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560712-20261230.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-30T21:32:36Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f560712": {
+      "kind": "xr",
+      "match_id": 560712,
+      "label": "FULHAM-ARSENAL",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr560712-20261230.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-30T21:32:36Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "r560717": {
+      "kind": "result",
+      "match_id": 560717,
+      "label": "MAN UNITED-SUNDERLAND",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/r560717-20261230.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-30T21:32:36Z",
+      "fails": 0,
+      "design": "crests-v1"
+    },
+    "f560717": {
+      "kind": "xr",
+      "match_id": 560717,
+      "label": "MAN UNITED-SUNDERLAND",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/xr560717-20261230.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2026-12-30T21:32:36Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
