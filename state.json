@@ -4037,7 +4037,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T12:02:39Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h560727": {
@@ -4050,7 +4050,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T12:02:39Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4448,8 +4448,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
-    "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇",
     "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
@@ -4476,6 +4474,8 @@
     "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
     "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !",
     "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !",
+    "🔥 C'est bientôt : Arsenal × Ipswich Town dans 1 heure !",
+    "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !",
     "🔥 C'est bientôt : Arsenal × Ipswich Town dans 1 heure !",
     "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !"
   ]
