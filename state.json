@@ -1,32 +1,5 @@
 {
   "items": {
-    "p564855": {
-      "kind": "preview",
-      "match_id": 564855,
-      "label": "REAL SOCIEDAD-REAL MADRID",
-      "kickoff": "2026-12-02T18:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p564855-20261202.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-01T00:02:28Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a564855": {
-      "kind": "x24",
-      "match_id": 564855,
-      "label": "REAL SOCIEDAD-REAL MADRID",
-      "kickoff": "2026-12-02T18:00:00Z",
-      "status": "failed",
-      "poster": "posters/x564855-20261202.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-01T00:02:28Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "p560669": {
       "kind": "preview",
       "match_id": 560669,
@@ -163,19 +136,6 @@
       "fails": 3,
       "design": "crests-v1"
     },
-    "h564855": {
-      "kind": "x1",
-      "match_id": 564855,
-      "label": "REAL SOCIEDAD-REAL MADRID",
-      "kickoff": "2026-12-02T18:00:00Z",
-      "status": "failed",
-      "poster": "posters/x564855-20261202.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-01T15:02:34Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "h560669": {
       "kind": "x1",
       "match_id": 560669,
@@ -251,33 +211,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-02T17:02:31Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "r564855": {
-      "kind": "result",
-      "match_id": 564855,
-      "label": "REAL SOCIEDAD-REAL MADRID",
-      "kickoff": "2026-12-02T18:00:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r564855-20261202.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-02T20:02:38Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f564855": {
-      "kind": "xr",
-      "match_id": 564855,
-      "label": "REAL SOCIEDAD-REAL MADRID",
-      "kickoff": "2026-12-02T18:00:00Z",
-      "status": "failed",
-      "poster": "posters/xr564855-20261202.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-02T20:02:38Z",
       "fails": 3,
       "design": "crests-v1"
     },
