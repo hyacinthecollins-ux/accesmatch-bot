@@ -3877,7 +3877,8 @@
       "due": null,
       "created": "2027-01-01T00:02:34Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560730": {
       "kind": "x24",
@@ -3889,7 +3890,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T00:02:34Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a564807": {
@@ -3902,7 +3903,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T00:02:34Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560727": {
@@ -3916,7 +3917,8 @@
       "due": null,
       "created": "2027-01-01T00:02:34Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560727": {
       "kind": "x24",
@@ -3928,7 +3930,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T00:02:34Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560725": {
@@ -3942,7 +3944,8 @@
       "due": null,
       "created": "2027-01-01T00:02:34Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560725": {
       "kind": "x24",
@@ -3954,7 +3957,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T00:02:34Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p559587": {
@@ -3968,7 +3971,8 @@
       "due": null,
       "created": "2027-01-01T00:02:34Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a559587": {
       "kind": "x24",
@@ -3980,7 +3984,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T00:02:34Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p564805": {
@@ -3994,7 +3998,8 @@
       "due": null,
       "created": "2027-01-01T00:02:34Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     }
   },
   "squads": {
@@ -4072,7 +4077,7 @@
       ]
     },
     "516": {
-      "t": "2026-12-05T00:02:39Z",
+      "t": "2027-01-01T00:02:44Z",
       "stars": []
     },
     "511": {
@@ -4096,7 +4101,7 @@
       ]
     },
     "78": {
-      "t": "2026-12-19T00:00:49Z",
+      "t": "2027-01-01T00:02:44Z",
       "stars": []
     },
     "100": {
@@ -4378,16 +4383,19 @@
     "349": {
       "t": "2026-12-29T00:02:46Z",
       "stars": []
+    },
+    "87": {
+      "t": "2027-01-01T00:02:44Z",
+      "stars": []
+    },
+    "512": {
+      "t": "2027-01-01T00:02:44Z",
+      "stars": []
     }
   },
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
-    "🚨 Man United × Sunderland dans 1 heure (Premier League) !",
-    "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
-    "🚨 Man United × Sunderland dans 1 heure (Premier League) !",
-    "🔥 C'est bientôt : Fulham × Arsenal dans 1 heure !",
     "🚨 Man United × Sunderland dans 1 heure (Premier League) !",
     "⏰ Coup d'envoi dans 1 heure : Aston Villa × Liverpool !",
     "🔥 C'est bientôt : Ipswich Town × Chelsea dans 1 heure !",
@@ -4412,6 +4420,11 @@
     "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇",
     "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇",
-    "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇"
+    "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇",
+    "🔥 Brighton Hove × Man United demain à 13h30 !",
+    "🚨 Rayo Vallecano × Atlético : rendez-vous demain à 14h !",
+    "🚨 Liverpool × Coventry City : rendez-vous demain à 16h !",
+    "⚽ Premier League : Arsenal × Ipswich Town demain à 16h !",
+    "🚨 Brest × OM : rendez-vous demain à 17h !"
   ]
 }
