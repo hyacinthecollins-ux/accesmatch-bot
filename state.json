@@ -1,45 +1,5 @@
 {
   "items": {
-    "p564857": {
-      "kind": "preview",
-      "match_id": 564857,
-      "label": "BARÇA-ATLÉTICO",
-      "kickoff": "2026-12-02T20:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/p564857-20261202.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-01T00:02:28Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "a564857": {
-      "kind": "x24",
-      "match_id": 564857,
-      "label": "BARÇA-ATLÉTICO",
-      "kickoff": "2026-12-02T20:30:00Z",
-      "status": "failed",
-      "poster": "posters/x564857-20261202.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-01T00:02:28Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "h564857": {
-      "kind": "x1",
-      "match_id": 564857,
-      "label": "BARÇA-ATLÉTICO",
-      "kickoff": "2026-12-02T20:30:00Z",
-      "status": "failed",
-      "poster": "posters/x564857-20261202.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-01T17:32:32Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
     "a560662": {
       "kind": "x24",
       "match_id": 560662,
@@ -63,33 +23,6 @@
       "post_id": null,
       "due": null,
       "created": "2026-12-02T17:02:31Z",
-      "fails": 3,
-      "design": "crests-v1"
-    },
-    "r564857": {
-      "kind": "result",
-      "match_id": 564857,
-      "label": "BARÇA-ATLÉTICO",
-      "kickoff": "2026-12-02T20:30:00Z",
-      "status": "poster_ready",
-      "poster": "posters/r564857-20261202.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-02T22:42:29Z",
-      "fails": 0,
-      "design": "crests-v1",
-      "tg": "sent"
-    },
-    "f564857": {
-      "kind": "xr",
-      "match_id": 564857,
-      "label": "BARÇA-ATLÉTICO",
-      "kickoff": "2026-12-02T20:30:00Z",
-      "status": "failed",
-      "poster": "posters/xr564857-20261202.jpg",
-      "post_id": null,
-      "due": null,
-      "created": "2026-12-02T22:42:29Z",
       "fails": 3,
       "design": "crests-v1"
     },
