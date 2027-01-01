@@ -4063,7 +4063,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T13:02:31Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4461,7 +4461,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇",
     "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇",
     "🔥 Brighton Hove × Man United demain à 13h30 !",
@@ -4490,6 +4489,7 @@
     "🔥 C'est bientôt : Arsenal × Ipswich Town dans 1 heure !",
     "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !",
     "🔥 C'est bientôt : Arsenal × Ipswich Town dans 1 heure !",
-    "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !"
+    "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !",
+    "⏰ Coup d'envoi dans 1 heure : Brest × OM !"
   ]
 }
