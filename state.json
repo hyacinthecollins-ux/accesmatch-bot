@@ -4011,7 +4011,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T09:32:56Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     },
     "h564807": {
@@ -4024,7 +4024,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T10:02:32Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4422,8 +4422,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏱️ Everton 0-0 Man City ! Ton joueur du match ? 👇",
-    "⏱️ Everton 0-0 Man City ! Ton joueur du match ? 👇",
     "⏱️ Fulham 1-2 Arsenal ! Ton joueur du match ? 👇",
     "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
     "⏱️ Fulham 1-2 Arsenal ! Ton joueur du match ? 👇",
@@ -4451,6 +4449,8 @@
     "🚨 Liverpool × Coventry City : rendez-vous demain à 16h !",
     "⚽ Premier League : Arsenal × Ipswich Town demain à 16h !",
     "🚨 Brest × OM : rendez-vous demain à 17h !",
-    "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !"
+    "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
+    "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
+    "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !"
   ]
 }
