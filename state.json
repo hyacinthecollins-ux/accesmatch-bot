@@ -4019,12 +4019,12 @@
       "match_id": 564807,
       "label": "RAYO VALLECANO-ATLÉTICO",
       "kickoff": "2027-01-02T13:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x564807-20270102.jpg",
       "post_id": null,
       "due": null,
       "created": "2027-01-01T10:02:32Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4422,7 +4422,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏱️ Fulham 1-2 Arsenal ! Ton joueur du match ? 👇",
     "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
     "⏱️ Fulham 1-2 Arsenal ! Ton joueur du match ? 👇",
     "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
@@ -4451,6 +4450,7 @@
     "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
     "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !",
     "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
+    "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !",
     "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !"
   ]
 }
