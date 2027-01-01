@@ -4052,6 +4052,19 @@
       "created": "2027-01-01T12:02:39Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h559587": {
+      "kind": "x1",
+      "match_id": 559587,
+      "label": "BREST-OM",
+      "kickoff": "2027-01-02T16:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x559587-20270102.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2027-01-01T13:02:31Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
