@@ -4013,6 +4013,19 @@
       "created": "2027-01-01T09:32:56Z",
       "fails": 1,
       "design": "crests-v1"
+    },
+    "h564807": {
+      "kind": "x1",
+      "match_id": 564807,
+      "label": "RAYO VALLECANO-ATLÉTICO",
+      "kickoff": "2027-01-02T13:00:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x564807-20270102.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2027-01-01T10:02:32Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
