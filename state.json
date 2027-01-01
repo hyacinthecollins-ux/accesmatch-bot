@@ -4058,12 +4058,12 @@
       "match_id": 559587,
       "label": "BREST-OM",
       "kickoff": "2027-01-02T16:00:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x559587-20270102.jpg",
       "post_id": null,
       "due": null,
       "created": "2027-01-01T13:02:31Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     }
   },
@@ -4461,7 +4461,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇",
     "🔥 Brighton Hove × Man United demain à 13h30 !",
     "🚨 Rayo Vallecano × Atlético : rendez-vous demain à 14h !",
     "🚨 Liverpool × Coventry City : rendez-vous demain à 16h !",
@@ -4489,6 +4488,7 @@
     "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !",
     "🔥 C'est bientôt : Arsenal × Ipswich Town dans 1 heure !",
     "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !",
+    "⏰ Coup d'envoi dans 1 heure : Brest × OM !",
     "⏰ Coup d'envoi dans 1 heure : Brest × OM !",
     "⏰ Coup d'envoi dans 1 heure : Brest × OM !"
   ]
