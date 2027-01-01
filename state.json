@@ -4006,12 +4006,12 @@
       "match_id": 560730,
       "label": "BRIGHTON HOVE-MAN UNITED",
       "kickoff": "2027-01-02T12:30:00Z",
-      "status": "poster_ready",
+      "status": "failed",
       "poster": "posters/x560730-20270102.jpg",
       "post_id": null,
       "due": null,
       "created": "2027-01-01T09:32:56Z",
-      "fails": 2,
+      "fails": 3,
       "design": "crests-v1"
     },
     "h564807": {
@@ -4024,7 +4024,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-01T10:02:32Z",
-      "fails": 1,
+      "fails": 2,
       "design": "crests-v1"
     }
   },
@@ -4426,8 +4426,6 @@
     "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
     "⏱️ Fulham 1-2 Arsenal ! Ton joueur du match ? 👇",
     "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
-    "⏱️ Fulham 1-2 Arsenal ! Ton joueur du match ? 👇",
-    "⏱️ Man United 2-0 Sunderland ! Ton joueur du match ? 👇",
     "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Ipswich Town 0-4 Chelsea ! Ton joueur du match ? 👇",
     "⏱️ Aston Villa 2-5 Liverpool ! Ton joueur du match ? 👇",
@@ -4450,6 +4448,8 @@
     "⚽ Premier League : Arsenal × Ipswich Town demain à 16h !",
     "🚨 Brest × OM : rendez-vous demain à 17h !",
     "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
+    "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
+    "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !",
     "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
     "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !"
   ]
