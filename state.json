@@ -4000,6 +4000,19 @@
       "fails": 0,
       "design": "crests-v1",
       "tg": "sent"
+    },
+    "h560730": {
+      "kind": "x1",
+      "match_id": 560730,
+      "label": "BRIGHTON HOVE-MAN UNITED",
+      "kickoff": "2027-01-02T12:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x560730-20270102.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2027-01-01T09:32:56Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
