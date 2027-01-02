@@ -3685,7 +3685,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-02T00:02:53Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p560728": {
@@ -3699,7 +3699,8 @@
       "due": null,
       "created": "2027-01-02T00:02:53Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560728": {
       "kind": "x24",
@@ -3711,7 +3712,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-02T00:02:53Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "a559586": {
@@ -3724,7 +3725,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-02T00:02:53Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p564798": {
@@ -3738,7 +3739,8 @@
       "due": null,
       "created": "2027-01-02T00:02:53Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "p560731": {
       "kind": "preview",
@@ -3751,7 +3753,8 @@
       "due": null,
       "created": "2027-01-02T00:02:53Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a560731": {
       "kind": "x24",
@@ -3763,7 +3766,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-02T00:02:53Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "p559585": {
@@ -3777,7 +3780,8 @@
       "due": null,
       "created": "2027-01-02T00:02:53Z",
       "fails": 0,
-      "design": "crests-v1"
+      "design": "crests-v1",
+      "tg": "sent"
     },
     "a559585": {
       "kind": "x24",
@@ -3789,7 +3793,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-02T00:02:53Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -3884,7 +3888,7 @@
       "stars": []
     },
     "524": {
-      "t": "2026-12-03T00:02:43Z",
+      "t": "2027-01-02T00:03:04Z",
       "stars": [
         "Ousmane Dembélé",
         "Khvicha Kvaratskhelia",
@@ -3960,7 +3964,7 @@
       "stars": []
     },
     "546": {
-      "t": "2026-11-07T00:00:58Z",
+      "t": "2027-01-02T00:03:04Z",
       "stars": []
     },
     "1": {
@@ -3996,7 +4000,7 @@
       ]
     },
     "523": {
-      "t": "2026-12-05T00:02:39Z",
+      "t": "2027-01-02T00:03:04Z",
       "stars": []
     },
     "109": {
@@ -4014,7 +4018,7 @@
       "stars": []
     },
     "535": {
-      "t": "2026-11-21T00:00:44Z",
+      "t": "2027-01-02T00:03:04Z",
       "stars": []
     },
     "674": {
@@ -4026,7 +4030,7 @@
       "stars": []
     },
     "108": {
-      "t": "2026-12-17T00:00:58Z",
+      "t": "2027-01-02T00:03:04Z",
       "stars": []
     },
     "10": {
@@ -4182,6 +4186,10 @@
     "512": {
       "t": "2027-01-01T00:02:44Z",
       "stars": []
+    },
+    "471": {
+      "t": "2027-01-02T00:03:04Z",
+      "stars": []
     }
   },
   "llm_calls": 2576,
@@ -4197,11 +4205,6 @@
     "🚨 Liverpool × Coventry City : rendez-vous demain à 16h !",
     "⚽ Premier League : Arsenal × Ipswich Town demain à 16h !",
     "🚨 Brest × OM : rendez-vous demain à 17h !",
-    "🔥 Brighton Hove × Man United demain à 13h30 !",
-    "🚨 Rayo Vallecano × Atlético : rendez-vous demain à 14h !",
-    "🚨 Liverpool × Coventry City : rendez-vous demain à 16h !",
-    "⚽ Premier League : Arsenal × Ipswich Town demain à 16h !",
-    "🚨 Brest × OM : rendez-vous demain à 17h !",
     "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
     "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
     "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !",
@@ -4216,6 +4219,11 @@
     "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !",
     "⏰ Coup d'envoi dans 1 heure : Brest × OM !",
     "⏰ Coup d'envoi dans 1 heure : Brest × OM !",
-    "⏰ Coup d'envoi dans 1 heure : Brest × OM !"
+    "⏰ Coup d'envoi dans 1 heure : Brest × OM !",
+    "🔥 Inter × Sassuolo demain à 12h30 !",
+    "🚨 Chelsea × Newcastle : rendez-vous demain à 15h !",
+    "🚨 Le Mans × Lyon : rendez-vous demain à 15h !",
+    "🔥 Man City × Tottenham demain à 17h30 !",
+    "⚽ Ligue 1 : RC Lens × PSG demain à 20h45 !"
   ]
 }
