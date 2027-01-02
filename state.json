@@ -3819,7 +3819,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-02T11:02:33Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     },
     "h560728": {
@@ -3832,7 +3832,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-02T11:02:33Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4234,8 +4234,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
-    "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !",
     "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !",
     "🔥 C'est bientôt : Arsenal × Ipswich Town dans 1 heure !",
     "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !",
@@ -4263,6 +4261,8 @@
     "⚽ Ligue 1 : RC Lens × PSG demain à 20h45 !",
     "⏰ Coup d'envoi dans 1 heure : Inter × Sassuolo !",
     "⏰ Coup d'envoi dans 1 heure : Inter × Sassuolo !",
-    "⏰ Coup d'envoi dans 1 heure : Inter × Sassuolo !"
+    "⏰ Coup d'envoi dans 1 heure : Inter × Sassuolo !",
+    "🚨 Le Mans × Lyon dans 1 heure (Ligue 1) !",
+    "🚨 Chelsea × Newcastle dans 1 heure (Premier League) !"
   ]
 }
