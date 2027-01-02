@@ -3806,7 +3806,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-02T08:31:09Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4209,7 +4209,6 @@
   "llm_posts": 599,
   "x_texts": [
     "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
-    "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
     "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !",
     "⏰ Coup d'envoi dans 1h24 : Brighton Hove × Man United !",
     "🔥 C'est bientôt : Rayo Vallecano × Atlético dans 1 heure !",
@@ -4237,6 +4236,7 @@
     "🚨 Chelsea × Newcastle : rendez-vous demain à 15h !",
     "🚨 Le Mans × Lyon : rendez-vous demain à 15h !",
     "🔥 Man City × Tottenham demain à 17h30 !",
-    "⚽ Ligue 1 : RC Lens × PSG demain à 20h45 !"
+    "⚽ Ligue 1 : RC Lens × PSG demain à 20h45 !",
+    "⏰ Coup d'envoi dans 1 heure : Inter × Sassuolo !"
   ]
 }
