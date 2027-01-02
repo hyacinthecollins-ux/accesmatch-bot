@@ -3795,6 +3795,19 @@
       "created": "2027-01-02T00:02:53Z",
       "fails": 3,
       "design": "crests-v1"
+    },
+    "h558476": {
+      "kind": "x1",
+      "match_id": 558476,
+      "label": "INTER-SASSUOLO",
+      "kickoff": "2027-01-03T11:30:00Z",
+      "status": "poster_ready",
+      "poster": "posters/x558476-20270103.jpg",
+      "post_id": null,
+      "due": null,
+      "created": "2027-01-02T08:31:09Z",
+      "fails": 0,
+      "design": "crests-v1"
     }
   },
   "squads": {
