@@ -3845,7 +3845,7 @@
       "post_id": null,
       "due": null,
       "created": "2027-01-02T13:32:29Z",
-      "fails": 0,
+      "fails": 1,
       "design": "crests-v1"
     }
   },
@@ -4247,7 +4247,6 @@
   "llm_calls": 2576,
   "llm_posts": 599,
   "x_texts": [
-    "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !",
     "🔥 C'est bientôt : Arsenal × Ipswich Town dans 1 heure !",
     "⏰ Coup d'envoi dans 1 heure : Liverpool × Coventry City !",
     "⏰ Coup d'envoi dans 1 heure : Brest × OM !",
@@ -4276,6 +4275,7 @@
     "🚨 Le Mans × Lyon dans 1 heure (Ligue 1) !",
     "🚨 Chelsea × Newcastle dans 1 heure (Premier League) !",
     "🚨 Le Mans × Lyon dans 1 heure (Ligue 1) !",
-    "🚨 Chelsea × Newcastle dans 1 heure (Premier League) !"
+    "🚨 Chelsea × Newcastle dans 1 heure (Premier League) !",
+    "⏰ Coup d'envoi dans 1 heure : Man City × Tottenham !"
   ]
 }
